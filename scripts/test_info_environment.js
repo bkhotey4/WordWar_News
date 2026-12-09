@@ -24,6 +24,28 @@ test('GDELT: timeline parses; rate-limit text is an error; series merge keeps hi
   assert.ok(calls.every(u => /timelinevol/.test(u) && /format=json/.test(u)));
 });
 
+test('GDELT: connect timeouts are retried once at the end of the round, not only in the next round', async () => {
+  const json = { timeline: [{ series: 'Volume Intensity', data: [{ date: '20261010T000000Z', value: 0.7625 }, { date: '20261011T000000Z', value: 0.05 }] }] };
+  const file = tmp('g.json');
+  const calls = [];
+  let hormuzTries = 0;
+  const connectTimeout = () => Object.assign(new Error('fetch failed'), { cause: { code: 'UND_ERR_CONNECT_TIMEOUT' } });
+  const fake = async url => { calls.push(url); if (/Hormuz/.test(url) && hormuzTries++ === 0) throw connectTimeout(); return { ok: true, text: async () => JSON.stringify(json) }; };
+  const c = await gd.refreshGdelt({ force: true, file, fetchImpl: fake, now, spacingMs: 1, retryWaitMs: 1, theaters: ['iran_gulf', 'taiwan_strait'] });
+  assert.equal(c.theaters.iran_gulf.status, 'ONLINE', 'second try at the end of the round succeeds');
+  assert.equal(c.status, 'ONLINE'); assert.equal(c.error, null);
+  assert.equal(calls.length, 3, 'no immediate in-call retry for a connect error; one retry after the others');
+  assert.match(decodeURIComponent(calls[2]), /Hormuz/);
+  // always-failing connection: tried twice in total, error keeps the cause code
+  const file2 = tmp('g2.json');
+  const c2 = await gd.refreshGdelt({ force: true, file: file2, fetchImpl: async () => { throw connectTimeout(); }, now, spacingMs: 1, retryWaitMs: 1, theaters: ['iran_gulf'] });
+  assert.equal(c2.status, 'DEGRADED'); assert.match(c2.error, /^iran_gulf: fetch failed（UND_ERR_CONNECT_TIMEOUT）$/);
+});
+
+test('GDELT: default https client reports the real connection error code', async () => {
+  await assert.rejects(gd.httpsFetch('https://127.0.0.1:1/', { signal: AbortSignal.timeout(5000) }), e => e.message === 'fetch failed' && e.cause.code === 'ECONNREFUSED');
+});
+
 test('GDELT assessment: surge above P90 and twice the median triggers; sparse data does not', () => {
   const series = {}; for (let d = 1; d <= 30; d++) series[dkey(d)] = 0.03 + (d % 5) * 0.004;
   const base = { lastSuccess: new Date(now).toISOString(), series: { taiwan_strait: { ...series, [dkey(0)]: 0.76 } } };

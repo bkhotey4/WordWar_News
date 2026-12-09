@@ -3,6 +3,7 @@
 // 報導量是反應性訊號（事情發生後才升高），只作佐證，不單獨推高等級；報導多不等於事件已證實。
 const fs = require('fs');
 const path = require('path');
+const https = require('https');
 
 const API = 'https://api.gdeltproject.org/api/v2/doc/doc';
 const CACHE = path.join(__dirname, '../../research/source_cache/gdelt.json');
@@ -33,6 +34,23 @@ function parseTimeline(json) {
   return out;
 }
 
+// Node 內建 fetch（undici）連線逾時固定 10 秒，GDELT 伺服器回應連線常超過 10 秒，
+// 雲端主機上幾乎每輪都以 UND_ERR_CONNECT_TIMEOUT 失敗（2026-12：荷莫茲海峽 4 天沒更新）。
+// 改用 https 模組，整個請求（含連線）共用 60 秒期限，介面與 fetch 相同（ok、status、text()）。
+function httpsFetch(url, { signal, headers } = {}) {
+  return new Promise((resolve, reject) => {
+    const req = https.get(url, { headers, signal }, res => {
+      const chunks = [];
+      res.on('data', c => chunks.push(c));
+      res.on('end', () => { const body = Buffer.concat(chunks).toString('utf8'); resolve({ ok: res.statusCode >= 200 && res.statusCode < 300, status: res.statusCode, text: async () => body }); });
+      res.on('error', reject);
+    });
+    req.on('error', e => reject(Object.assign(new Error('fetch failed'), { cause: { code: e.code || e.name } })));
+  });
+}
+// 連不上（而不是被限速或回錯誤）的戰區，這一輪最後再試一次：同一輪裡先失敗、後面就連得上的情形很常見
+const isConnectError = e => /fetch failed/.test(e?.message || '') && !/rate limited|HTTP \d/.test(e?.message || '');
+
 let inFlight = null;
 function refreshGdelt(options = {}) { if (!inFlight) inFlight = collect(options).finally(() => { inFlight = null; }); return inFlight; }
 async function fetchTimeline(url, fetchImpl, retryWaitMs) {
@@ -43,11 +61,11 @@ async function fetchTimeline(url, fetchImpl, retryWaitMs) {
       const text = await res.text();
       if (!res.ok || /limit requests/i.test(text)) throw new Error(res.ok || res.status === 429 ? 'rate limited' : `HTTP ${res.status}`);
       return JSON.parse(text);
-    } catch (e) { lastErr = e; if (attempt === 0) await sleep(retryWaitMs); }
+    } catch (e) { lastErr = e; if (isConnectError(e)) break; if (attempt === 0) await sleep(retryWaitMs); } // 連不上的留到這輪最後再試，不在這裡多等
   }
   throw lastErr;
 }
-async function collect({ force = false, file = CACHE, fetchImpl = fetch, now = Date.now(), spacingMs = SPACING_MS, retryWaitMs = RETRY_WAIT_MS, theaters = Object.keys(QUERIES) } = {}) {
+async function collect({ force = false, file = CACHE, fetchImpl = httpsFetch, now = Date.now(), spacingMs = SPACING_MS, retryWaitMs = RETRY_WAIT_MS, theaters = Object.keys(QUERIES) } = {}) {
   const cache = readCache(file);
   cache.series = cache.series || {}; cache.theaters = cache.theaters || {};
   if (!force && cache.lastAttempt && now - Date.parse(cache.lastAttempt) < 2 * HOUR) return cache;
@@ -61,7 +79,10 @@ async function collect({ force = false, file = CACHE, fetchImpl = fetch, now = D
   let ok = theaters.filter(upToDate).length, fetched = 0, limited = 0; const errors = [];
   // 最久沒成功的先查：被限速時排在後面的戰區每次都失敗（中東曾從未成功過）
   const order = [...theaters].sort((a, b) => (Date.parse(cache.theaters[a]?.lastSuccess) || 0) - (Date.parse(cache.theaters[b]?.lastSuccess) || 0));
-  for (const id of order) {
+  const retryLater = [], passes = [order];
+  passLoop: for (let pass = 0; pass < passes.length; pass++) {
+  for (const id of passes[pass]) {
+    const secondPass = pass > 0;
     const q = QUERIES[id]; if (!q) continue;
     if (upToDate(id)) continue;
     try {
@@ -75,14 +96,19 @@ async function collect({ force = false, file = CACHE, fetchImpl = fetch, now = D
       for (const k of Object.keys(cache.series[id])) if (now - Date.parse(`${k}T00:00:00Z`) > 150 * DAY) delete cache.series[id][k];
       cache.theaters[id] = { status: 'ONLINE', lastSuccess: new Date(now).toISOString(), query: q.q, error: null };
       ok++; fetched++; limited = 0;
+      if (secondPass) for (let j = errors.length - 1; j >= 0; j--) if (errors[j].startsWith(`${id}: `)) errors.splice(j, 1);
     } catch (e) {
       const why = `${e.message}${e.cause?.code ? `（${e.cause.code}）` : ''}`; // fetch failed 的真正原因在 cause
+      if (secondPass) for (let j = errors.length - 1; j >= 0; j--) if (errors[j].startsWith(`${id}: `)) errors.splice(j, 1);
       errors.push(`${id}: ${why}`); cache.theaters[id] = { ...(cache.theaters[id] || {}), status: 'DEGRADED', error: why };
+      if (!secondPass && isConnectError(e)) retryLater.push(id);
       // 雲端是共用 IP，第一個請求就可能被限速，別的戰區換個時間仍可能成功；連續 3 個都被限速才停
       limited = e.message === 'rate limited' ? limited + 1 : 0;
-      if (limited >= 3) { errors.push('連續被限速，其餘戰區下一輪再查'); break; }
+      if (limited >= 3) { errors.push('連續被限速，其餘戰區下一輪再查'); break passLoop; }
     }
     await sleep(spacingMs);
+  }
+  if (pass === 0 && retryLater.length) passes.push(retryLater.slice(0, 3)); // 最多補試 3 個（最久沒成功的優先），免得拖長整輪巡檢
   }
   // 同一天兩個以上戰區的數值完全相同（舊版存過未結束當天的小分母值），視為可疑、刪掉等下次抓取補回
   const seen = new Map();
@@ -115,4 +141,4 @@ function assessGdelt(cache, theaterId, now = Date.now()) {
 }
 const src = (cache, date) => ({ url: 'https://www.gdeltproject.org/', publisher: 'GDELT Project（全球新聞資料庫）', sourceClass: 'INDEPENDENT_MEDIA', publishedAt: date ? `${date}T23:59:59Z` : cache.lastSuccess });
 
-module.exports = { refreshGdelt, parseTimeline, assessGdelt, readCache, CACHE, QUERIES, API };
+module.exports = { refreshGdelt, httpsFetch, parseTimeline, assessGdelt, readCache, CACHE, QUERIES, API };

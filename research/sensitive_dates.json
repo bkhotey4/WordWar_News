@@ -1,0 +1,123 @@
+{
+  "note": "敏感日期行事曆。kind=POLITICAL 會在日期後 windowDays 天內觸發台海「政治時間點」指標（規則 iw-v6 起只顯示、不計入等級）；kind=CONTEXT 只在看板與推播中提醒，不改變等級。每筆需附來源。 yearly:true 表示每年同一天（date 只看月-日）。",
+  "entries": [
+    {
+      "date": "2026-10-01",
+      "name": "中華人民共和國國慶",
+      "kind": "CONTEXT",
+      "windowDays": 3,
+      "note": "國慶前後常見共機擾台與聯合戰備警巡；2026/9/30 國防部公布共機 21 架次、15 架次越過中線。",
+      "source": {
+        "url": "https://newtalk.tw/news/view/2026-09-30/1062812",
+        "publisher": "新頭殼"
+      },
+      "yearly": true
+    },
+    {
+      "date": "2026-10-10",
+      "name": "中華民國國慶日與總統演說",
+      "kind": "POLITICAL",
+      "windowDays": 14,
+      "note": "前例：2024 年國慶演說後 4 天（10/14），東部戰區發動「聯合利劍-2024B」圍台演習。",
+      "source": {
+        "url": "https://www.cna.com.tw/news/acn/202410140010.aspx",
+        "publisher": "中央社"
+      },
+      "yearly": true
+    },
+    {
+      "date": "2026-11-28",
+      "name": "地方公職人員選舉（九合一）投票日",
+      "kind": "CONTEXT",
+      "windowDays": 3,
+      "note": "選前選後留意對台認知作戰、軍事施壓與經貿措施；只提醒，不改變等級。",
+      "source": {
+        "url": "https://cna.com.tw/news/aipl/202608200078.aspx",
+        "publisher": "中央社"
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "name": "中國南京大屠殺死難者國家公祭日",
+      "kind": "CONTEXT",
+      "windowDays": 2,
+      "note": "2014 年全國人大常委會決定設立，每年國家級公祭；中日關係緊張時前後常見對日、涉台表態。只提醒，不改變等級。",
+      "source": {
+        "url": "https://zh.wikisource.org/wiki/%E5%85%A8%E5%9B%BD%E4%BA%BA%E6%B0%91%E4%BB%A3%E8%A1%A8%E5%A4%A7%E4%BC%9A%E5%B8%B8%E5%8A%A1%E5%A7%94%E5%91%98%E4%BC%9A%E5%85%B3%E4%BA%8E%E8%AE%BE%E7%AB%8B%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%80%E6%AD%BB%E9%9A%BE%E8%80%85%E5%9B%BD%E5%AE%B6%E5%85%AC%E7%A5%AD%E6%97%A5%E7%9A%84%E5%86%B3%E5%AE%9A",
+        "publisher": "維基文庫（全國人大常委會決定全文）"
+      },
+      "yearly": true
+    },
+    {
+      "date": "2026-12-14",
+      "name": "G20 峰會（美國邁阿密 Doral，12/14～12/15）",
+      "kind": "CONTEXT",
+      "windowDays": 3,
+      "note": "川普表示將在峰會與習近平再會面（雙方尚未正式聯合宣布）；美中元首會談前後留意台灣議題、軍售與北京施壓。只提醒，不改變等級。",
+      "source": {
+        "url": "https://thehill.com/homenews/administration/6111993-trump-xi-upcoming-meetings-apec-g20/",
+        "publisher": "The Hill"
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "name": "「正義使命-2025」圍台演習週年",
+      "kind": "CONTEXT",
+      "windowDays": 3,
+      "note": "前例：2025/12/29 東部戰區無預警宣布「正義使命-2025」演習、12/31 結束，起因是美國宣布約 111 億美元對台軍售。只提醒，不改變等級。",
+      "source": {
+        "url": "https://udn.com/news/story/124693/9237687",
+        "publisher": "聯合新聞網"
+      },
+      "yearly": true
+    },
+    {
+      "date": "2027-01-01",
+      "name": "《告台灣同胞書》發表紀念日",
+      "kind": "CONTEXT",
+      "windowDays": 3,
+      "note": "1979 年 1 月 1 日中國全國人大常委會發表，同日美中建交；2019 年 40 週年時習近平提出「習五點」。元旦前後常見對台政策表態。",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Message_to_Compatriots_in_Taiwan",
+        "publisher": "Wikipedia"
+      },
+      "yearly": true
+    },
+    {
+      "date": "2027-03-14",
+      "name": "中國《反分裂國家法》施行紀念日",
+      "kind": "CONTEXT",
+      "windowDays": 3,
+      "note": "2005 年 3 月 14 日通過施行，第 8 條明定可採「非和平方式」，中方常在週年前後重申。",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Anti-Secession_Law",
+        "publisher": "Wikipedia"
+      },
+      "yearly": true
+    },
+    {
+      "date": "2027-05-20",
+      "name": "中華民國總統就職週年",
+      "kind": "POLITICAL",
+      "windowDays": 7,
+      "note": "前例：2024 年 5 月 20 日就職後 3 天（5/23～24），東部戰區發動「聯合利劍-2024A」圍台演習。",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Joint_Sword-2024",
+        "publisher": "Wikipedia"
+      },
+      "yearly": true
+    },
+    {
+      "date": "2027-08-01",
+      "name": "中國人民解放軍建軍節",
+      "kind": "CONTEXT",
+      "windowDays": 3,
+      "note": "每年 8 月 1 日，常見軍方宣傳與人事發布。",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/People%27s_Liberation_Army_Day",
+        "publisher": "Wikipedia"
+      },
+      "yearly": true
+    }
+  ]
+}

@@ -1,0 +1,3882 @@
+{
+  "reports": [
+    {
+      "id": "ukraine-dinskaya-rosneft-depot-drone-fire-20261208",
+      "theater": "ukraine_front",
+      "title": "克拉斯諾達爾邊疆區丁斯卡亞12月8日遭無人機攻擊、油庫大火：俄地方應變中心稱5人受傷，烏克蘭監測頻道與Astra指為俄國石油公司油庫",
+      "location": {
+        "lat": 45.22,
+        "lon": 39.23,
+        "label": "丁斯卡亞（克拉斯諾達爾邊疆區）"
+      },
+      "sections": [
+        {
+          "kind": "REPORTED",
+          "label": "新進展｜丁斯卡亞遇無人機攻擊、民用設施起火",
+          "evidence": [
+            "63685a1d6987af46",
+            "2b5b072f20f60708",
+            "da1e6f71c959ca82"
+          ],
+          "text": "俄羅斯克拉斯諾達爾邊疆區應變指揮中心12月8日證實丁斯卡亞區遭無人機攻擊，稱無人機殘骸落在數處私人住宅、一家企業與一處民用基礎設施，後者起火；應變中心稱5人受傷（Meduza引述），火災規模、損害與後果仍在調查。俄方官方說法沒有指出起火設施名稱。烏克蘭監測頻道Exilenova+與Supernova+稱起火點是丁斯卡亞村的俄國石油公司（Rosneft）油庫，並發布大火與爆炸影片；Meduza稱獨立媒體Astra以開源分析確認油庫遭擊中，且此前沒有該油庫遇襲的紀錄。烏克蘭LIGA.net稱該油庫屬俄國石油公司在當地從事燃料批發零售的子公司、用於儲存油品。"
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "背景｜烏方持續打擊俄國南部燃料後勤",
+          "evidence": [
+            "63685a1d6987af46",
+            "da1e6f71c959ca82"
+          ],
+          "text": "丁斯卡亞位於克拉斯諾達爾市北方，鄰近通往黑海港口與克里米亞方向的交通線。Meduza在同文連結先前俄國因煉油廠遇襲出現汽油短缺的報導；LIGA.net提到烏克蘭總參謀部曾於12月3日證實打擊俄國最大煉油廠之一。若油庫遭擊中屬實，這可能是烏方將打擊範圍從煉油廠延伸到區域性油品儲運節點的又一例，值得注意後續是否有官方證實與衛星影像。不過，本站目前沒有證據可評估此一油庫對俄軍前線補給的實際份量，不推論其軍事影響。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "限制與數據比對",
+          "evidence": [
+            "63685a1d6987af46",
+            "2b5b072f20f60708",
+            "da1e6f71c959ca82"
+          ],
+          "text": "截至本稿，烏克蘭官方（總參謀部或安全局）未在本站讀到的報導中對丁斯卡亞事件表態，「俄國石油公司油庫」的認定來自烏方監測頻道與Astra，俄方只承認民用設施起火。受傷人數有5人與6人兩種說法，本稿採Meduza引述應變中心的5人。各報導都未寫明攻擊發生的確切時間；Meduza標示20:28但未註明時區。部分網站稱該油庫年處理量520萬噸，本站未核實，不採用。本站官方數據：烏方公布12月8日俄軍對烏發射無人機129架、飛彈0枚，屬於俄方對烏攻擊的數據，與本次烏方對俄打擊無直接關係。"
+        }
+      ],
+      "cardPoints": [
+        {
+          "kind": "REPORTED",
+          "label": "丁斯卡亞起火",
+          "text": "克拉斯諾達爾應變中心證實丁斯卡亞遭無人機攻擊，民用設施起火、5人受傷。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "指為俄油油庫",
+          "text": "烏方監測頻道與Astra稱起火點是俄國石油公司油庫，俄方未指名設施。"
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "燃料後勤目標",
+          "text": "若屬實，可能是烏方由煉油廠延伸打擊區域油品儲運節點的又一例。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "烏方未表態",
+          "text": "烏克蘭官方尚未證實此次打擊，攻擊確切時間不明。"
+        }
+      ],
+      "basis": [
+        {
+          "id": "63685a1d6987af46",
+          "contentHash": "243b8ce54817850a313b29671a520b42f75a9417742e11bc597471a90d590d1b"
+        },
+        {
+          "id": "2b5b072f20f60708",
+          "contentHash": "da5e4b0d7005960a648d878c53e24cededa5f24064ffb076a78cd1d2694ab565"
+        },
+        {
+          "id": "da1e6f71c959ca82",
+          "contentHash": "e57bd22d683f2f989cbc6e3ce4b77e5ca1e47eda47834d4e4e7d72b7983f8880"
+        }
+      ],
+      "sourceSnapshot": [
+        {
+          "id": "63685a1d6987af46",
+          "contentHash": "243b8ce54817850a313b29671a520b42f75a9417742e11bc597471a90d590d1b",
+          "url": "https://meduza.io/en/news/2026/12/08/ukrainian-drones-hit-a-depot-belonging-to-state-oil-giant-rosneft-in-southern-russia-officials-reported-five-people-injured",
+          "publisher": "Meduza（頁面標示8:28 pm，未註明時區，本稿暫以里加時間換算）",
+          "publishedAt": "2026-12-08T18:28:00.000Z",
+          "originGroup": "meduza-dinskaya-20261208",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "2b5b072f20f60708",
+          "contentHash": "da5e4b0d7005960a648d878c53e24cededa5f24064ffb076a78cd1d2694ab565",
+          "url": "https://militarnyi.com/en/news/massive-fire-oil-depot-russia-krasnodar-krai-drone-strike/",
+          "publisher": "Militarnyi（頁面標示22:46，以基輔時間換算）",
+          "publishedAt": "2026-12-08T20:46:00.000Z",
+          "originGroup": "militarnyi-dinskaya-20261208",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "da1e6f71c959ca82",
+          "contentHash": "e57bd22d683f2f989cbc6e3ce4b77e5ca1e47eda47834d4e4e7d72b7983f8880",
+          "url": "https://news.liga.net/en/war/news/drones-attacked-a-rosneft-oil-depot-in-russias-krasnodar-krai",
+          "publisher": "LIGA.net（頁面標示12月8日22:15，以基輔時間換算）",
+          "publishedAt": "2026-12-08T20:15:00.000Z",
+          "originGroup": "liga-dinskaya-20261208",
+          "sourceType": "MEDIA"
+        }
+      ],
+      "asOf": "2026-12-08T20:46:00.000Z",
+      "generatedAt": "2026-12-08T23:45:15.033Z",
+      "reviewed": true,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "iran-reuters-chinese-engineers-tem-turbine-casting-20261208",
+      "theater": "iran_gulf",
+      "title": "路透12月8日引文件稱5名中國專家曾赴德黑蘭受制裁航空引擎廠安裝精密鑄造設備：該廠被美方指供應伊朗固體彈道飛彈與革命衛隊無人機，中方稱「不了解情況」",
+      "location": {
+        "lat": 35.69,
+        "lon": 51.39,
+        "label": "德黑蘭"
+      },
+      "sections": [
+        {
+          "kind": "REPORTED",
+          "label": "新消息｜文件顯示中國專家赴TEM安裝鑄造設備",
+          "evidence": [
+            "62f703fb649d1a96"
+          ],
+          "text": "路透12月8日（以色列時報轉載）報導，依其取得的公司文件與知情人士，5名從中國前往伊朗的人員以外部「專家」身分，替伊朗「航空引擎設計製造公司」（TEM）在德黑蘭西郊的工廠安裝與調校精密鑄造設備；這類設備用於製造小型渦輪噴射引擎的複雜金屬零件，可用於飛彈與無人機，也有民用用途。文件包括TEM副主管2025年12月的信件、TEM與伊朗Pars精密零件公司2025年11月30日會議紀錄，以及Pars替5名來自「YILI」公司的「外國專家」安排住宿的信；路透研判YILI應是山東濰坊的民營精密鑄件廠山東億利動力科技，信中兩人姓名與該公司專利發明人相符。安裝原定2026年1月，約在2月28日戰爭爆發前一個月。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "各方回應",
+          "evidence": [
+            "62f703fb649d1a96"
+          ],
+          "text": "美國財政部2022年制裁TEM，稱其客戶包括主管伊朗固體燃料彈道飛彈計畫的航太工業組織（AIO），並曾為革命衛隊研製無人機；歐盟也制裁TEM。中國外交部稱「不了解」所述情況，反對把地區衝突與中國掛鉤，並稱對軍品與兩用物項出口實施嚴格管制。美國財政部與國務院只稱已對支援伊朗的網絡採取行動，未說明是否知情或將採取措施。一名匿名伊朗官員稱中國不顧美方壓力持續提供軍事協助。路透聯繫不上TEM與其他伊朗公司，山東億利與派遣專家的中國公司未回應。"
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "研判｜伊朗戰後重建飛彈與無人機產能的供應鏈",
+          "evidence": [
+            "62f703fb649d1a96"
+          ],
+          "text": "路透稱這批設備是為了補回2025年6月以色列與美國12天空襲中受損的產能。值得注意的是，在美軍持續封鎖伊朗港口、荷莫茲周邊船舶接連遇襲的情勢下，伊朗飛彈與無人機的補充能力直接影響其對波灣航運與鄰國施壓的持續力；若外國技術人員仍能協助恢復引擎零件生產，美方的封鎖與打擊效果可能被部分抵銷。不過，路透並未證實中國政府參與，這是民營企業層級的技術協助證據，不能推論為北京官方的軍事援助政策。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "限制與數據比對",
+          "evidence": [
+            "62f703fb649d1a96"
+          ],
+          "text": "路透自承無法確認：該工廠是否在今年戰爭中倖存、2025年遭擊中的是哪座工廠、工廠實際生產什麼、新設備將如何使用，以及TEM地址附近受損建築的所有者。本站只讀到以色列時報轉載的路透全文前段（約前十萬字元頁面內容），未讀到路透原站，也未讀到文件本身。本站官方數據：近7天UKMTO登錄灣區船舶遇襲7件（60日P95為12件），美軍中東海域有2艘航艦；這些與本則供應鏈報導無直接對應。"
+        }
+      ],
+      "cardPoints": [
+        {
+          "kind": "REPORTED",
+          "label": "中國專家赴伊",
+          "text": "路透引文件稱5名中國專家赴德黑蘭受制裁引擎廠TEM安裝精密鑄造設備。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "TEM遭美歐制裁",
+          "text": "美方稱TEM客戶含伊朗固體彈道飛彈主管機關，並為革命衛隊研製無人機。"
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "重建產能",
+          "text": "外國技術協助可能部分抵銷美方封鎖與打擊對伊朗飛彈無人機產能的效果。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "北京角色未證實",
+          "text": "路透未證實中國政府參與，也無法確認工廠是否在今年戰爭中倖存。"
+        }
+      ],
+      "basis": [
+        {
+          "id": "62f703fb649d1a96",
+          "contentHash": "8b84f5aef7edef3a6df872d45d2e144aaf8b366332499a4da1d15e2d94ed3877"
+        }
+      ],
+      "sourceSnapshot": [
+        {
+          "id": "62f703fb649d1a96",
+          "contentHash": "8b84f5aef7edef3a6df872d45d2e144aaf8b366332499a4da1d15e2d94ed3877",
+          "url": "https://www.timesofisrael.com/chinese-experts-went-to-iran-to-help-rebuild-missile-and-drone-factory-documents-suggest",
+          "publisher": "The Times of Israel（轉載路透，記者John Irish、Parisa Hafezi，巴黎電；頁面標示13:16，以以色列時間換算）",
+          "publishedAt": "2026-12-08T11:16:00.000Z",
+          "originGroup": "reuters-iran-tem-china-20261208",
+          "sourceType": "WIRE"
+        }
+      ],
+      "asOf": "2026-12-08T11:16:00.000Z",
+      "generatedAt": "2026-12-08T23:45:14.992Z",
+      "reviewed": true,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "global-russia-protest-japan-type25-hvgp-kamifurano-20261208",
+      "theater": "global",
+      "title": "俄外交部就日本將於北海道上富良野部署25式高速滑空彈提出抗議：稱距國後島約200公里「絕對無法接受」、揚言反制，日本防衛省預定12月11日部署",
+      "location": {
+        "lat": 43.46,
+        "lon": 142.47,
+        "label": "上富良野駐屯地（北海道）"
+      },
+      "sections": [
+        {
+          "kind": "REPORTED",
+          "label": "新進展｜俄方正式抗議並揚言反制",
+          "evidence": [
+            "254ec7b72769adaa",
+            "4c45fdbba08f16a6"
+          ],
+          "text": "俄羅斯外交部12月8日表示，已就日本計畫在北海道陸上自衛隊上富良野駐屯地部署「配備極音速彈頭的最新型中程飛彈系統」向日方提出正式抗議；塔斯社稱抗議於12月7日遞交日本駐莫斯科大使館。俄方稱該地距國後島（俄稱南千島群島、日稱北方領土）約200公里，部署「絕對無法接受」、對俄國安全構成直接威脅，並破壞東北亞和平穩定；若部署成真，俄方將採取反制措施以維持足夠防衛能力並保護國家主權，但未說明具體措施。《莫斯科時報》報導時未見日本官方回應。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "背景｜25式高速滑空彈第二個部署點",
+          "evidence": [
+            "4c45fdbba08f16a6",
+            "3a09d154b52da1df"
+          ],
+          "text": "共同社12月3日至4日報導，日本防衛省宣布將於12月11日在上富良野駐屯地部署25式高速滑空彈（HVGP），發射車等裝備已於當週四運抵；首個部署點是今年3月的靜岡縣富士駐屯地，本財年內（至2027年3月）還將部署至宮崎縣蝦野駐屯地。該彈現役射程數百公里，防衛省正研發延伸至約2000公里的改良型。這是日本依2022年國家安全戰略發展「反擊能力」的一環。陸上幕僚長荒井正芳稱選擇上富良野是因訓練環境良好、便於與鄰近部隊協同。"
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "研判｜北方領土與遠東軍事化的新摩擦點",
+          "evidence": [
+            "254ec7b72769adaa",
+            "4c45fdbba08f16a6",
+            "3a09d154b52da1df"
+          ],
+          "text": "值得注意的是，俄方抗議措辭把部署定位為對其主權的直接威脅，並與北方領土爭議連結，可能為俄軍在千島群島或遠東加強部署預留說詞。日本方面，富士、上富良野、蝦野三處部署的分布涵蓋本州、北海道與九州，顯示反擊能力不只針對單一方向。此事可能使日俄在北方領土周邊的軍事摩擦升高，但目前沒有證據顯示俄方已有具體軍事調動。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "限制",
+          "evidence": [
+            "254ec7b72769adaa",
+            "4c45fdbba08f16a6",
+            "3a09d154b52da1df"
+          ],
+          "text": "抗議遞交日期有12月7日（塔斯社）與12月8日（《莫斯科時報》稱週二提出）兩種寫法，本稿以塔斯社遞交日期為準。俄方稱「中程飛彈」與日方稱射程數百公里的現役型號有落差，俄方未說明依據。本站未讀到日本防衛省原文，部署日期依共同社轉述；12月11日部署是否如期，以及日方是否回應抗議，需後續查核。本站官方數據系統未涵蓋此戰區的量測指標；日本統合幕僚監部近7天公布中國艦機動向4則，與俄方無關。"
+        }
+      ],
+      "cardPoints": [
+        {
+          "kind": "REPORTED",
+          "label": "俄方抗議",
+          "text": "俄外交部就日本在北海道上富良野部署極音速滑空彈提出抗議，稱絕對無法接受。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "12月11日部署",
+          "text": "共同社稱防衛省預定12月11日部署25式高速滑空彈，發射車已運抵。"
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "北方領土摩擦",
+          "text": "俄方把部署與北方領土連結，可能為遠東加強部署預留說詞。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "反制未明",
+          "text": "俄方未說明反制措施內容，日方尚未見回應。"
+        }
+      ],
+      "basis": [
+        {
+          "id": "254ec7b72769adaa",
+          "contentHash": "72dd952678ced94817b218d2324b2725effd9991e8dace4362cc5ac91da77d1b"
+        },
+        {
+          "id": "4c45fdbba08f16a6",
+          "contentHash": "1774b601cfc02d57080bb590fdec710853cde663d9ec41e2ce14498cbed6ed55"
+        },
+        {
+          "id": "3a09d154b52da1df",
+          "contentHash": "6cd2fa1bd3af2269f349418f105ca3f63afd66b54f4faa2b84a8b3e5f5b47605"
+        }
+      ],
+      "sourceSnapshot": [
+        {
+          "id": "254ec7b72769adaa",
+          "contentHash": "72dd952678ced94817b218d2324b2725effd9991e8dace4362cc5ac91da77d1b",
+          "url": "https://tass.com/politics/2231387",
+          "publisher": "TASS（只知12月8日發布，未見確切時刻，日期精度為日）",
+          "publishedAt": "2026-12-08T00:00:00.000Z",
+          "originGroup": "ru-mfa-japan-protest-20261208",
+          "sourceType": "PARTY_CLAIM"
+        },
+        {
+          "id": "4c45fdbba08f16a6",
+          "contentHash": "1774b601cfc02d57080bb590fdec710853cde663d9ec41e2ce14498cbed6ed55",
+          "url": "https://www.themoscowtimes.com/2026/12/08/moscow-protests-japan-s-plan-to-deploy-hypersonic-missiles-near-disputed-islands-a812480",
+          "publisher": "The Moscow Times（頁面標示20:51莫斯科時間）",
+          "publishedAt": "2026-12-08T17:51:00.000Z",
+          "originGroup": "moscowtimes-japan-protest-20261208",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "3a09d154b52da1df",
+          "contentHash": "6cd2fa1bd3af2269f349418f105ca3f63afd66b54f4faa2b84a8b3e5f5b47605",
+          "url": "https://japantoday.com/category/national/japan-to-deploy-long-range-counterstrike-missiles-to-hokkaido-on-dec.-11",
+          "publisher": "Japan Today（共同社稿；頁面標示12月4日06:18 JST，21:11更新）",
+          "publishedAt": "2026-12-03T21:18:00.000Z",
+          "originGroup": "kyodo-type25-kamifurano-20261203",
+          "sourceType": "WIRE"
+        }
+      ],
+      "asOf": "2026-12-08T17:51:00.000Z",
+      "generatedAt": "2026-12-08T23:45:14.955Z",
+      "reviewed": true,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "taiwan-kinmen-ccg-4-ships-dec8-liaoluo-damaoshan-twin-city-20261208",
+      "title": "中國海警4船12月8日下午再闖金門限制水域近3小時：海巡署稱兩兩編隊自料羅東方、大帽山西南方進入，距上次金門侵擾僅4天，共機架次同期降至個位數",
+      "theater": "taiwan_strait",
+      "sections": [
+        {
+          "kind": "REPORTED",
+          "label": "新進展｜14531等4船分兩組進入、16時50分全數航出",
+          "text": "海巡署金馬澎分署12月8日新聞稿指出，當天中午起雷達發現金門限制水域外有船舶動態異常，研判中國海警船企圖侵入，先行調派巡防艇前推部署。中國海警「14531」、「14608」、「14530」、「14604」共4艘，約下午2時起兩兩一組，分別從料羅東方及大帽山西南方航入金門限制水域；海巡艇採取併航監控、中英文無線電廣播並全程蒐證，要求立即離開，4船於下午4時50分全數航出，歷時約2小時50分。中央社與ETtoday同日報導的船號、時間與地點，均與海巡署新聞稿一致。",
+          "evidence": [
+            "c91ad88dcb619baf",
+            "cbafe94d30f1e3f6",
+            "462a00dfb6f5cea8"
+          ]
+        },
+        {
+          "kind": "REPORTED",
+          "label": "雙方立場｜海巡稱片面改變現狀，中方本輪未見聲明",
+          "text": "海巡署重申中華民國台灣是主權獨立國家，與中華人民共和國互不隸屬，並稱中國海警以編隊侵入「企圖片面改變現狀」，增添兩岸紛擾，將以聯合情監偵手段全天候掌握動態。本輪截至撰稿時未查到中國海警局對8日行動的聲明；中方先前在11月30日由東海分局發言人稱福建海警在金門附近海域「常態執法巡查」。另據中央社8日報導，陸委會主委邱垂正在被問及近兩天共機擾台架次減少時表示，中共軍機艦自2022年起幾乎每天擾台，與台北上海雙城論壇是否舉辦沒有太多關聯，並要求中共立即停止；雙城論壇可望12月下旬舉行，仍待內政部聯審會審查。",
+          "evidence": [
+            "c91ad88dcb619baf",
+            "5e2c7c58afa0920c"
+          ]
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "研判｜海警持續施壓、軍機同步降溫，兩者分離值得注意",
+          "text": "本站12月4日報導九合一選後4艘中國海警船闖入金門，12月6日報導海警3101艦關閉AIS闖東沙；8日金門再遭4船編隊侵入，等於一週內海巡署已發布3次侵擾新聞稿，頻率偏高。值得注意的是，同一時期國防部公布的共機架次明顯下降：12月7日6時至8日6時僅3架次（1架次進入北部空域）、共艦7艘、公務船3艘，本站統計近3天共機平均2.7架次，前7天平均12.9架次。海警層級施壓持續、軍機活動降溫並存，可能反映北京區分執法與軍事兩條線；但是否與雙城論壇審查有關，邱垂正已否認有太多關聯，目前也沒有公開證據，本站不推論其意圖。",
+          "evidence": [
+            "c91ad88dcb619baf",
+            "5e2c7c58afa0920c",
+            "ea217dd03d5085b5"
+          ]
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "限制與官方數據比對",
+          "text": "海巡署新聞稿與兩家媒體均未提供今年金門侵擾累計次數，本稿不引用其他日期的累計數字。中央社與ETtoday均轉述海巡署說法，屬同源，不構成獨立觀測。比對本站官方數據：國防部共機3架次、逾越中線或進入空域1架、共艦7艘，皆低於60日P95；近72小時未提及聯合戰備警巡，近7天無具名演習、中國海事局無台海周邊軍事航行警告，日本NAVAREA XI也沒有台灣周邊射擊或演習落區；海巡署新聞稿指標近30天已有6則侵擾新聞稿。整體仍屬海警執法層級的灰色地帶行動。",
+          "evidence": [
+            "c91ad88dcb619baf",
+            "cbafe94d30f1e3f6",
+            "ea217dd03d5085b5"
+          ]
+        }
+      ],
+      "location": {
+        "lat": 24.41,
+        "lon": 118.43,
+        "label": "金門料羅東方"
+      },
+      "cardPoints": [
+        {
+          "kind": "REPORTED",
+          "label": "海警4船闖金門",
+          "text": "海巡署稱中國海警14531等4船8日下午2時起兩兩編隊自料羅東方、大帽山西南方進入金門限制水域。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "歷時近3小時",
+          "text": "海巡艇併航監控、廣播驅離，4船於下午4時50分全數航出。"
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "海警施壓、軍機降溫",
+          "text": "一週內海巡署3度發布侵擾新聞稿，同期共機近3天平均僅2.7架次，兩條線走勢分離值得注意。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "中方未見聲明",
+          "text": "本輪未查到中國海警對8日行動的聲明；與雙城論壇是否相關無公開證據。"
+        }
+      ],
+      "basis": [
+        {
+          "id": "c91ad88dcb619baf",
+          "contentHash": "77cc2b96000604411543209337fd603ee3303e98561afe96c15879dc3b9e68f9"
+        },
+        {
+          "id": "cbafe94d30f1e3f6",
+          "contentHash": "570f475ddc8ef675d3ed4d17b3da6b3d74589dbb971417b6495e1ad69b5139d9"
+        },
+        {
+          "id": "462a00dfb6f5cea8",
+          "contentHash": "7d829183d6c1e114901b0904365fc9f3d5b1f42e3662197f155fdf7e40b32ff5"
+        },
+        {
+          "id": "5e2c7c58afa0920c",
+          "contentHash": "3a9656fb1f582e48d8e516a9a9320376075648b7d94d7ee691d81f6918a2b471"
+        },
+        {
+          "id": "ea217dd03d5085b5",
+          "contentHash": "fce5849eaf9d269b53b7e0d10a9fd92e7170d74f6f1d22c0a1506e582e808949"
+        }
+      ],
+      "sourceSnapshot": [
+        {
+          "id": "c91ad88dcb619baf",
+          "contentHash": "77cc2b96000604411543209337fd603ee3303e98561afe96c15879dc3b9e68f9",
+          "url": "https://www.cga.gov.tw/GipOpen/wSite/ct?xItem=170646&ctNode=650&mp=999",
+          "publisher": "海洋委員會海巡署（金馬澎分署；只知發布日期）",
+          "publishedAt": "2026-12-07T16:00:00.000Z",
+          "originGroup": "cga-kinmen-20261208",
+          "sourceType": "OFFICIAL"
+        },
+        {
+          "id": "cbafe94d30f1e3f6",
+          "contentHash": "570f475ddc8ef675d3ed4d17b3da6b3d74589dbb971417b6495e1ad69b5139d9",
+          "url": "https://www.cna.com.tw/news/acn/202612080266.aspx",
+          "publisher": "中央社",
+          "publishedAt": "2026-12-08T10:40:00.000Z",
+          "originGroup": "cga-kinmen-20261208",
+          "sourceType": "WIRE"
+        },
+        {
+          "id": "462a00dfb6f5cea8",
+          "contentHash": "7d829183d6c1e114901b0904365fc9f3d5b1f42e3662197f155fdf7e40b32ff5",
+          "url": "https://www.ettoday.net/news/20261208/3285556.htm",
+          "publisher": "ETtoday新聞雲",
+          "publishedAt": "2026-12-08T10:49:00.000Z",
+          "originGroup": "cga-kinmen-20261208",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "5e2c7c58afa0920c",
+          "contentHash": "3a9656fb1f582e48d8e516a9a9320376075648b7d94d7ee691d81f6918a2b471",
+          "url": "https://www.cna.com.tw/news/acn/202612080183.aspx",
+          "publisher": "中央社",
+          "publishedAt": "2026-12-08T08:00:00.000Z",
+          "originGroup": "cna-mac-qiu-20261208",
+          "sourceType": "WIRE"
+        },
+        {
+          "id": "ea217dd03d5085b5",
+          "contentHash": "fce5849eaf9d269b53b7e0d10a9fd92e7170d74f6f1d22c0a1506e582e808949",
+          "url": "https://www.mnd.gov.tw/news/plaact/88428",
+          "publisher": "國防部政治作戰局（只知發布日期）",
+          "publishedAt": "2026-12-07T16:00:00.000Z",
+          "originGroup": "mnd-plaact-20261208",
+          "sourceType": "OFFICIAL"
+        }
+      ],
+      "asOf": "2026-12-08T10:49:00.000Z",
+      "generatedAt": "2026-12-08T11:45:07.859Z",
+      "reviewed": true,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "iran-qatar-umm-slal-lng-nakilat-khasab-gcc-20261208",
+      "title": "卡達外交部12月8日指控伊朗攻擊卡達液化天然氣船「烏姆薩拉勒號」：船東稱遭不明物體擊中受損、無人傷，UKMTO稱前一晚卡薩布外海LNG船起火",
+      "theater": "iran_gulf",
+      "sections": [
+        {
+          "kind": "REPORTED",
+          "label": "新進展｜卡達點名伊朗、稱「嚴重升級」",
+          "text": "據路透12月8日自杜哈發出的電訊（阿拉伯新聞網轉載）與阿布達比《國家報》同日報導，卡達外交部8日聲明，卡達國營液化天然氣運輸公司（Nakilat）所屬的液化天然氣（LNG）船「烏姆薩拉勒號」（Umm Slal，英文拼法各報略異）在波斯灣航行時遭伊朗攻擊。聲明以「最強烈措辭」譴責，稱這是「敵對行為」與「嚴重升級」，公然違反國際法與《聯合國憲章》，威脅海上安全與全球能源供應，要求伊朗立即停止對鄰國的一切敵對行動，並表示保留依國際法採取必要措施保護自身安全與利益的權利。船東Nakilat則在7日表示，該船遭「不明物體」擊中受損，船員無人受傷。",
+          "evidence": [
+            "b99da369c2aa3832",
+            "632fb023957cd90c"
+          ]
+        },
+        {
+          "kind": "REPORTED",
+          "label": "前一晚｜卡薩布東北9浬LNG船中彈起火",
+          "text": "英國海事貿易行動辦公室（UKMTO）7日通報，世界協調時間16時32分（阿聯時間20時32分），一艘出港的LNG船在阿曼卡薩布東北約9浬處遭不明彈體擊中起火，發布時火勢尚未完全控制，船員安全、未見污染；UKMTO當天上午9時15分另通報一艘油輪在海峽內遭不明彈體擊中，無損傷。《海事執行者》7日報導引海事安全顧問Vanguard Tech稱該LNG船懸掛馬紹爾群島旗，彭博稱與卡達有關，未公開船名，並指這是本月第二艘在海峽遭攻擊的LNG船。《海灣新聞》另報導，伊朗方面7日宣稱有油輪觸雷起火（三艘或四艘，各段說法不一），路透無法證實。",
+          "evidence": [
+            "55b887a62b700425",
+            "5f0dd124bf163437"
+          ]
+        },
+        {
+          "kind": "REPORTED",
+          "label": "各方反應｜海灣合作理事會稱攻擊任一成員即威脅全體",
+          "text": "《海灣新聞》8日報導，海灣合作理事會秘書長布代維（Jasem Mohamed Al Budaiwi）譴責對卡達油輪的攻擊，稱攻擊任何成員國即威脅整個理事會安全；伊朗陸軍司令哈塔米則表示若大規模敵對行動重啟，「這次打擊將重上數倍」。報導未見伊朗對卡達指控的回應或否認。同報另稱，美國副總統范斯7日表示荷莫茲附近對美軍的威脅尚不足以發動大規模作戰，但川普若改變評估可授權進一步行動；卡達表示此次攻擊破壞降溫努力。",
+          "evidence": [
+            "5f0dd124bf163437",
+            "86142d915d35d934"
+          ]
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "研判｜調停國首度公開點名，值得注意",
+          "text": "卡達是美伊之間的主要調停者，過去對荷莫茲船舶遇襲多未直接歸責；這次外交部在船東仍稱「不明物體」時即點名伊朗，並援引《聯合國憲章》保留採取措施的權利，可能顯示卡達立場轉硬，也讓調停角色受到考驗。《國家報》指出，卡達是全球第二大LNG出口國，今年稍早伊朗打擊已使拉斯拉凡兩條液化產線停擺，預計最早2029年中才能恢復，再加上海灣合作理事會表態，波灣國家是否被捲入衝突值得觀察。不過，目前沒有公開證據顯示是何種武器、自何處發射，本站不推論攻擊方式。",
+          "evidence": [
+            "b99da369c2aa3832",
+            "632fb023957cd90c",
+            "86142d915d35d934"
+          ]
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "限制與官方數據比對",
+          "text": "尚無來源明確證實「烏姆薩拉勒號」就是UKMTO所報卡薩布外海起火的LNG船，兩者時間與船型相符，但Nakilat只說在「波灣水域」受損，本站列為可能同一事件。伊朗歸責目前僅來自卡達政府，伊朗方未回應；伊朗所稱觸雷事件也未獲證實。比對本站官方數據：UKMTO近7天灣區船舶遇襲7件，低於60日P95的12件，最新一筆即7日#237；布蘭特原油最近交易日下跌，未見異常上漲；USNI 12月7日週報阿拉伯海有2艘航艦。顯示遇襲頻率仍在近期常態區間，但受害方與政治歸責出現新變化。",
+          "evidence": [
+            "b99da369c2aa3832",
+            "55b887a62b700425",
+            "5f0dd124bf163437"
+          ]
+        }
+      ],
+      "location": {
+        "lat": 26.18,
+        "lon": 56.25,
+        "label": "阿曼卡薩布外海"
+      },
+      "cardPoints": [
+        {
+          "kind": "REPORTED",
+          "label": "卡達點名伊朗",
+          "text": "卡達外交部8日稱Nakilat所屬LNG船烏姆薩拉勒號遭伊朗攻擊，屬「嚴重升級」並保留採取措施的權利。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "卡薩布外海LNG船起火",
+          "text": "UKMTO稱7日16時32分（UTC）一艘出港LNG船在卡薩布東北9浬中彈起火，船員安全。"
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "調停國立場轉硬",
+          "text": "卡達是美伊主要調停者，此次在船東仍稱「不明物體」時即歸責伊朗，可能考驗其調停角色。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "同船與否未證實",
+          "text": "尚無來源證實烏姆薩拉勒號即卡薩布外海起火船；伊朗未回應指控。"
+        }
+      ],
+      "basis": [
+        {
+          "id": "b99da369c2aa3832",
+          "contentHash": "53b3e3f9bea70a1b15a762c61537b2f6b5117e1e899ad38c9695532f71bf428a"
+        },
+        {
+          "id": "632fb023957cd90c",
+          "contentHash": "24f30eb6e0b7af43381b3f2855f08f04fcc23445ffaa8b0ea4497deda8fe88e2"
+        },
+        {
+          "id": "55b887a62b700425",
+          "contentHash": "35c8baad388a64890b8d8854803225b3fd19a4719349d6ecdaa3d9124f8b0bfc"
+        },
+        {
+          "id": "5f0dd124bf163437",
+          "contentHash": "a4b3f5348caec8ab7326f3dbb8f5911aa0d184625299ed45e984e34d293352bc"
+        },
+        {
+          "id": "86142d915d35d934",
+          "contentHash": "5cb991da0e398da77b11d8a2f4e4b061aba79b5c8b590e9eb69c3206ca3d4b21"
+        }
+      ],
+      "sourceSnapshot": [
+        {
+          "id": "b99da369c2aa3832",
+          "contentHash": "53b3e3f9bea70a1b15a762c61537b2f6b5117e1e899ad38c9695532f71bf428a",
+          "url": "https://www.arabnews.com/middle-east/qatar-condemns-iranian-attack-on-qatari-lng-tanker-3015623",
+          "publisher": "Arab News（轉載路透社杜哈電）",
+          "publishedAt": "2026-12-08T08:01:00.000Z",
+          "originGroup": "reuters-qatar-mofa-20261208",
+          "sourceType": "WIRE"
+        },
+        {
+          "id": "632fb023957cd90c",
+          "contentHash": "24f30eb6e0b7af43381b3f2855f08f04fcc23445ffaa8b0ea4497deda8fe88e2",
+          "url": "https://www.thenationalnews.com/news/gulf/2026/12/08/qatar-accuses-iran-of-hitting-lng-tanker-in-gulf/",
+          "publisher": "The National（阿布達比）",
+          "publishedAt": "2026-12-08T06:45:00.000Z",
+          "originGroup": "qatar-mofa-20261208",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "55b887a62b700425",
+          "contentHash": "35c8baad388a64890b8d8854803225b3fd19a4719349d6ecdaa3d9124f8b0bfc",
+          "url": "https://maritime-executive.com/article/lng-carrier-burns-in-strait-of-hormuz",
+          "publisher": "The Maritime Executive",
+          "publishedAt": "2026-12-07T21:29:00.000Z",
+          "originGroup": "ukmto-237-20261207",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "5f0dd124bf163437",
+          "contentHash": "a4b3f5348caec8ab7326f3dbb8f5911aa0d184625299ed45e984e34d293352bc",
+          "url": "https://gulfnews.com/world/mena/middle-east-war-9-things-uae-residents-need-to-know-today-december-8-1.500775334",
+          "publisher": "Gulf News（頁面標示更新時間13:20，時區未標，推定阿聯時間）",
+          "publishedAt": "2026-12-08T09:20:00.000Z",
+          "originGroup": "gulfnews-roundup-20261208",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "86142d915d35d934",
+          "contentHash": "5cb991da0e398da77b11d8a2f4e4b061aba79b5c8b590e9eb69c3206ca3d4b21",
+          "url": "https://gulfnews.com/world/gulf/qatar/could-iran-s-tanker-attacks-draw-gulf-states-into-the-conflict-1.500775396",
+          "publisher": "Gulf News（頁面標示更新時間14:56，時區未標，推定阿聯時間）",
+          "publishedAt": "2026-12-08T10:56:00.000Z",
+          "originGroup": "gulfnews-analysis-20261208",
+          "sourceType": "MEDIA"
+        }
+      ],
+      "asOf": "2026-12-08T10:56:00.000Z",
+      "generatedAt": "2026-12-08T11:45:07.812Z",
+      "reviewed": true,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "ukraine-uk-storm-shadow-package-january-burnham-zelensky-20261207",
+      "title": "英國12月7日宣布再援烏一批「風暴之影」巡弋飛彈、明年1月起交付：國防大臣斯特里廷稱回應普丁在歐洲的混合攻擊，數量未公開",
+      "theater": "ukraine_front",
+      "sections": [
+        {
+          "kind": "REPORTED",
+          "label": "新進展｜英國批准新一批風暴之影",
+          "text": "美國合眾國際社（UPI）12月7日報導，英國國防大臣斯特里廷（Wes Streeting）當天在下議院表示，首相伯納姆（Andy Burnham）已批准一批「相當規模」的風暴之影（Storm Shadow）巡弋飛彈援助烏克蘭，稱是對普丁「透過在歐洲各地的混合攻擊分化並嚇阻烏克蘭盟友」的直接回應，數量足以維持烏方庫存，但未公布具體數量。《獨立報》直播頁（UTC 19時15分更新）稱，伯納姆在倫敦的烏克蘭峰會上宣布新一批飛彈將自明年1月起交付；斯特里廷並稱，烏克蘭進入嚴冬，未來數週至關重要，且有明年初美國主導新一輪和談的說法。",
+          "evidence": [
+            "4983b9cdf8b21220",
+            "7b283f00cd4ffc61"
+          ]
+        },
+        {
+          "kind": "REPORTED",
+          "label": "背景｜澤倫斯基訪英與唐寧街會談",
+          "text": "英國首相府12月7日發布的會談紀要稱，伯納姆當天下午在唐寧街會見澤倫斯基，後者先在倫敦出席第五屆克里米亞平台議會峰會。雙方呼籲俄羅斯認真參與和談，同意任何和平都須有具體的安全保證；伯納姆呼籲夥伴持續對俄施加財政壓力，包括與歐洲夥伴推動動用凍結的俄國資產。紀要本身未提及飛彈。《獨立報》稱澤倫斯基12月6日抵達布萊茲諾頓空軍基地，展開兩天訪問；他在查塔姆研究所呼籲美國「停止搖擺」。UPI稱斯特里廷表示飛彈並非澤倫斯基要求更多長程火力的唯一成果，但未說明其他項目。",
+          "evidence": [
+            "4983b9cdf8b21220",
+            "7b283f00cd4ffc61",
+            "11e7a5551999ac6d"
+          ]
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "研判｜補充長程打擊庫存，政治訊號大於數量",
+          "text": "風暴之影是英國自2023年起提供烏克蘭的空射巡弋飛彈。英方未公開數量，僅稱足以「維持庫存」，因此無法判斷這批援助會增加打擊頻率，或只是補充消耗。值得注意的是，英方把援助直接連結到俄方在歐洲的「混合攻擊」，並與首相府紀要中的凍結資產、安全保證一起提出，可能是在和談傳聞升溫前，向俄方表明歐洲支援不會中斷。英方的說法沒有提到使用範圍是否改變，本站不推論這批飛彈的打擊目標。",
+          "evidence": [
+            "4983b9cdf8b21220",
+            "11e7a5551999ac6d"
+          ]
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "限制與官方數據比對",
+          "text": "交付時程（1月）來自《獨立報》與UPI轉述伯納姆在峰會的說法，首相府紀要未提飛彈；英國國防部原始聲明與下議院紀錄本輪未讀取。UPI發稿時間標為13時45分，推定為美東時間；首相府紀要只知日期。《獨立報》直播頁另提及德國聯邦情報局、烏軍總司令對傷亡的說法等，均未獨立核實，本稿未採用。俄方對此尚無本輪讀到的回應。官方數據比對：烏空軍公布12月7日無人機114架、飛彈0枚，7日日均104，低於60日P95的360，與本稿外交援助事件無直接對應。",
+          "evidence": [
+            "4983b9cdf8b21220",
+            "7b283f00cd4ffc61",
+            "11e7a5551999ac6d"
+          ]
+        }
+      ],
+      "location": {
+        "lat": 51.5034,
+        "lon": -0.1276,
+        "label": "倫敦唐寧街"
+      },
+      "cardPoints": [
+        {
+          "kind": "REPORTED",
+          "label": "英國再援風暴之影",
+          "text": "斯特里廷12月7日在下議院稱首相已批准一批相當規模的風暴之影，數量未公開。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "明年1月起交付",
+          "text": "伯納姆在倫敦烏克蘭峰會宣布新一批飛彈自明年1月起交付。"
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "連結混合攻擊與和談",
+          "text": "英方把援助連結到俄方混合攻擊，可能在和談傳聞前表明支援不中斷。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "數量與用途不明",
+          "text": "英方只稱足以維持庫存，未提使用範圍，首相府紀要未提飛彈。"
+        }
+      ],
+      "basis": [
+        {
+          "id": "4983b9cdf8b21220",
+          "contentHash": "75e213c167f6b222068b1c131804230b885e67d281c02aa6d2b048e904a1366f"
+        },
+        {
+          "id": "7b283f00cd4ffc61",
+          "contentHash": "e3c125a90f18806989ebb22891dd4d8fb0ab4b9e30d5b20b4c351182185c9df8"
+        },
+        {
+          "id": "11e7a5551999ac6d",
+          "contentHash": "a14ca68140162d23666d6013046efb6e948dcd919d6dd9f157ca87eb497e8cfd"
+        }
+      ],
+      "sourceSnapshot": [
+        {
+          "id": "4983b9cdf8b21220",
+          "contentHash": "75e213c167f6b222068b1c131804230b885e67d281c02aa6d2b048e904a1366f",
+          "url": "https://www.upi.com/Top_News/World-News/2026/12/07/supply-storm-shadow-missiles-ukraine-burnham-zelensky-meeting/5341796666917",
+          "publisher": "UPI（12月7日13:45，推定美東時間）",
+          "publishedAt": "2026-12-07T18:45:00.000Z",
+          "originGroup": "uk-storm-shadow-20261207",
+          "sourceType": "WIRE"
+        },
+        {
+          "id": "7b283f00cd4ffc61",
+          "contentHash": "e3c125a90f18806989ebb22891dd4d8fb0ab4b9e30d5b20b4c351182185c9df8",
+          "url": "https://uk.news.yahoo.com/ukraine-russia-war-latest-zelensky-033631566.html",
+          "publisher": "The Independent（Yahoo News UK轉載直播頁，UTC 19:15更新）",
+          "publishedAt": "2026-12-07T19:15:00.000Z",
+          "originGroup": "uk-storm-shadow-20261207",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "11e7a5551999ac6d",
+          "contentHash": "a14ca68140162d23666d6013046efb6e948dcd919d6dd9f157ca87eb497e8cfd",
+          "url": "https://www.gov.uk/government/news/pm-meeting-with-president-zelenskyy-of-ukraine-7-december-2026",
+          "publisher": "英國首相府（僅知日期12月7日）",
+          "publishedAt": "2026-12-07T00:00:00.000Z",
+          "originGroup": "uk-no10-readout-20261207",
+          "sourceType": "OFFICIAL"
+        }
+      ],
+      "asOf": "2026-12-07T19:15:00.000Z",
+      "generatedAt": "2026-12-07T23:45:12.814Z",
+      "reviewed": true,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "taiwan-batanes-tansuo2-dianke1-exit-eez-beidiao996-20261208",
+      "title": "菲海巡稱探索二號、電科1號12月7日晨已駛離菲專屬經濟海域：北調996仍在伊特巴亞特約52浬處、正遠離巴丹",
+      "theater": "taiwan_strait",
+      "sections": [
+        {
+          "kind": "REPORTED",
+          "label": "新進展｜兩艘中國科研測試船駛出菲專屬經濟海域",
+          "text": "《菲律賓星報》12月8日（菲律賓時間）引述菲律賓海巡西菲律賓海發言人塔瑞耶拉（Jay Tarriela）稱，中國深海科研船「探索二號」在伊洛科斯北部外海滯留11天後，已駛離菲國專屬經濟海域；菲海巡最後一次於12月7日6時36分在距布爾戈斯208.4浬處發現該船。中國電子科技集團的試驗船「電科1號」也已離開專屬經濟海域，以6.3節航速向西、朝中國方向航行，距離約177.5浬。菲律賓新聞網站PhilNews同日引述菲海巡，稱週一（12月7日）上午兩船均已在專屬經濟海域外。",
+          "evidence": [
+            "1cee8905d529cf9d",
+            "d2b096d7693276c8"
+          ]
+        },
+        {
+          "kind": "REPORTED",
+          "label": "巴丹｜北調996仍在菲海域、正遠離",
+          "text": "同一報導稱，12月4日進入菲專屬經濟海域的測試船「北調996」仍在菲國海域內，6時19分位於距巴丹省伊特巴亞特島51.95浬處（報導未寫日期），菲海巡研判該船正在遠離巴丹。本站12月7日報導時，菲方公布的位置為伊特巴亞特西北約54.67浬。塔瑞耶拉稱中方船隻撤離是菲方公開揭露中方行為的成果，並提到美國與歐盟的譴責；他並稱馬格巴努亞號會留在附近驅離中國船隻。歐盟聲明稱中國海警4304號對馬格巴努亞號的危險行動破壞區域穩定，呼籲遵守《聯合國海洋法公約》海洋科學研究規定。",
+          "evidence": [
+            "1cee8905d529cf9d",
+            "d2b096d7693276c8"
+          ]
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "研判｜一輪北呂宋科研船事件告一段落，但巴士海峽仍有一船",
+          "text": "探索二號、電科1號駛離，代表自11月下旬起在伊洛科斯北部外海、並曾兩度引發中國海警水砲事件的這一輪對峙，在菲方定位上已結束。值得注意的是，菲方把撤離歸因於公開揭露與國際譴責，但中方沒有說明撤離原因，也可能只是預定作業結束，本站無法判斷因果。北調996兩個時點的距離（約54.67浬與51.95浬）只代表菲方公布的單一位置，數字變小不等於它更靠近島嶼，因方位與時間不同無法比較；它仍在巴士海峽南側，台灣與菲律賓之間的水道附近，後續是否確實離開仍待菲方更新。",
+          "evidence": [
+            "1cee8905d529cf9d",
+            "d2b096d7693276c8"
+          ]
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "限制與官方數據比對",
+          "text": "兩則來源都轉述菲海巡發言人，屬同一來源鏈，不算獨立觀測；菲海巡原始社群貼文、拉普勒（Rappler）與《馬來亞商業洞察》本輪讀取均遭403。北調996的6時19分位置未寫日期，PhilNews寫約51.9浬、未寫參考點細節；電科1號的177.5浬參考點報導未明。中方未就撤離發表說法。比對本站官方數據：國防部12月6日22時（UTC）公布共艦6艘、共機3架次，均低於60日P95；近7天無中國海事局台海軍事航行警告、日本NAVAREA XI無台灣周邊射擊公告。這些數據未涵蓋巴士海峽以南科研船活動，無直接對應。",
+          "evidence": [
+            "1cee8905d529cf9d",
+            "d2b096d7693276c8"
+          ]
+        }
+      ],
+      "location": {
+        "lat": 20.79,
+        "lon": 121.84,
+        "label": "伊特巴亞特島（巴丹群島）"
+      },
+      "cardPoints": [
+        {
+          "kind": "REPORTED",
+          "label": "探索二號滯留11天後駛離",
+          "text": "菲海巡稱探索二號12月7日6時36分已在距布爾戈斯208.4浬、專屬經濟海域外。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "電科1號向西返中國",
+          "text": "電科1號以6.3節向西，已離開菲專屬經濟海域。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "北調996仍在巴丹外海",
+          "text": "北調996距伊特巴亞特51.95浬，菲方稱正在遠離巴丹。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "單一菲方來源鏈",
+          "text": "兩則報導都轉述菲海巡發言人，中方未說明撤離原因。"
+        }
+      ],
+      "basis": [
+        {
+          "id": "1cee8905d529cf9d",
+          "contentHash": "3bd1a6160e0c9ced89412975ca4919574c9a531f949858aaa5d967a5e391d4f6"
+        },
+        {
+          "id": "d2b096d7693276c8",
+          "contentHash": "a0462a0a122a251bb5b0df63b32f4bbfbac274f3d845e8a9bdb4b0245db1e790"
+        }
+      ],
+      "sourceSnapshot": [
+        {
+          "id": "1cee8905d529cf9d",
+          "contentHash": "3bd1a6160e0c9ced89412975ca4919574c9a531f949858aaa5d967a5e391d4f6",
+          "url": "https://www.philstar.com/headlines/2026/12/08/2575420/china-research-vessels-retreat-philippines-waters",
+          "publisher": "The Philippine Star（菲律賓時間12月8日00:00）",
+          "publishedAt": "2026-12-07T16:00:00.000Z",
+          "originGroup": "pcg-tarriela-20261207",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "d2b096d7693276c8",
+          "contentHash": "a0462a0a122a251bb5b0df63b32f4bbfbac274f3d845e8a9bdb4b0245db1e790",
+          "url": "https://philnews.ph/2026/12/07/pcg-chinese-research-ships-retreat-after-water-cannon-incident-off-ilocos-norte",
+          "publisher": "PhilNews（僅知日期12月7日，時刻不明）",
+          "publishedAt": "2026-12-07T00:00:00.000Z",
+          "originGroup": "pcg-tarriela-20261207",
+          "sourceType": "MEDIA"
+        }
+      ],
+      "asOf": "2026-12-07T16:00:00.000Z",
+      "generatedAt": "2026-12-07T23:45:12.768Z",
+      "reviewed": true,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "ukraine-naftogaz-kharkiv-poltava-gas-izium-kab-114-drones-20261207",
+      "title": "俄軍12月7日夜間至上午打擊哈爾科夫、波爾塔瓦州烏克蘭國家油氣公司天然氣生產設施、1名員工死亡：伊久姆遭導引炸彈2死逾14傷，烏空軍稱114架無人機19處遭命中",
+      "theater": "ukraine_front",
+      "sections": [
+        {
+          "kind": "REPORTED",
+          "label": "新進展｜國家油氣公司兩州天然氣設施遇襲",
+          "text": "烏克蘭國家油氣公司（Naftogaz）12月7日在Telegram表示，俄軍打擊其位於哈爾科夫州的一處天然氣生產設施，1名員工當場死亡、3人受傷（其中1人重傷）；同日上午稍早，該公司在波爾塔瓦州的其他設施也遭攻擊，引發大火，特種機具與設備被毀，波爾塔瓦部分未提傷亡（LB.ua，基輔時間11時11分）。烏克蘭總理在Telegram稱俄軍「刻意鎖定能源部門」，夜間打擊基輔市、基輔州與哈爾科夫州的高壓變電站及供熱發電設施，以及波爾塔瓦、哈爾科夫州天然氣生產設施；哈爾科夫一處鐵路設施與第聶伯彼得羅夫斯克州一列貨運列車也遭攻擊（ua.news轉述）。",
+          "evidence": [
+            "8011392292d65b49",
+            "79bb356ac01f52bc"
+          ]
+        },
+        {
+          "kind": "REPORTED",
+          "label": "同日｜伊久姆、克里維里赫平民傷亡",
+          "text": "LB.ua稱，哈爾科夫州伊久姆私人住宅區遭導引航空炸彈擊中，2人死亡、截至10時58分15人受傷；哈爾科夫州一日共3死23傷，含3名兒童。ua.news引總理說法為伊久姆2名婦女死亡、14人受傷（含4名兒童），克里維里赫一棟五層住宅遭無人機擊中1死6傷，兩來源的伊久姆受傷人數因統計時點不同而有出入。烏空軍稱，俄軍夜間發射114架攻擊無人機，其中78架為噴射式「見證者」，至8時擊落或壓制88架（含噴射式56架），19處遭命中、6處有殘骸落下，攻擊仍在持續（國際文傳電訊烏克蘭，9時03分）。",
+          "evidence": [
+            "8011392292d65b49",
+            "79bb356ac01f52bc",
+            "5db6bbe5e2abf2be"
+          ]
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "研判｜攻擊規模不大，但持續鎖定天然氣與電力",
+          "text": "本輪只有無人機（114架）、沒有飛彈，規模低於本站12月1日、5日報導烏空軍所稱含數十枚巡弋飛彈的大規模空襲。值得注意的是，即使規模較小，俄軍仍同時打擊天然氣生產、變電站與供熱發電設施，以及鐵路，且噴射式無人機占比約七成，截至8時的擊落壓制比例約77%。冬季天然氣生產設施受損可能影響供暖用氣，但國家油氣公司未說明減產程度，本站不推估產量損失。",
+          "evidence": [
+            "8011392292d65b49",
+            "79bb356ac01f52bc",
+            "5db6bbe5e2abf2be"
+          ]
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "限制與官方數據比對",
+          "text": "傷亡與受損資訊均來自烏方官方與國家油氣公司，沒有獨立核實；哈爾科夫州天然氣設施的具體地點未公開。三家烏克蘭媒體的時間戳以基輔時間（UTC+2）理解換算。本站官方數據：烏空軍公布12月7日無人機114架、飛彈0枚，7日日均104，低於60日P95的360；近3天平均129.7架／枚、前7天平均111.7，未達明顯爬升。俄國防部另稱夜間擊落210架烏軍無人機，與本稿事件無直接對應，未納入。",
+          "evidence": [
+            "8011392292d65b49",
+            "5db6bbe5e2abf2be"
+          ]
+        }
+      ],
+      "location": {
+        "lat": 49.21,
+        "lon": 37.26,
+        "label": "伊久姆（哈爾科夫州）"
+      },
+      "cardPoints": [
+        {
+          "kind": "REPORTED",
+          "label": "天然氣設施1死3傷",
+          "text": "國家油氣公司稱哈爾科夫州天然氣生產設施遇襲1名員工死亡、3傷；波爾塔瓦州設施大火、設備被毀。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "伊久姆遭導引炸彈",
+          "text": "伊久姆住宅區遭導引航空炸彈擊中2死，受傷人數各來源14至15人。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "114架無人機19處命中",
+          "text": "烏空軍稱俄軍夜間發射114架無人機、78架噴射式，擊落壓制88架，19處遭命中。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "減產程度未公開",
+          "text": "國家油氣公司未說明天然氣產量影響，傷亡數字均為烏方說法。"
+        }
+      ],
+      "basis": [
+        {
+          "id": "8011392292d65b49",
+          "contentHash": "2d63189ed7c27c6a81ada29713b4d66ba0e95d818ada982edb8148f01a4fa2ca"
+        },
+        {
+          "id": "79bb356ac01f52bc",
+          "contentHash": "b57bdb0ae1b953687c392132e4ff550a70a022b8fc5ca78642fea0187a481be5"
+        },
+        {
+          "id": "5db6bbe5e2abf2be",
+          "contentHash": "34f02c1187061cf956dd5ad80800f518c100074d9e7a7dae2ee9c5a043989e8e"
+        }
+      ],
+      "sourceSnapshot": [
+        {
+          "id": "8011392292d65b49",
+          "contentHash": "2d63189ed7c27c6a81ada29713b4d66ba0e95d818ada982edb8148f01a4fa2ca",
+          "url": "https://en.lb.ua/news/2026/12/07/53260_russia_strikes_naftogaz_gas.html",
+          "publisher": "LB.ua（基輔時間12月7日11:11）",
+          "publishedAt": "2026-12-07T09:11:00.000Z",
+          "originGroup": "naftogaz-telegram-20261207",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "79bb356ac01f52bc",
+          "contentHash": "b57bdb0ae1b953687c392132e4ff550a70a022b8fc5ca78642fea0187a481be5",
+          "url": "https://ua.news/en/ukraine/rosiia-tsilespriamovano-atakuie-pidstantsiyi-gazovidobutok-ta-obiekti-generatsiyi",
+          "publisher": "ua.news（12月7日13:24，以基輔時間理解）",
+          "publishedAt": "2026-12-07T11:24:00.000Z",
+          "originGroup": "ua-pm-telegram-20261207",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "5db6bbe5e2abf2be",
+          "contentHash": "34f02c1187061cf956dd5ad80800f518c100074d9e7a7dae2ee9c5a043989e8e",
+          "url": "https://en.interfax.com.ua/news/general/1247991.html",
+          "publisher": "國際文傳電訊烏克蘭（Interfax-Ukraine，12月7日09:03，以基輔時間理解）",
+          "publishedAt": "2026-12-07T07:03:00.000Z",
+          "originGroup": "ua-air-force-20261207",
+          "sourceType": "WIRE"
+        }
+      ],
+      "asOf": "2026-12-07T11:24:00.000Z",
+      "generatedAt": "2026-12-07T11:45:09.233Z",
+      "reviewed": true,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "iran-centcom-fogas-disabled-f16-incorrect-targeting-khor-fakkan-20261207",
+      "title": "美軍12月6日以精準彈藥癱瘓闖封鎖的安哥拉籍油輪Fogas號：中央司令部初步認定F-16墜海肇因美軍友機「錯誤鎖定」，同日UKMTO稱霍爾法坎外海錨泊油輪遭不明彈體擊中",
+      "theater": "iran_gulf",
+      "sections": [
+        {
+          "kind": "REPORTED",
+          "label": "新進展｜美軍癱瘓試圖突破封鎖的Fogas號",
+          "text": "美國中央司令部12月6日（週日）表示，一架美軍飛機在警告船員後，以精準彈藥癱瘓在阿曼灣航行的安哥拉籍油輪Fogas號，沒有船員受傷的通報。中央司令部稱，該船駛離伊朗港口後「多次試圖規避」美軍、船員一再無視美軍指示，企圖突破對伊朗的海上封鎖；並稱自7月以來美軍已令166艘商船改道、癱瘓7艘拒不配合的船隻，封鎖阻止伊朗出口逾350億美元原油（ABC News直播頁美東15時27分、Fox News轉述）。Fox News引油輪追蹤網站TankerTrackers稱Fogas為與伊朗有關的液化石油氣船，9月仍曾供應燃料給葉門胡塞，但中央司令部本身未作此說。",
+          "evidence": [
+            "c9530b942bcb70f7",
+            "1eaf697227c4c72e"
+          ]
+        },
+        {
+          "kind": "REPORTED",
+          "label": "新進展｜F-16墜海初步認定為美軍「錯誤鎖定」",
+          "text": "中央司令部同日發布初步評估：12月4日在荷莫茲海峽附近墜海的美軍F-16，飛行員是因另一架美軍飛機的「錯誤鎖定」（incorrect targeting）而緊急彈射，事發時處於革命衛隊多次發射無人機與飛彈後「高度動態的作戰環境」，完整調查仍在進行，飛行員狀況良好（路透經Cyprus Mail轉載、AeroTime）。五角大廈發言人帕內爾稱，國防部將不再使用「友軍誤擊」一詞，改稱「錯誤鎖定」（AeroTime）。這證實了本站12月5日引美媒知情人士的初步說法；伊朗軍方先前稱美機遭另一架美軍F-16誤擊，半官方媒體Mehr則曾稱由伊朗防空系統擊落後撤回。",
+          "evidence": [
+            "db0e0c603d98c890",
+            "17410eb629c79ffa"
+          ]
+        },
+        {
+          "kind": "REPORTED",
+          "label": "同日｜霍爾法坎外海錨泊油輪遭擊中",
+          "text": "英國海事貿易行動辦公室（UKMTO）12月6日通報，一艘油輪在阿聯霍爾法坎以東約13浬錨泊時遭「不明彈體」擊中，船員全數安全，未見環境影響，攻擊者未確認（Iran International 12時20分UTC轉述）。ABC News另引UKMTO稱，同日阿曼蘇哈爾外海發生一起「涉及液化石油氣船與軍事力量」的海事保安事件、無人傷亡，並稱週五以來共6起油輪事件、其中5起列為攻擊。",
+          "evidence": [
+            "c9530b942bcb70f7",
+            "bcd3cc8168cbb152"
+          ]
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "研判｜封鎖執行升級，攻擊者仍不明",
+          "text": "中央司令部的數字從本站12月4日引述的「163艘改道」增至166艘，並首次公開「癱瘓7艘」的累計數，顯示美軍在攔阻之外更常動用武力迫停船隻。值得注意的是，UKMTO所稱蘇哈爾外海「液化石油氣船與軍事力量」事件，可能就是Fogas號遭美軍癱瘓，但目前沒有來源明確對應，本站不作此認定。F-16一案美方已排除伊朗擊落，但未說明肇事機型、武器與當時任務，伊朗方面的擊落說法因此失去依據。霍爾法坎錨地位於荷莫茲以南阿曼灣西岸，若攻擊持續向南延伸到錨泊區，可能進一步推高航運保險與改道成本，但攻擊者身分未確認前不宜歸咎任何一方。",
+          "evidence": [
+            "c9530b942bcb70f7",
+            "1eaf697227c4c72e",
+            "db0e0c603d98c890",
+            "bcd3cc8168cbb152"
+          ]
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "限制與官方數據比對",
+          "text": "中央司令部官網新聞稿本輪讀取遭HTTP 403，Fogas號內容依ABC News與Fox News轉述，Fogas船旗以外的船籍資料來自TankerTrackers與海事媒體，未獨立核實。F-16評估為初步結論。霍爾法坎事件只知UKMTO簡短通報，未知船名與損害。本站官方數據：UKMTO近7天灣區船舶遇襲6件，低於60日P95的12件，最新為12月6日阿曼灣UKMTO第234號通報；USNI 11月30日週報中東海域有2艘航艦，達觸發門檻。",
+          "evidence": [
+            "c9530b942bcb70f7",
+            "1eaf697227c4c72e",
+            "db0e0c603d98c890",
+            "17410eb629c79ffa",
+            "bcd3cc8168cbb152"
+          ]
+        }
+      ],
+      "location": {
+        "lat": 25.34,
+        "lon": 56.36,
+        "label": "霍爾法坎（阿聯）"
+      },
+      "cardPoints": [
+        {
+          "kind": "REPORTED",
+          "label": "美軍癱瘓油輪Fogas號",
+          "text": "中央司令部稱12月6日以精準彈藥癱瘓闖封鎖的安哥拉籍Fogas號，無船員受傷；7月以來改道166艘、癱瘓7艘。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "F-16為美軍錯誤鎖定",
+          "text": "中央司令部初步評估：12月4日F-16墜海因另一架美機「錯誤鎖定」，飛行員狀況良好，調查持續。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "霍爾法坎外海油輪遇襲",
+          "text": "UKMTO稱一艘油輪6日在霍爾法坎以東13浬錨泊時遭不明彈體擊中，船員安全，攻擊者不明。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "多處細節未公開",
+          "text": "美方未說明肇事機型與武器；蘇哈爾外海事件是否即Fogas號無法確認。"
+        }
+      ],
+      "basis": [
+        {
+          "id": "c9530b942bcb70f7",
+          "contentHash": "fc2a77c42285421b0dfb18e38d96f95dc74964f897c8dca78f8dbd44f07eefac"
+        },
+        {
+          "id": "1eaf697227c4c72e",
+          "contentHash": "bfd9a221714338d1e09f75238c5ef3e3c008247c8482fe3c56d6506755fec895"
+        },
+        {
+          "id": "db0e0c603d98c890",
+          "contentHash": "daa7eb69be2a403b390cab9da09e0ff1172b4e84b542dc6383359db48cfa6b5c"
+        },
+        {
+          "id": "17410eb629c79ffa",
+          "contentHash": "428710fa399405336e0d639de2a54292d3fa5cef31b2319ca10e4cfa07298d71"
+        },
+        {
+          "id": "bcd3cc8168cbb152",
+          "contentHash": "8617d1efd8f5af89bde372d08a4685893f4dbc79446d617fb98d938967d4abc8"
+        }
+      ],
+      "sourceSnapshot": [
+        {
+          "id": "c9530b942bcb70f7",
+          "contentHash": "fc2a77c42285421b0dfb18e38d96f95dc74964f897c8dca78f8dbd44f07eefac",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913",
+          "publisher": "ABC News（直播頁，最新條目美東12月6日17:22）",
+          "publishedAt": "2026-12-06T22:22:00.000Z",
+          "originGroup": "abc-iran-live-20261206",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "1eaf697227c4c72e",
+          "contentHash": "bfd9a221714338d1e09f75238c5ef3e3c008247c8482fe3c56d6506755fec895",
+          "url": "https://www.foxnews.com/world/us-strikes-iran-linked-tanker-gulf-oman-crew-repeatedly-ignores-blockade-warnings",
+          "publisher": "Fox News（美東12月6日18:17發布、21:20更新）",
+          "publishedAt": "2026-12-06T23:17:00.000Z",
+          "originGroup": "centcom-fogas-20261206",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "db0e0c603d98c890",
+          "contentHash": "daa7eb69be2a403b390cab9da09e0ff1172b4e84b542dc6383359db48cfa6b5c",
+          "url": "https://cyprus-mail.com/2026/12/07/us-military-says-incorrect-targeting-by-another-aircraft-brought-down-f-16-near-hormuz",
+          "publisher": "路透（Cyprus Mail轉載，當地時間12月7日08:19）",
+          "publishedAt": "2026-12-07T06:19:00.000Z",
+          "originGroup": "centcom-f16-assessment-20261206",
+          "sourceType": "WIRE"
+        },
+        {
+          "id": "17410eb629c79ffa",
+          "contentHash": "428710fa399405336e0d639de2a54292d3fa5cef31b2319ca10e4cfa07298d71",
+          "url": "https://www.aerotime.aero/articles/usaf-f16-loss-oman-friendly-fire-iran",
+          "publisher": "AeroTime（12月7日09:22 GMT+2）",
+          "publishedAt": "2026-12-07T07:22:00.000Z",
+          "originGroup": "centcom-f16-assessment-20261206",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "bcd3cc8168cbb152",
+          "contentHash": "8617d1efd8f5af89bde372d08a4685893f4dbc79446d617fb98d938967d4abc8",
+          "url": "https://www.iranintl.com/en/202612064732",
+          "publisher": "Iran International（12月6日12:20 UTC，15:27更新）",
+          "publishedAt": "2026-12-06T12:20:00.000Z",
+          "originGroup": "ukmto-khor-fakkan-20261206",
+          "sourceType": "MEDIA"
+        }
+      ],
+      "asOf": "2026-12-07T07:22:00.000Z",
+      "generatedAt": "2026-12-07T11:45:09.186Z",
+      "reviewed": true,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "ukraine-redkino-plant-third-strike-decilin-sobyanin-484-20261206",
+      "title": "特維爾州雷德金諾實驗工廠12月6日凌晨今年第三度遇襲起火：烏方稱該廠生產Kh-55／Kh-101巡弋飛彈燃料成分，州長稱擊退無人機、一處廠房火勢撲滅",
+      "theater": "ukraine_front",
+      "sections": [
+        {
+          "kind": "REPORTED",
+          "label": "新進展｜雷德金諾工廠凌晨遭無人機攻擊起火",
+          "text": "俄國獨立Telegram頻道Astra報導，12月6日凌晨約2時（當地時間），特維爾州科納科沃區雷德金諾居民聽到爆炸、無人機與飛彈飛越及防空射擊聲，影片拍到天空火光，防空警報在攻擊開始後才響起；Astra稱工廠區域起火，並將火點地理定位在該廠所在的札沃茨卡亞街（烏克蘭國家通訊社Ukrinform、LB.ua轉述）。特維爾州長科羅廖夫稱無人機攻擊已被擊退，「擊退過程」造成一處廠房起火、已撲滅，無人受傷，殘骸落在雷德金諾使數棟民宅窗戶受損，但他沒有點名該工廠（Euromaidan Press轉述）。截至Euromaidan Press下午更新時，烏克蘭總參謀部尚未對此表態。",
+          "evidence": [
+            "a0d3a32b07f66cde",
+            "d717b12b58925ed9",
+            "8c28ab629bb0da6d"
+          ]
+        },
+        {
+          "kind": "REPORTED",
+          "label": "背景｜烏方稱生產巡弋飛彈燃料成分，今年第三次遇襲",
+          "text": "雷德金諾實驗工廠創立於1902年，生產40多種化學產品；烏方稱其生產Kh-55、Kh-101巡弋飛彈所用的Decilin-M燃料成分，以及作為固體火箭發動機燃燒催化劑的二茂鐵衍生物（Ukrinform）。Euromaidan Press整理，該廠今年2月曾遭烏克蘭安全局「阿爾法」單位無人機攻擊，10月9日烏總參謀部也宣稱打擊該廠，此次為十個月內第三度遇襲。同一時段，莫斯科市長索比亞寧稱12月5日14時至6日8時30分共有484架無人機飛向莫斯科地區，大多遭攔截（LB.ua轉述），但未說明與雷德金諾攻擊的關聯。",
+          "evidence": [
+            "a0d3a32b07f66cde",
+            "d717b12b58925ed9",
+            "8c28ab629bb0da6d"
+          ]
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "研判｜鎖定巡弋飛彈供應鏈，效果難以評估",
+          "text": "Kh-101是俄軍近期對烏克蘭基輔、卡尼夫等地大規模空襲的主力巡弋飛彈之一；本站12月5日報導烏空軍稱單次空襲即有25枚Kh-101。烏方反覆打擊同一燃料成分工廠，可能意在拖慢巡弋飛彈生產，屬本月以來對俄軍工與炸藥供應鏈長程打擊的一環（12月4日捷爾任斯克炸藥廠與尤加涅茨兵工庫）。但同一工廠十個月內三度遇襲，也可能表示前兩次未造成長期停產。目前只有州長所稱「一處廠房」起火的說法與Astra的火點定位，沒有可公開核對的衛星影像或產量資料，本站不推論對俄軍飛彈產能的實際影響。",
+          "evidence": [
+            "a0d3a32b07f66cde",
+            "8c28ab629bb0da6d"
+          ]
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "限制與官方數據比對",
+          "text": "攻擊細節主要來自Astra轉述的居民說法與影片，損害程度只有州長的簡短說法，兩者對武器（州長僅稱無人機、Exilenova+另稱也有飛彈）有出入；烏方官方截至下午未證實。索比亞寧的484架為俄方單方數字，莫斯科機場限制情況本稿未列入。Ukrinform、LB.ua與Euromaidan Press均引同一批俄國開源頻道，不算多個獨立觀測。比對本站官方數據：烏空軍公布12月6日俄軍無人機127架、飛彈0枚，7日日均108，低於60日P95的360，近3天未見爬升；該數據是俄軍對烏攻擊量，與本稿烏軍對俄打擊無直接對應。",
+          "evidence": [
+            "a0d3a32b07f66cde",
+            "d717b12b58925ed9",
+            "8c28ab629bb0da6d"
+          ]
+        }
+      ],
+      "location": {
+        "lat": 56.65,
+        "lon": 36.29,
+        "label": "雷德金諾（特維爾州）"
+      },
+      "cardPoints": [
+        {
+          "kind": "REPORTED",
+          "label": "雷德金諾工廠凌晨起火",
+          "text": "Astra稱6日凌晨2時許無人機攻擊特維爾州雷德金諾實驗工廠，火點定位在廠區。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "州長稱擊退、一廠房起火",
+          "text": "州長科羅廖夫稱擊退無人機，一處廠房起火已撲滅，無人受傷，未點名工廠。"
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "鎖定Kh-101燃料供應鏈",
+          "text": "烏方稱該廠生產Kh-55／Kh-101燃料成分，今年第三度遇襲，實際影響無法評估。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "烏方尚未證實",
+          "text": "截至6日下午烏總參謀部未表態；索比亞寧稱484架無人機飛向莫斯科為俄方數字。"
+        }
+      ],
+      "basis": [
+        {
+          "id": "a0d3a32b07f66cde",
+          "contentHash": "80d4a5e6cd7a6319c29cb1c559e24ee99fc504793ad180e4215c3bf3571c146b"
+        },
+        {
+          "id": "d717b12b58925ed9",
+          "contentHash": "538db319a96d94ade286a91ed3e4a1d08cd66b16bdce6fedc96ec9dc48ed7c99"
+        },
+        {
+          "id": "8c28ab629bb0da6d",
+          "contentHash": "9ef1b9a06ca8c3acde5e627bd09cf7c79bbcc173ef11898e413adffaaec130e8"
+        }
+      ],
+      "sourceSnapshot": [
+        {
+          "id": "a0d3a32b07f66cde",
+          "contentHash": "80d4a5e6cd7a6319c29cb1c559e24ee99fc504793ad180e4215c3bf3571c146b",
+          "url": "https://www.ukrinform.net/rubric-ato/4192167-drones-attack-russian-plant-producing-fuel-components-for-cruise-missiles.html",
+          "publisher": "Ukrinform（基輔時間12月6日09:26）",
+          "publishedAt": "2026-12-06T07:26:00.000Z",
+          "originGroup": "astra-redkino-20261206",
+          "sourceType": "WIRE"
+        },
+        {
+          "id": "d717b12b58925ed9",
+          "contentHash": "538db319a96d94ade286a91ed3e4a1d08cd66b16bdce6fedc96ec9dc48ed7c99",
+          "url": "https://en.lb.ua/news/2026/12/06/53076_drones_strike_missile_fuel_plant.html",
+          "publisher": "LB.ua（基輔時間12月6日08:21）",
+          "publishedAt": "2026-12-06T06:21:00.000Z",
+          "originGroup": "astra-redkino-20261206",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "8c28ab629bb0da6d",
+          "contentHash": "9ef1b9a06ca8c3acde5e627bd09cf7c79bbcc173ef11898e413adffaaec130e8",
+          "url": "https://euromaidanpress.com/2026/12/06/the-russian-plant-that-fuels-missiles-fired-at-ukraine-just-got-hit-for-the-third-time-this-year/",
+          "publisher": "Euromaidan Press（UTC 11:19發布、16:30更新）",
+          "publishedAt": "2026-12-06T11:19:00.000Z",
+          "originGroup": "redkino-roundup-20261206",
+          "sourceType": "MEDIA"
+        }
+      ],
+      "asOf": "2026-12-06T11:19:00.000Z",
+      "generatedAt": "2026-12-06T23:45:09.549Z",
+      "reviewed": true,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "taiwan-dongsha-ccg3101-dark-ais-1nm-standoff-20261206",
+      "title": "中國海警3101艦12月6日關閉AIS闖入東沙限制水域、與海巡台南艦最近1浬對峙：無線電稱「中華民國不存在」，今年東沙已驅離14次17艘次",
+      "theater": "taiwan_strait",
+      "sections": [
+        {
+          "kind": "REPORTED",
+          "label": "新進展｜3101艦關AIS航入東沙島西北25.9浬",
+          "text": "據新頭殼與《聯合報》12月6日晚間引述海巡署說法，東沙指揮部當天上午11時許以雷達發現中國海警「3101」艦航向、航速異常，研判有意進入東沙限制水域，先行調派「台南艦」前推部署。下午3時許，3101艦接近限制水域時關閉AIS（船舶自動識別系統），由東沙島西北方約25.9浬處航入，成為「暗船」。台南艦趨前併航監控，以中、英文廣播要求對方離開；截至晚間8時，兩艦仍在現場對峙，最近距離約1浬。兩家媒體所述時間軸、距離與數字一致，均來自海巡署同一說法。",
+          "evidence": [
+            "612e02a6f9946cc5",
+            "c3873e5a7f04be00"
+          ]
+        },
+        {
+          "kind": "REPORTED",
+          "label": "雙方廣播｜中方稱執法「天經地義」，海巡要求轉向",
+          "text": "海巡署表示，3101艦透過無線電宣稱「中華民國不存在」，並稱在相關海域執法巡查「天經地義，合理合法」。海巡人員回應，台灣是主權獨立國家，與中華人民共和國互不隸屬，對方未經許可進入我國水域、違反國際法，要求立即轉向離開。海巡署並統計，今年截至12月6日已在東沙水域驅離中國海警船14次、共17艘次。上述中方說法僅來自海巡署轉述的無線電內容，兩篇報導均未見中國海警或北京官方的正式聲明。",
+          "evidence": [
+            "612e02a6f9946cc5",
+            "c3873e5a7f04be00"
+          ]
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "研判｜關閉AIS值得注意，與金門巡查相隔不到一週",
+          "text": "本站12月4日報導，九合一選後中國海警4船分兩路闖入金門限制水域，中方並稱11月30日在台灣以東「常態化執法巡查」。東沙這次事件與其相隔不到一週，地點轉到台灣西南方的東沙；值得注意的是，3101艦在進入限制水域前才關閉AIS，代表公開船位資料無法反映其動態，海巡改以雷達先行掌握並預先部署。《聯合報》標題以「大選剛結束」形容時點，但內文並未提出兩者有直接關聯的證據，本站不推論其政治意圖。以今年14次驅離的頻率看，這屬中方在東沙持續性的灰色地帶行動，本次的新元素是暗船進入與公開否認中華民國的廣播用語。",
+          "evidence": [
+            "612e02a6f9946cc5",
+            "c3873e5a7f04be00"
+          ]
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "限制與官方數據比對",
+          "text": "兩篇報導發稿時對峙尚未結束，3101艦何時離開、是否另有船隻跟進，本站尚未查到後續；海巡署新聞稿原文網頁本輪讀取時回應503，未能直接核對，本稿所述均為媒體轉述的海巡署說法。比對本站官方數據：國防部12月5日22時（UTC）公布的共機2架次、共艦7艘，均低於60日P95；近7天無具名演習、中國海事局無台海周邊軍事航行警告，日本NAVAREA XI也沒有台灣周邊射擊或演習落區。海巡署新聞稿指標近72小時有2則中國海警侵擾新聞稿，與本事件一致。整體顯示目前是海警執法層級的施壓，未見軍事層級同步升高。",
+          "evidence": [
+            "612e02a6f9946cc5",
+            "c3873e5a7f04be00"
+          ]
+        }
+      ],
+      "location": {
+        "lat": 20.7,
+        "lon": 116.72,
+        "label": "東沙島"
+      },
+      "cardPoints": [
+        {
+          "kind": "REPORTED",
+          "label": "3101艦關AIS闖東沙",
+          "text": "海巡署稱中國海警3101艦6日下午3時許關閉AIS，由東沙島西北25.9浬處航入限制水域。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "台南艦最近1浬對峙",
+          "text": "台南艦併航廣播驅離，至晚間8時兩艦仍對峙，最近距離約1浬。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "稱「中華民國不存在」",
+          "text": "海巡署稱3101艦無線電宣稱中華民國不存在、執法合法；今年東沙已驅離14次17艘次。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "軍事層級未同步升高",
+          "text": "共機共艦數低於P95，無具名演習與航行警告；對峙結果尚待後續。"
+        }
+      ],
+      "basis": [
+        {
+          "id": "612e02a6f9946cc5",
+          "contentHash": "afae26fb05266687729fd0b9dc21fd55be705e4ca01b04f0562ef564c372d178"
+        },
+        {
+          "id": "c3873e5a7f04be00",
+          "contentHash": "430a6528d4487e7a01a520bec1fc814846851d8dacb839c29e08dced60777875"
+        }
+      ],
+      "sourceSnapshot": [
+        {
+          "id": "612e02a6f9946cc5",
+          "contentHash": "afae26fb05266687729fd0b9dc21fd55be705e4ca01b04f0562ef564c372d178",
+          "url": "https://newtalk.tw/news/view/2026-12-06/1075662",
+          "publisher": "新頭殼Newtalk（台北時間12月6日22:17）",
+          "publishedAt": "2026-12-06T14:17:00.000Z",
+          "originGroup": "cga-dongsha-3101-20261206",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "c3873e5a7f04be00",
+          "contentHash": "430a6528d4487e7a01a520bec1fc814846851d8dacb839c29e08dced60777875",
+          "url": "https://udn.com/news/story/7331/9923728",
+          "publisher": "聯合報（台北時間12月6日21:30）",
+          "publishedAt": "2026-12-06T13:30:00.000Z",
+          "originGroup": "cga-dongsha-3101-20261206",
+          "sourceType": "MEDIA"
+        }
+      ],
+      "asOf": "2026-12-06T14:17:00.000Z",
+      "generatedAt": "2026-12-06T23:45:09.507Z",
+      "reviewed": true,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "taiwan-batanes-beidiao996-itbayat-dianke1-cetc-20261207",
+      "title": "菲海巡稱中國深海測試船「北調996」12月4日進入菲專屬經濟海域、停泊伊特巴亞特西北約55浬：另一艘中國電科測試船「電科1號」在伊洛科斯北部外海遭攔查",
+      "theater": "taiwan_strait",
+      "sections": [
+        {
+          "kind": "REPORTED",
+          "label": "新進展｜巴丹外海增加第三艘中國測試船",
+          "text": "GMA新聞12月7日（菲律賓時間清晨）引述菲律賓海巡西菲律賓海發言人塔瑞耶拉（Jay Tarriela）稱，菲海巡正監控三艘在伊洛科斯北部與巴丹外海菲國專屬經濟海域內的中國研究與測試船。其中「北調996」（Bei Diao 996）12月4日進入菲專屬經濟海域，目前停泊於巴丹省伊特巴亞特島西北約54.67浬；報導稱它是中國國營造船集團的測試船，主要用於測試水下聲學感測器與海底電纜等深海設備。另一艘「電科1號」（Dian Ke 1 Hao）週日在伊洛科斯北部布爾戈斯西北約110浬遭菲海巡「馬格巴努亞號」攔查，屬中國電子科技集團，中國技術文獻稱其為軍民兩用的電子資訊試驗船。",
+          "evidence": [
+            "f15e6bdb136716b0"
+          ]
+        },
+        {
+          "kind": "REPORTED",
+          "label": "背景｜探索二號已滯留第11天，菲方稱中方「更加大膽」",
+          "text": "同一報導稱，中國科學院「探索二號」未經授權在菲專屬經濟海域已第11天，停泊位置距電科1號遭攔查處不到1浬；菲外交部確認未收到其海洋科學研究申請。塔瑞耶拉稱三艘船都曾進入菲專屬經濟海域，菲方研判中方「變得更加大膽」，在研究活動遭質疑與曝光後不但沒有撤離，反而增派船隻；他並稱這些活動可能測繪關鍵基礎設施與海底電纜所在的海床與水域。他另稱中國海警已兩度對馬格巴努亞號發射水砲；本站12月5日、6日已分別報導這兩起水砲事件。",
+          "evidence": [
+            "f15e6bdb136716b0"
+          ]
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "研判｜呂宋海峽水下環境資料的軍事意義",
+          "text": "伊特巴亞特西北約55浬已位於巴士海峽南側、台灣與菲律賓之間的水道附近。依菲方對北調996用途的描述，在這一帶測試水下聲學與電纜設備，可能涉及水文與聲學環境資料；這類資料對潛艦行動與反潛作戰具參考價值，也與通過呂宋海峽的國際海纜安全相關。值得注意的是，菲方所稱三船同時在北呂宋外海作業，與中國海警以水砲阻止菲方接近探索二號的作法同時發生，顯示中方以海警護航科研船的模式。但北調996實際在做什麼，目前只有菲方描述，本站不推論其具體任務或對台灣的直接影響。",
+          "evidence": [
+            "f15e6bdb136716b0"
+          ]
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "限制與官方數據比對",
+          "text": "本稿新事實僅有GMA引述菲海巡發言人單一來源；菲海巡原始社群貼文與《馬尼拉公報》12月4日報導本輪未能讀取（後者回應403），中方尚未就北調996與電科1號發表說法。報導寫電科1號在「週日」遭攔查，依發稿日推定為12月6日，日期精度為日；北調996的位置為菲方公布的單一時點，非即時船位。比對本站官方數據：國防部12月5日22時（UTC）公布共艦7艘，低於60日P95；日本統合幕僚監部近7天公布6則中國艦機動向，亦在常態內。這些數據未涵蓋巴士海峽以南的科研船活動，無直接對應。",
+          "evidence": [
+            "f15e6bdb136716b0"
+          ]
+        }
+      ],
+      "location": {
+        "lat": 20.79,
+        "lon": 121.84,
+        "label": "伊特巴亞特島（巴丹群島）"
+      },
+      "cardPoints": [
+        {
+          "kind": "REPORTED",
+          "label": "北調996停伊特巴亞特外海",
+          "text": "菲海巡稱北調996於12月4日進入菲專屬經濟海域，停泊伊特巴亞特西北約54.67浬。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "電科1號遭攔查",
+          "text": "中國電科軍民兩用試驗船電科1號在布爾戈斯西北約110浬遭馬格巴努亞號攔查。"
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "水下聲學資料具軍事價值",
+          "text": "在呂宋海峽測試水下聲學與電纜設備，可能涉及對反潛與海纜安全有參考價值的資料。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "單一菲方來源",
+          "text": "新事實僅GMA引菲海巡發言人，中方未回應，船隻實際任務未證實。"
+        }
+      ],
+      "basis": [
+        {
+          "id": "f15e6bdb136716b0",
+          "contentHash": "dfc75066f627d7d98f42ead3da9e1448ad8607be512e2bb6b442d245059d860b"
+        }
+      ],
+      "sourceSnapshot": [
+        {
+          "id": "f15e6bdb136716b0",
+          "contentHash": "dfc75066f627d7d98f42ead3da9e1448ad8607be512e2bb6b442d245059d860b",
+          "url": "https://www.gmanetwork.com/news/topstories/nation/1011857/3-chinese-research-test-vessels-within-philippine-eez-philippine-coast-guard/story/",
+          "publisher": "GMA News（菲律賓時間12月7日06:09）",
+          "publishedAt": "2026-12-06T22:09:00.000Z",
+          "originGroup": "pcg-tarriela-20261207",
+          "sourceType": "MEDIA"
+        }
+      ],
+      "asOf": "2026-12-06T22:09:00.000Z",
+      "generatedAt": "2026-12-06T23:45:09.470Z",
+      "reviewed": true,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "scs-ccg4304-second-water-cannon-30m-us-lipton-20261206",
+      "title": "中國海警4304號12月5日下午再從約30公尺對菲海巡發射水砲、水柱打中艦橋玻璃：美國駐菲大使6日聲明譴責，要求中方停止在菲專屬經濟海域未授權科研",
+      "theater": "south_china_sea",
+      "location": {
+        "lat": 19.07,
+        "lon": 121.24,
+        "label": "達盧皮里島（卡加延省）"
+      },
+      "sections": [
+        {
+          "kind": "REPORTED",
+          "label": "新進展｜同日第二次水砲，菲方稱近約30公尺、11次橫切船頭",
+          "evidence": [
+            "21cab7ad06b4ecd5",
+            "cfc6c70e3d81ff47"
+          ],
+          "text": "本站12月5日報導的上午水砲事件之後，菲律賓海岸防衛隊（PCG）稱，同一艘中國海警4304號當天下午在卡加延省卡拉揚群島達盧皮里島西北約118海里處，從約30公尺距離再度對巡邏艦「馬格巴努亞號」發射水砲；發射前不到兩小時內至少11次橫越菲艦船頭（短新聞引菲方說法）。法新社稿稱，影片顯示上午第一次水柱未直接命中，下午這次可見水柱打在艦上玻璃窗；PCG稱人員均安，船體是否受損未說明。菲方稱中方目的是阻止菲方挑戰科研船「探索二號」。菲律賓西菲律賓海國家工作小組（NTF-WPS）5日晚聲明譴責，菲外交部重申未收到該船科研申請。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "美方反應｜駐菲大使李普頓稱「不負責任且危險」",
+          "evidence": [
+            "83c1724f51246d73",
+            "9953674b13ce2d0b"
+          ],
+          "text": "美國駐菲大使李普頓（Lee Lipton）12月6日發表聲明，「強烈譴責」中國對馬格巴努亞號「不負責任且危險的行動」，稱中國海警船一再橫越其船頭、造成嚴重碰撞風險並使用水砲（菲律賓政府通訊社PNA）。據《每日論壇報》，聲明並呼籲中國「停止在菲律賓專屬經濟海域未經授權的科學研究」、稱中方行動違反《聯合國海洋法公約》，表示美國與菲律賓盟友站在一起。PNA與《每日論壇報》引述同一份大使聲明，視為同一來源；本站未讀到美國大使館網站原文。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "中方說法｜海警稱在「東沙以東」依法處置",
+          "evidence": [
+            "21cab7ad06b4ecd5",
+            "9953674b13ce2d0b"
+          ],
+          "text": "中國海警局發言人姜略經中國駐馬尼拉大使館發布的聲明（法新社引述）稱，「探索二號」在中國管轄海域進行海洋調查，菲船無視多次警告抵近，「中建艦」依《海警法》採取喊話、航路管制與水砲，操作「正當合法、專業克制」，並要求菲方停止「挑釁滋擾與歪曲事實」。中方聲明未說明當天發射水砲的次數。PCG發言人塔瑞耶拉則稱中方地點說法是「謊言」。"
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "研判｜對峙持續且距離縮短，美方介入層級提高",
+          "evidence": [
+            "21cab7ad06b4ecd5",
+            "83c1724f51246d73",
+            "cfc6c70e3d81ff47",
+            "324dfc1ae82be0ff"
+          ],
+          "text": "與上午約73公尺相比，菲方稱下午距離縮至約30公尺、且水柱命中艦體，顯示同一天內強度上升；PCG表示馬格巴努亞號將留在現場「挑戰、記錄、干擾並阻止」科研。美國由駐地大使具名發聲，但聲明未提及共同防禦條約，條約適用說法來自媒體背景說明。值得注意的是，事發地點位於呂宋海峽以南、巴布延群島西北，接近巴士海峽航道；若菲艦持續留守，可能出現連日對峙。中方科研目的與海警是否增派船隻，現有公開資料無法判定，本站不作推論。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "限制與官方數據比對",
+          "evidence": [
+            "21cab7ad06b4ecd5",
+            "83c1724f51246d73",
+            "cfc6c70e3d81ff47",
+            "9953674b13ce2d0b",
+            "324dfc1ae82be0ff"
+          ],
+          "text": "30公尺、118海里與11次橫切船頭均為菲方單方說法，未見獨立量測；中方稱「東沙以東」，本站不自行推算船位，地圖點只標示菲方作為參考的達盧皮里島。Malaya、Manila Bulletin、Manila Standard、Rappler頁面拒絕讀取（403），未納入。比對本站官方數據：本站「美日官方點名中方在南海危險行動」自動指標截至12月6日11:15（UTC）尚未收錄此聲明，本稿所引美國大使聲明可補足此一訊號；南海GDELT報導量12月4日在常態範圍。「中菲軍艦交火或人員死亡」決定性指標不受影響：涉事為海警與海巡船，無人員傷亡報告。"
+        }
+      ],
+      "cardPoints": [
+        {
+          "kind": "REPORTED",
+          "label": "同日第二次水砲",
+          "text": "菲海巡稱12月5日下午中國海警4304號在達盧皮里島西北約118海里、從約30公尺再發射水砲。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "美大使聲明譴責",
+          "text": "美駐菲大使李普頓12月6日稱中方行動不負責任且危險，要求停止在菲專屬經濟海域未授權科研。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "中方稱依法處置",
+          "text": "中國海警稱在東沙以東依海警法喊話、航路管制與水砲，未說明發射次數。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "距離為菲方說法",
+          "text": "30公尺、11次橫切船頭均為菲方單方說法，未見獨立量測。"
+        }
+      ],
+      "basis": [
+        {
+          "id": "21cab7ad06b4ecd5",
+          "contentHash": "f3e879002496c5ee9da6dc5894a67a9f292444dc3203379aaa50a5b555050c47"
+        },
+        {
+          "id": "83c1724f51246d73",
+          "contentHash": "cd519b520127ad0008d5eeb05109b7d0126042d8765f7706a461fce50335044f"
+        },
+        {
+          "id": "cfc6c70e3d81ff47",
+          "contentHash": "96000589a1185c2ff7ed5da45738c567bd417359c7de580a51a4d0b9e5390589"
+        },
+        {
+          "id": "9953674b13ce2d0b",
+          "contentHash": "67b28320812960338a56a7fe45e17988d82779e168ab84a2ec4c6aa55fd4914c"
+        },
+        {
+          "id": "324dfc1ae82be0ff",
+          "contentHash": "bb718ca07662a8c59020297929295cac9893fc3f3c9c7e2a04a5428eef83907f"
+        }
+      ],
+      "sourceSnapshot": [
+        {
+          "id": "21cab7ad06b4ecd5",
+          "contentHash": "f3e879002496c5ee9da6dc5894a67a9f292444dc3203379aaa50a5b555050c47",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/06/philippines-says-china-fired-water-cannon-at-ship-in-latest-row",
+          "publisher": "The Star（馬來西亞）轉載法新社（12月6日下午2:33馬來西亞時間）",
+          "publishedAt": "2026-12-06T06:33:00.000Z",
+          "originGroup": "afp-20261206-pcg-water-cannon",
+          "sourceType": "WIRE"
+        },
+        {
+          "id": "83c1724f51246d73",
+          "contentHash": "cd519b520127ad0008d5eeb05109b7d0126042d8765f7706a461fce50335044f",
+          "url": "https://www.pna.gov.ph/article/us-condemns-chinas-water-cannon-attack-on-pcg-vessel-off-ilocos-norte",
+          "publisher": "菲律賓通訊社 PNA（12月6日上午10:40菲律賓時間）",
+          "publishedAt": "2026-12-06T02:40:00.000Z",
+          "originGroup": "us-ambassador-statement-20261206",
+          "sourceType": "OFFICIAL"
+        },
+        {
+          "id": "cfc6c70e3d81ff47",
+          "contentHash": "96000589a1185c2ff7ed5da45738c567bd417359c7de580a51a4d0b9e5390589",
+          "url": "https://tw.news.yahoo.com/%E4%B8%AD%E5%9C%8B%E6%B5%B7%E8%AD%A62%E5%BA%A6%E5%B0%84%E6%B0%B4%E7%A0%B2-%E8%8F%B2%E6%8E%A7%E6%8E%A9%E8%AD%B7%E7%A7%91%E8%80%83%E8%88%B9-053000963.html",
+          "publisher": "短新聞 SHOTNEWS（經Yahoo奇摩新聞轉載，12月5日晚間11:30台北時間）",
+          "publishedAt": "2026-12-05T15:30:00.000Z",
+          "originGroup": "pcg-statement-20261205-pm",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "9953674b13ce2d0b",
+          "contentHash": "67b28320812960338a56a7fe45e17988d82779e168ab84a2ec4c6aa55fd4914c",
+          "url": "https://tribune.net.ph/2026/12/06/us-backs-phl-after-water-cannon-attack-tells-china-to-cease-illegal-maritime-research-in-ilocos-norte",
+          "publisher": "Daily Tribune（12月6日下午3:32菲律賓時間）",
+          "publishedAt": "2026-12-06T07:32:00.000Z",
+          "originGroup": "us-ambassador-statement-20261206",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "324dfc1ae82be0ff",
+          "contentHash": "bb718ca07662a8c59020297929295cac9893fc3f3c9c7e2a04a5428eef83907f",
+          "url": "https://www.philstar.com/headlines/2026/12/06/2574947/china-blasts-water-cannon-pcg-vessel-ilocos-norte",
+          "publisher": "The Philippine Star（12月6日上午12:00菲律賓時間刊出）",
+          "publishedAt": "2026-12-05T16:00:00.000Z",
+          "originGroup": "pcg-statement-20261205",
+          "sourceType": "MEDIA"
+        }
+      ],
+      "asOf": "2026-12-06T07:32:00.000Z",
+      "generatedAt": "2026-12-06T11:45:22.345Z",
+      "reviewed": true,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "ukraine-zaporizhzhia-shevchenkivskyi-4-killed-balabyne-fab3000-20261205",
+      "title": "俄軍12月5日空襲札波羅熱市舍甫琴科區、4死7傷：同日巴拉比內遭三噸級FAB-3000炸彈擊中前地下學校防護所2死",
+      "theater": "ukraine_front",
+      "sections": [
+        {
+          "kind": "REPORTED",
+          "label": "新進展｜札波羅熱市住宅區遇襲，死亡人數增至4人",
+          "text": "札波羅熱州軍政府代理首長謝米金12月5日在Telegram稱，俄軍攻擊札波羅熱市舍甫琴科區住宅區，兩棟兩層樓建築局部倒塌，民宅與車輛受損；他先稱2死、2人可能受困瓦礫，隨後更新為3死（烏克蘭國家通訊社Ukrinform，基輔時間15:21）。烏克蘭內政部當晚稱死亡增至4人、7人受傷，搜救已結束（UNN，基輔時間21:22）。兩份報導均未說明使用的武器類型與攻擊時間。Ukrinform另報導同日俄軍砲擊該市沃茲涅先諾夫卡區，5人受傷，其中2名兒童。",
+          "evidence": [
+            "5fbe0ee68c7a2f32",
+            "b35b19b8b725e6f3"
+          ]
+        },
+        {
+          "kind": "REPORTED",
+          "label": "同日｜巴拉比內地下防護所遭三噸炸彈擊中",
+          "text": "謝米金同日稱，俄軍以三噸級FAB-3000航空炸彈攻擊札波羅熱州巴拉比內（Balabyne），擊中一處防輻射掩體；該處曾作為「地下學校」，後改為人道援助中心，11月因攻擊增加已停止運作，攻擊時無人在內，但兩名在掩體旁的男子身亡（國際文傳電訊社烏克蘭分社，基輔時間16:54）。他稱當地11月中旬已宣布強制撤離，80戶有孩童家庭全數撤出。《基輔郵報》引當地社區首長蘇索諾夫斯基對公共廣播Suspilne稱，兩人遭導引滑翔炸彈（KAB）擊中學校地下防護設施時就在旁邊。",
+          "evidence": [
+            "aa4c754875746aeb",
+            "fec745f8bbd3c4c6"
+          ]
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "研判｜重型滑翔炸彈持續打擊札波羅熱前線後方",
+          "text": "巴拉比內位於札波羅熱市南郊，攻擊時當地已強制撤離，說明俄軍滑翔炸彈射程已涵蓋州府周邊。FAB-3000屬俄軍最重型的常規航空炸彈之一，加裝滑翔套件後可在防空射程外投放；用於已無人使用的掩體，意圖不明。值得注意的是，同日州府市區也出現造成建築倒塌的空襲，州防衛委員會共同主席費多羅夫並稱過去一天俄軍對該州58個聚落發動700次打擊（LB.ua轉述，本站僅讀到索引摘錄，未列入證據）。本站不從個別打擊推論札波羅熱方向地面戰線變化，也不推論俄軍目標選擇。",
+          "evidence": [
+            "5fbe0ee68c7a2f32",
+            "aa4c754875746aeb"
+          ]
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "限制與官方數據比對",
+          "text": "死傷數字均為烏方官方公布、仍可能更新；俄方未就上述攻擊發表說法。市區攻擊的武器類型兩份報導均未交代，本站不推定為滑翔炸彈。巴拉比內所用武器，軍政府稱FAB-3000，社區首長經《基輔郵報》轉述稱KAB，兩說不互相排斥，但是否加裝滑翔套件未經官方明確說明。《基輔郵報》發布時間13:59的時區未標明，本稿視為基輔時間。比對本站官方數據：烏空軍公布12月5日無人機123架、飛彈25枚，7日日均110，低於60日P95的360，近3天未見爬升；該數據不含滑翔炸彈與砲擊，與本稿事件無直接對應。",
+          "evidence": [
+            "5fbe0ee68c7a2f32",
+            "b35b19b8b725e6f3",
+            "aa4c754875746aeb",
+            "fec745f8bbd3c4c6"
+          ]
+        }
+      ],
+      "location": {
+        "lat": 47.84,
+        "lon": 35.14,
+        "label": "札波羅熱市"
+      },
+      "cardPoints": [
+        {
+          "kind": "REPORTED",
+          "label": "札波羅熱市4死7傷",
+          "text": "內政部稱俄軍5日攻擊札波羅熱市舍甫琴科區，兩棟兩層樓局部倒塌，4死7傷。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "FAB-3000擊中前地下學校",
+          "text": "謝米金稱三噸級FAB-3000擊中巴拉比內停用的防護所，旁邊2名男子身亡。"
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "重型炸彈打擊州府周邊",
+          "text": "巴拉比內位於州府南郊、已強制撤離，顯示滑翔炸彈射程涵蓋州府周邊。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "武器與數字待確認",
+          "text": "市區攻擊武器未公布；死傷皆為烏方數字，俄方未回應。"
+        }
+      ],
+      "basis": [
+        {
+          "id": "5fbe0ee68c7a2f32",
+          "contentHash": "3313adef7451be3e3b3ab5ea924a542f50a90d02401f48d34d87f3cd7ca41698"
+        },
+        {
+          "id": "b35b19b8b725e6f3",
+          "contentHash": "9f41077c06db2fda1e426d997b9cd3f5a6c04ec84f55de58ee2a208f51e67047"
+        },
+        {
+          "id": "aa4c754875746aeb",
+          "contentHash": "95685d6203acc49979a47ffaacb345206a7920d8b8ec2b3fe34d59555d1b8dca"
+        },
+        {
+          "id": "fec745f8bbd3c4c6",
+          "contentHash": "0849ea75746dc417037297c43e683915908f262aa86faeed7f28fe48887b818f"
+        }
+      ],
+      "sourceSnapshot": [
+        {
+          "id": "5fbe0ee68c7a2f32",
+          "contentHash": "3313adef7451be3e3b3ab5ea924a542f50a90d02401f48d34d87f3cd7ca41698",
+          "url": "https://www.ukrinform.net/rubric-ato/4192034-russian-forces-strike-residential-area-in-zaporizhzhia-killing-three.html",
+          "publisher": "Ukrinform（基輔時間12月5日15:21）",
+          "publishedAt": "2026-12-05T13:21:00.000Z",
+          "originGroup": "semikin-telegram-20261205",
+          "sourceType": "WIRE"
+        },
+        {
+          "id": "b35b19b8b725e6f3",
+          "contentHash": "9f41077c06db2fda1e426d997b9cd3f5a6c04ec84f55de58ee2a208f51e67047",
+          "url": "https://unn.ua/en/news/airstrikes-on-zaporizhzhia-destroyed-a-building-4-killed-7-injured",
+          "publisher": "UNN（基輔時間12月5日21:22）",
+          "publishedAt": "2026-12-05T19:22:00.000Z",
+          "originGroup": "ua-mvs-zaporizhzhia-20261205",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "aa4c754875746aeb",
+          "contentHash": "95685d6203acc49979a47ffaacb345206a7920d8b8ec2b3fe34d59555d1b8dca",
+          "url": "https://en.interfax.com.ua/news/general/1247710.html",
+          "publisher": "Interfax-Ukraine（基輔時間12月5日16:54）",
+          "publishedAt": "2026-12-05T14:54:00.000Z",
+          "originGroup": "semikin-telegram-20261205",
+          "sourceType": "WIRE"
+        },
+        {
+          "id": "fec745f8bbd3c4c6",
+          "contentHash": "0849ea75746dc417037297c43e683915908f262aa86faeed7f28fe48887b818f",
+          "url": "https://www.kyivpost.com/post/92149",
+          "publisher": "Kyiv Post（標示12月5日13:59，時區未標明，視為基輔時間）",
+          "publishedAt": "2026-12-05T11:59:00.000Z",
+          "originGroup": "suspilne-balabyne-20261205",
+          "sourceType": "MEDIA"
+        }
+      ],
+      "asOf": "2026-12-05T19:22:00.000Z",
+      "generatedAt": "2026-12-05T23:45:22.831Z",
+      "reviewed": true,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "iran-f16-friendly-fire-initial-review-ukmto-four-vessels-20261205",
+      "title": "美媒引知情人士稱F-16荷莫茲墜海初步研判可能遭美軍友機誤擊：五角大廈未證實，UKMTO稱兩天內阿聯外海至少4船遇襲、3名船員送醫",
+      "theater": "iran_gulf",
+      "sections": [
+        {
+          "kind": "REPORTED",
+          "label": "新進展｜美方初步檢討指向「另一架美軍戰機」誤擊",
+          "text": "美國廣播公司（ABC）12月5日美東下午約4時半在即時新聞中引「多名熟悉事件的消息人士」稱，12月4日在荷莫茲海峽墜海的美軍F-16，初步跡象顯示是遭友軍誤擊，調查正在檢視是否為另一架美軍戰機所擊落；此說最早由美國《空軍與太空軍雜誌》（Air & Space Forces Magazine）報導。軍事網站The War Zone（TWZ）同日美東上午10時05分更新稱，該雜誌引「熟悉美方初步檢討的人士」，但未指出是哪一架飛機開火；TWZ表示已向中央司令部詢問，未獲回應。ABC稱中央司令部未回應置評請求，五角大廈拒絕評論；中央司令部目前公開說法仍是4日晚的「確切原因調查中」。",
+          "evidence": [
+            "c9530b942bcb70f7",
+            "4f847e6fda627ece"
+          ]
+        },
+        {
+          "kind": "REPORTED",
+          "label": "同期｜UKMTO稱兩天至少4船遇襲，伊朗外長稱「備戰」",
+          "text": "ABC引英國海事貿易行動辦公室（UKMTO）稱，4日至5日在荷莫茲海峽以南、富查伊拉一帶的阿聯外海至少有4艘船遭鎖定：一艘錨泊中油輪的「海事保安事件」經核實改列為攻擊，3名船員送醫；4日迪巴以東事件也改列為攻擊；5日一艘油輪遭不明彈體擊中起火已撲滅、船員安全、無環境影響。同一即時新聞引一名美國官員稱，伊朗海軍宣稱過去24小時擊中3艘船「不實」，該時段沒有船隻遭擊中；ABC無法獨立核實革命衛隊說法。伊朗外長阿拉格齊5日在杜哈論壇稱「我們已為另一場戰爭做好準備」（ABC引路透社）。",
+          "evidence": [
+            "c9530b942bcb70f7"
+          ]
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "研判｜三種說法並存，誤擊說首次出現美方來源",
+          "text": "本站12月5日稿已報導伊朗戰時統籌總部稱是另一架F-16誤射，以及伊朗國際電視台轉述《華盛頓郵報》所稱五角大廈初步視為伊朗地對空飛彈擊落。這次新的是，誤擊說首次有美國媒體引美方初步檢討的消息來源支持，與伊朗說法方向一致，卻與華郵所述初步評估相反。TWZ與ABC都提到，開戰初期3月曾有科威特F/A-18誤擊3架美軍F-15E的前例。值得注意的是，若誤擊屬實，可能反映海峽上空多國、多機種密集巡邏下的敵我識別與空域協調風險；若最終認定為伊朗擊落，則代表伊朗防空對美軍巡邏機仍具威脅。本站不就何者為真作判斷。",
+          "evidence": [
+            "c9530b942bcb70f7",
+            "4f847e6fda627ece"
+          ]
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "限制與官方數據比對",
+          "text": "誤擊說來自匿名消息人士，美國官方未證實，ABC與TWZ都轉述《空軍與太空軍雜誌》，屬同一消息鏈，不算兩份獨立證據；本站未直接讀到該雜誌原文。ABC即時新聞多數條目只標相對時間，本稿時間依頁面最後更新時間（美東5日下午5時36分）推算，可能有數十分鐘誤差。UKMTO「至少4船」為ABC轉述，本站未讀到UKMTO原始通報全文；美國官員否認的「3船」與UKMTO通報的阿聯外海事件是否指同一批，報導未交代。比對本站官方數據：UKMTO近7天灣區遇襲4件，低於60日P95的12件；布蘭特原油最近交易日-1.4%，無異常；USNI 11/30週報中東海域2艘航艦，達門檻。",
+          "evidence": [
+            "c9530b942bcb70f7",
+            "4f847e6fda627ece"
+          ]
+        }
+      ],
+      "location": {
+        "lat": 26.57,
+        "lon": 56.25,
+        "label": "荷莫茲海峽"
+      },
+      "cardPoints": [
+        {
+          "kind": "REPORTED",
+          "label": "美媒：初步研判友機誤擊",
+          "text": "ABC引多名消息人士稱F-16墜海初步跡象顯示遭友軍誤擊，調查檢視是否另一架美機所為。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "美方官方仍稱調查中",
+          "text": "中央司令部未回應置評，五角大廈拒絕評論，公開說法仍為原因調查中。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "阿聯外海至少4船遇襲",
+          "text": "UKMTO稱兩天內至少4船遭鎖定、3名船員送醫；美官員稱伊朗「擊中3船」說法不實。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "消息來源單一",
+          "text": "誤擊說出自匿名人士、同一消息鏈，未獲官方證實。"
+        }
+      ],
+      "basis": [
+        {
+          "id": "c9530b942bcb70f7",
+          "contentHash": "c7e8dacf110464a5cc4dae1c55fb83b0e7506f36a4150e150e461d69cb4f78e3"
+        },
+        {
+          "id": "4f847e6fda627ece",
+          "contentHash": "dee6270e4633919dcc83ca46c6e0040cce452e8c4889619832760320e6de07a2"
+        }
+      ],
+      "sourceSnapshot": [
+        {
+          "id": "c9530b942bcb70f7",
+          "contentHash": "c7e8dacf110464a5cc4dae1c55fb83b0e7506f36a4150e150e461d69cb4f78e3",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913",
+          "publisher": "ABC News（即時新聞，頁面最後更新美東12月5日下午5:36；各條目為相對時間）",
+          "publishedAt": "2026-12-05T22:36:00.000Z",
+          "originGroup": "abc-iran-live-20261205",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "4f847e6fda627ece",
+          "contentHash": "dee6270e4633919dcc83ca46c6e0040cce452e8c4889619832760320e6de07a2",
+          "url": "https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz",
+          "publisher": "The War Zone（TWZ；美東12月5日上午10:05更新）",
+          "publishedAt": "2026-12-05T15:05:00.000Z",
+          "originGroup": "afmag-f16-friendly-fire-20261205",
+          "sourceType": "MEDIA"
+        }
+      ],
+      "asOf": "2026-12-05T22:36:00.000Z",
+      "generatedAt": "2026-12-05T23:45:22.782Z",
+      "reviewed": true,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "ukraine-kaniv-dam-p09-closed-25-kh101-36-hits-20261205",
+      "title": "俄軍12月5日晨以多型飛彈打擊切爾卡瑟州卡尼夫、水壩公路封閉：烏空軍稱25枚Kh-101全數擊落但36處遭命中，澤倫斯基稱全國4死",
+      "theater": "ukraine_front",
+      "location": {
+        "lat": 49.75,
+        "lon": 31.46,
+        "label": "卡尼夫（切爾卡瑟州）"
+      },
+      "sections": [
+        {
+          "kind": "REPORTED",
+          "label": "新進展｜卡尼夫遭多型飛彈攻擊，P-09公路水壩段停駛",
+          "evidence": [
+            "07627fc3b4f874f6",
+            "4543a83b524725a7"
+          ],
+          "text": "切爾卡瑟州軍政府首長塔布列茨12月5日上午在Telegram稱，卡尼夫遭俄羅斯「大規模攻擊」，俄軍使用多種類型飛彈，基礎設施受損，城市附近跨越聶伯河的水壩交通已暫停。國家巡邏警察局長比洛希茨基隨後稱，P-09公路（米羅尼夫卡—卡尼夫—索菲夫卡）卡尼夫水壩路段車輛通行暫時中斷（國際文傳電訊社烏克蘭分社）。LB.ua 9:35的快訊照片圖說標示地點為卡尼夫水力發電廠，但官方未說明受損的是何種設施、水壩本體是否中彈、何時恢復通行，也沒有公布卡尼夫的傷亡。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "全國｜25枚巡弋飛彈全落，但彈道飛彈數量未公布、36處遭命中",
+          "evidence": [
+            "983577a918764405",
+            "0eec49a47cd0c265"
+          ],
+          "text": "烏克蘭空軍稱，攻擊自4日18:30持續至5日，俄軍從布良斯克、庫斯克發射伊斯坎德爾-M、S-400與鋯石彈道飛彈，從沃洛格達州上空發射25枚Kh-101巡弋飛彈，另有123架見證者型等攻擊無人機（105架噴射式）。截至10:00，25枚巡弋飛彈全數擊落、92架無人機遭擊落或壓制（73架噴射式），但空軍未公布彈道飛彈數量與攔截結果；36處遭命中、8處有殘骸掉落。《基輔獨立報》引澤倫斯基稱卡尼夫遭攻擊、全國4人死亡；基輔第聶伯區6棟住宅中彈，市內至少2死17傷，手機警報僅比首波爆炸早約1分鐘，波蘭空軍兩度起飛戰機戒備。"
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "研判｜一週內第二座聶伯河壩體交通線遭打擊",
+          "evidence": [
+            "07627fc3b4f874f6",
+            "4543a83b524725a7",
+            "983577a918764405"
+          ],
+          "text": "本站12月1日報導烏空軍稱俄軍主波打擊切爾卡瑟水壩橋梁，這次卡尼夫水壩公路又在飛彈攻擊後封閉。卡尼夫水壩是當地唯一的跨聶伯河道路，若受損時間拉長，左右岸之間的民用與後勤交通可能被迫繞道；不過官方未證實壩體或路面直接中彈，本站不推論損害程度或是否影響水力發電。值得注意的是，巡弋飛彈全數攔截的同時仍有36處遭命中，加上空軍對彈道飛彈「無資料」，顯示這次造成損害的可能主要是彈道飛彈與漏網無人機；這屬本站依空軍數字的推論，具體命中來源未公布。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "限制與官方數據比對",
+          "evidence": [
+            "07627fc3b4f874f6",
+            "4543a83b524725a7",
+            "983577a918764405",
+            "0eec49a47cd0c265"
+          ],
+          "text": "所有攻擊數字都是烏方公布；俄方未就卡尼夫發表說法。空軍數字為初步統計：123架無人機扣除擊落92架與仍在空中約5架，約26架去向未交代。澤倫斯基「全國4死」本站經《基輔獨立報》轉述讀到，未讀到原始貼文。Nacionale報導伺服器拒絕讀取（403），未納入；另一AI自動生成的彙整頁未經人工編輯，不採用。比對本站官方數據：烏空軍公布12月5日無人機123架、飛彈25枚，7日日均110，低於60日P95的360；近3天平均102.3，低於前7天平均127.4，未見爬升。但官方數據的飛彈數只計入巡弋飛彈，未含數量不明的彈道飛彈。"
+        }
+      ],
+      "cardPoints": [
+        {
+          "kind": "REPORTED",
+          "label": "卡尼夫遭飛彈攻擊",
+          "text": "切爾卡瑟州首長稱卡尼夫遭多型飛彈大規模攻擊，基礎設施受損，水壩交通暫停。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "P-09公路中斷",
+          "text": "巡邏警察稱P-09公路卡尼夫水壩路段車輛通行暫時中斷，恢復時間未公布。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "36處遭命中",
+          "text": "烏空軍稱25枚Kh-101全數擊落、無人機92架遭擊落，但彈道飛彈無資料、36處遭命中。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "損害程度未明",
+          "text": "官方未說明水壩本體是否中彈，也未公布卡尼夫傷亡；攻擊數字均為烏方說法。"
+        }
+      ],
+      "basis": [
+        {
+          "id": "07627fc3b4f874f6",
+          "contentHash": "267f39647a60481a9bba1dd8107c94a596cd2df099a699e5cad73fca7176712a"
+        },
+        {
+          "id": "4543a83b524725a7",
+          "contentHash": "6e8055b0b80130a36eba639f66f99d26af0a8b81ebe1957854982b180c6cb192"
+        },
+        {
+          "id": "983577a918764405",
+          "contentHash": "55b1add36c3cd3155ebe033d7fc171576b98ae6cdac464f1a5406fe23d10ecd0"
+        },
+        {
+          "id": "0eec49a47cd0c265",
+          "contentHash": "f66a29a7e3aa2be03355f61357bca9dfd44312de912a00cdb02a4904c315face"
+        }
+      ],
+      "sourceSnapshot": [
+        {
+          "id": "07627fc3b4f874f6",
+          "contentHash": "267f39647a60481a9bba1dd8107c94a596cd2df099a699e5cad73fca7176712a",
+          "url": "https://en.interfax.com.ua/news/general/1247595.html",
+          "publisher": "Interfax-Ukraine（基輔時間11:15，其後更新）",
+          "publishedAt": "2026-12-05T09:15:00.000Z",
+          "originGroup": "cherkasy-ova-kaniv-20261205",
+          "sourceType": "WIRE"
+        },
+        {
+          "id": "4543a83b524725a7",
+          "contentHash": "6e8055b0b80130a36eba639f66f99d26af0a8b81ebe1957854982b180c6cb192",
+          "url": "https://en.lb.ua/news/2026/12/05/52954_russia_launches_mass_missile.html",
+          "publisher": "LB.ua（基輔時間09:35）",
+          "publishedAt": "2026-12-05T07:35:00.000Z",
+          "originGroup": "cherkasy-ova-kaniv-20261205",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "983577a918764405",
+          "contentHash": "55b1add36c3cd3155ebe033d7fc171576b98ae6cdac464f1a5406fe23d10ecd0",
+          "url": "https://en.interfax.com.ua/news/general/1247594.html",
+          "publisher": "Interfax-Ukraine（基輔時間11:15）",
+          "publishedAt": "2026-12-05T09:15:00.000Z",
+          "originGroup": "ua-airforce-20261205",
+          "sourceType": "WIRE"
+        },
+        {
+          "id": "0eec49a47cd0c265",
+          "contentHash": "f66a29a7e3aa2be03355f61357bca9dfd44312de912a00cdb02a4904c315face",
+          "url": "https://kyivindependent.com/ballistic-missiles-slam-kyiv-after-air-raid-alarms-sound",
+          "publisher": "The Kyiv Independent（12月4日21:37首發，5日11:42基輔時間更新）",
+          "publishedAt": "2026-12-05T09:42:00.000Z",
+          "originGroup": "kyivindependent-20261205",
+          "sourceType": "MEDIA"
+        }
+      ],
+      "asOf": "2026-12-05T09:42:00.000Z",
+      "generatedAt": "2026-12-05T11:45:23.691Z",
+      "reviewed": true,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "scs-tansuo2-ccg4304-water-cannon-teresa-magbanua-20261205",
+      "title": "中國海警船12月5日在北伊羅戈西北外海對菲海巡「馬格巴努亞號」發射水砲：菲方稱最近僅73公尺，中國海警稱在「東沙以東」依海警法處置",
+      "theater": "south_china_sea",
+      "sections": [
+        {
+          "kind": "REPORTED",
+          "label": "新進展｜菲方稱海警4304號橫越船頭、近距發射水砲",
+          "evidence": [
+            "82ec9f11a4260934",
+            "ad99e08c33d6e196",
+            "a3990fb281196554"
+          ],
+          "text": "菲律賓海岸防衛隊（PCG）12月5日稱，當天上午派往北伊羅戈省（Ilocos Norte）西北方逾100海里、菲律賓專屬經濟海域內監控中國科研船「探索二號」的巡邏艦「馬格巴努亞號」（BRP Teresa Magbanua，MRRV-9701），遭中國海警4304號船阻撓。PCG稱海警船以約17節與菲艦並行、橫越其船頭，最近僅約80碼（約73公尺），「比兩船任一艘的船身都短」，並以水砲把菲艦推離「探索二號」（GMA新聞、中央社馬尼拉專電）。PCG稱上述操作違反國際海上避碰規則、使用水砲危及海上安全；菲艦未還擊，留在現場以無線電要求「探索二號」停止活動並說明意圖。各報均未報導人員受傷或船體損壞。GMA稱向中國駐馬尼拉大使館詢問，截稿前未獲回應。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "中方說法｜中國海警稱在「東沙以東」採取喊話、航路管制與水砲",
+          "evidence": [
+            "63c3e964bf357918"
+          ],
+          "text": "中國海警局發言人姜略同日稱（央視新聞，經FX168轉載），12月5日「探索二號」在「南海東沙以東海域」進行海洋調查，菲海警9701號船「不顧中方多次警告，蓄意抵近」，中國海警「中建艦」依《海警法》採取喊話提醒、航路管制、水砲噴射等措施，稱操作「正當合法、專業規範」，並要求菲方停止「挑釁滋擾」與「虛假敘事」。雙方對事件本身（中方船隻使用水砲）說法一致，但對地點與法律地位各執一詞：菲方稱在菲律賓專屬經濟海域、科研未經許可；中方稱在「中國管轄海域」。中方稿所稱「中建艦」與菲方指認的舷號4304是否為同一艘船，現有資料無法確認。"
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "背景與研判｜從科研船「無許可測量」升級為海警實力護航",
+          "evidence": [
+            "82ec9f11a4260934",
+            "a3990fb281196554",
+            "5128bf9e2128d9d3"
+          ],
+          "text": "PCG稱「探索二號」自11月26日起在菲專屬經濟海域活動，菲外交部證實未收到海洋科研申請；本站11月29日已報導菲方派機喊話無回應。12月3日至4日PCG稱海警4304號（112公尺，10月19日自廣西北海出發）加入、距科研船約3.4海里，另有一艘AIS顯示為漁船的「粵湛漁運28007」到場，PCG研判為補給船，12月5日已未再見到。PCG發言人塔瑞耶拉稱海警船出現代表這是國家支持的行動。值得注意的是，事件從科研船單獨作業演變為海警船以水砲排除菲方監視，可能顯示中方準備長時間維持該船作業；但中方是否在測量海床或為何選定此海域，現有公開資料都只有菲方研判（菲海軍稱該船具水下載具與聲納測繪能力），本站不作推論。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "限制與官方數據比對",
+          "evidence": [
+            "82ec9f11a4260934",
+            "ad99e08c33d6e196",
+            "a3990fb281196554",
+            "63c3e964bf357918",
+            "5128bf9e2128d9d3"
+          ],
+          "text": "事件經過主要來自PCG單方說法，中方說法來自央視新聞經財經網站轉載，本站未讀到中國海警局原始公告，也未見獨立影片或衛星資料核對兩船距離。菲方稱地點在北伊羅戈西北逾100海里（另一報導稱前一日第三艘船位於布爾戈斯鎮西北約115海里），中方稱「東沙以東」，兩說的地理範圍未必互相排斥，但本稿不自行推算船位。Malaya、Manila Bulletin報導伺服器拒絕讀取（403），未納入。比對本站官方數據：近72小時沒有美日官方點名中方在南海危險行動的官方原文；南海報導量（GDELT）12月4日在常態範圍內。本站「中菲軍艦交火或人員死亡」決定性指標不受影響：本事件涉及海警與海巡船、無人員傷亡。"
+        }
+      ],
+      "cardPoints": [
+        {
+          "kind": "REPORTED",
+          "label": "海警船近距發射水砲",
+          "text": "菲海巡稱12月5日中國海警4304號橫越馬格巴努亞號船頭、最近約73公尺並發射水砲，無人受傷。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "中方稱依法處置",
+          "text": "中國海警發言人稱在東沙以東對菲9701號船採取喊話、航路管制與水砲，「正當合法」。"
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "科研船已作業9天",
+          "text": "菲方稱探索二號自11月26日起在菲專屬經濟海域未經許可活動，海警船加入代表國家支持。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "地點各說各話",
+          "text": "菲方稱北伊羅戈西北逾100海里，中方稱東沙以東；兩船距離只有菲方說法。"
+        }
+      ],
+      "basis": [
+        {
+          "id": "82ec9f11a4260934",
+          "contentHash": "f8a7623be53aa2ad9160dcb9bf2f50f4d5f7401b90bca9130675c1bedb6ded1e"
+        },
+        {
+          "id": "ad99e08c33d6e196",
+          "contentHash": "6968c2144bbd4899a2b87f6f5b0bf214a1c61ff985fc6d48b1785529a905243e"
+        },
+        {
+          "id": "a3990fb281196554",
+          "contentHash": "705ca56c51da61dfda539d5f4a1102fad03a60b92bb5bd5377e558ab10951851"
+        },
+        {
+          "id": "63c3e964bf357918",
+          "contentHash": "4b4b57a930e7ea02f9c9ac5dd4592fc95b309ccfe6828fb5869d27d0847ba16d"
+        },
+        {
+          "id": "5128bf9e2128d9d3",
+          "contentHash": "8a4e34398e0b69c169d6095539c3fd66f09399da9d0977b6e3df0fbeb9d0d5a7"
+        }
+      ],
+      "sourceSnapshot": [
+        {
+          "id": "82ec9f11a4260934",
+          "contentHash": "f8a7623be53aa2ad9160dcb9bf2f50f4d5f7401b90bca9130675c1bedb6ded1e",
+          "url": "https://www.gmanetwork.com/news/topstories/nation/1011763/china-blasts-water-cannon-at-brp-teresa-magbanua-off-ilocos-norte/story/",
+          "publisher": "GMA News（頁面標示12月5日下午3:37菲律賓時間，4:09更新）",
+          "publishedAt": "2026-12-05T07:37:00.000Z",
+          "originGroup": "pcg-statement-20261205",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "ad99e08c33d6e196",
+          "contentHash": "6968c2144bbd4899a2b87f6f5b0bf214a1c61ff985fc6d48b1785529a905243e",
+          "url": "https://www.cna.com.tw/news/aopl/202612050198.aspx",
+          "publisher": "中央社（台北時間12月5日19:14，19:33更新）",
+          "publishedAt": "2026-12-05T11:14:00.000Z",
+          "originGroup": "pcg-statement-20261205",
+          "sourceType": "WIRE"
+        },
+        {
+          "id": "a3990fb281196554",
+          "contentHash": "705ca56c51da61dfda539d5f4a1102fad03a60b92bb5bd5377e558ab10951851",
+          "url": "https://www.gmanetwork.com/news/topstories/nation/1011638/pcg-deploys-brp-teresa-magbanua-as-ccg-vessel-joins-research-ship-off-ilocos-norte/story/",
+          "publisher": "GMA News（12月4日上午8:51菲律賓時間）",
+          "publishedAt": "2026-12-04T00:51:00.000Z",
+          "originGroup": "pcg-statement-20261203",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "63c3e964bf357918",
+          "contentHash": "4b4b57a930e7ea02f9c9ac5dd4592fc95b309ccfe6828fb5869d27d0847ba16d",
+          "url": "https://www.fx168news.com/express/fastnews/1480664",
+          "publisher": "FX168速遞轉載央視新聞（頁面標示12月5日19:08）",
+          "publishedAt": "2026-12-05T11:08:00.000Z",
+          "originGroup": "ccg-spokesman-20261205",
+          "sourceType": "PARTY_CLAIM"
+        },
+        {
+          "id": "5128bf9e2128d9d3",
+          "contentHash": "8a4e34398e0b69c169d6095539c3fd66f09399da9d0977b6e3df0fbeb9d0d5a7",
+          "url": "https://thechronicle.com.ph/china-coast-guard-fires-water-cannon-at-pcg-vessel-off-ilocos-norte/",
+          "publisher": "The Daily Chronicle（僅知日期12月5日，以日期精度記錄）",
+          "publishedAt": "2026-12-05T00:00:00.000Z",
+          "originGroup": "pcg-statement-20261205",
+          "sourceType": "MEDIA"
+        }
+      ],
+      "asOf": "2026-12-05T11:14:00.000Z",
+      "generatedAt": "2026-12-05T11:45:23.657Z",
+      "reviewed": true,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "iran-f16-ditched-oman-saronic-fujairah-desh-viraat-20261205",
+      "title": "美軍F-16戰機12月4日在荷莫茲海峽附近墜海、飛行員由無人艇救起：中央司令部稱原因調查中，伊朗先稱擊落又改稱美軍誤擊；富查伊拉外海兩天三艘油輪遭不明彈體擊中",
+      "theater": "iran_gulf",
+      "sections": [
+        {
+          "kind": "REPORTED",
+          "label": "新進展｜F-16飛行員在阿曼外海彈射、由無人艇初步救起",
+          "evidence": [
+            "814d987376d3aa69",
+            "70a43f9ee779dc3b"
+          ],
+          "text": "美國中央司令部12月4日晚在X稱，一名美國空軍F-16飛行員當天在阿曼海岸附近緊急彈射後獲救，「狀況良好」，事件「確切原因調查中」。NBC新聞引美國官員稱，這架單座F-16當時執行例行巡邏、在荷莫茲海峽上空墜落，是否遭敵火擊中仍不清楚。半島電視台綜合美聯社、路透社報導：CNN引兩名消息人士稱由一艘無人水面艇先行救起，再轉交空軍戰鬥搜救部隊；《紐約時報》稱飛行員落水不到1小時；美聯社引美方官員稱該無人艇為Saronic公司的Corsair型，與6月救起陸軍直升機組員的同型。川普4日在加州稱「可能被擊中，也可能是飛機本身的問題」。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "伊朗說法反覆｜先稱防空擊落，再稱另一架F-16誤擊",
+          "evidence": [
+            "70a43f9ee779dc3b",
+            "f65f9a7b1152d889",
+            "df8e637b608d0c7d"
+          ],
+          "text": "伊朗國際電視台整理：梅赫爾通訊社最初報導伊朗陸軍防空以國產「霍爾達德15」系統擊落該機，隨後撤下報導並稱資訊不正確；戰時統籌三軍的哈塔姆安比亞中央總部發言人佐勒法加里則稱，依防空資料，是另一架美軍F-16誤射導致，屬中央司令部「嚴重作業失誤與識別錯誤」。接近最高國安會的Nour News稱尚無獨立技術證據。伊朗國際引《華盛頓郵報》稱五角大廈初步評估可能是伊朗地對空飛彈擊中，本站未讀到華郵原文。另據路透社，革命衛隊海軍5日稱前一夜在「情報與軍事行動」中俘獲一艘美軍無人艇，未說明地點與型號，美方未證實；此說與救起飛行員的無人艇是否有關，目前沒有任何資料可判斷。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "同期｜富查伊拉外海兩天三起油輪遇襲、美軍再毀一艘布雷無人艇",
+          "evidence": [
+            "ace7931f5ba01fda",
+            "0926bb9071ee8d11",
+            "133b63dca99c98d0",
+            "3fa2bd8c6d938c10"
+          ],
+          "text": "路透社引英國海事貿易行動辦公室（UKMTO）稱：12月4日一艘油輪在富查伊拉以東9海里遭彈體擊中、機艙起火，部分船員受傷；12月5日UTC 04:56前後另一艘油輪在富查伊拉以東18海里遭不明彈體擊中起火、已撲滅，船員安全；同日稍晚又有一艘錨泊油輪在迪巴以東15海里遭擊中，狀況不明（UKMTO 230至232號）。印度航運部長索諾瓦爾稱，印度籍原油輪Desh Viraat號在富查伊拉錨地遭擊中，33名印度船員全數安全。美國中央司令部稱3日以軍機擊毀第二艘從伊朗中部沿岸出發、疑似企圖布雷的革命衛隊無人艇（首艘在11月29日），並稱主要航道仍無水雷；革命衛隊海軍則稱4日有一艘在海峽以東進行船對船過駁的油輪「違規」爆炸，未說明船名與原因。各起油輪事件均無人認領。"
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "研判｜美軍在海峽巡邏再損一架戰機，阿曼灣錨地成新熱點",
+          "evidence": [
+            "814d987376d3aa69",
+            "70a43f9ee779dc3b",
+            "ace7931f5ba01fda",
+            "0926bb9071ee8d11"
+          ],
+          "text": "這是美伊2月開戰以來，繼4月F-15E在伊朗上空遭擊落後，美方再一次在荷莫茲周邊損失有人戰機；不論原因是敵火、誤擊或機械故障，都顯示美軍在海峽上空維持封鎖與護航巡邏的強度與風險。值得注意的是，伊朗官方在數小時內出現兩種互相矛盾的說法，反映德黑蘭可能尚未掌握確切資料，或刻意避免承擔擊落美機後的報復風險；這屬本站推論。另一方面，遇襲地點從海峽內與穆桑代姆外海延伸到富查伊拉與迪巴錨地——這是阿聯透過管線繞過荷莫茲出口原油的重要港區——若持續，可能削弱繞道出口的作用。攻擊者身分目前沒有可查證資料。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "限制與官方數據比對",
+          "evidence": [
+            "814d987376d3aa69",
+            "f65f9a7b1152d889",
+            "ace7931f5ba01fda",
+            "0926bb9071ee8d11",
+            "133b63dca99c98d0"
+          ],
+          "text": "F-16墜落原因三方說法（美方調查中、伊朗誤擊說、華郵所述初步評估）都未經證實。中央司令部X貼文與官網新聞稿本站未直接讀取（官網403），內容來自NBC、半島電視台與gCaptain轉述；塔斯尼姆通訊社原文伺服器無法連線（503）。5日富查伊拉以東18海里遇襲船是否即Desh Viraat號，UKMTO未點名，本稿依印度部長說法並列，不作等同。革命衛隊稱俘獲美軍無人艇與油輪爆炸均為交戰方單方說法。比對本站官方數據：UKMTO近7天灣區遇襲6件，低於60日P95的12件；布蘭特原油最近交易日-1.4%，無異常；USNI 11/30週報中東海域有2艘航艦，達門檻。"
+        }
+      ],
+      "location": {
+        "lat": 25.12,
+        "lon": 56.33,
+        "label": "富查伊拉（阿聯）"
+      },
+      "cardPoints": [
+        {
+          "kind": "REPORTED",
+          "label": "F-16墜海飛行員獲救",
+          "text": "中央司令部稱F-16飛行員4日在阿曼海岸附近彈射後獲救、狀況良好，原因調查中。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "伊朗說法前後矛盾",
+          "text": "梅赫爾先稱伊朗防空擊落後撤稿；哈塔姆安比亞總部改稱另一架美軍F-16誤擊。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "富查伊拉油輪連遭擊中",
+          "text": "UKMTO稱4至5日富查伊拉、迪巴外海3艘油輪遭不明彈體擊中；印度稱Desh Viraat號33人安全。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "原因與攻擊者未明",
+          "text": "墜機原因與油輪攻擊者均未證實；革命衛隊稱俘獲美軍無人艇亦無美方證實。"
+        }
+      ],
+      "basis": [
+        {
+          "id": "814d987376d3aa69",
+          "contentHash": "f288230cee7736ff245f2168aae2b761030dc7a8a2e07c92e5d307ddf8c6c9aa"
+        },
+        {
+          "id": "70a43f9ee779dc3b",
+          "contentHash": "d87ac36bad3bc06d84e59f6774bed9a5474e68308d17ca7ffe13c28935448eb1"
+        },
+        {
+          "id": "f65f9a7b1152d889",
+          "contentHash": "6824440a12eb90e2281d1f3be1d0ace34453628d46e4cd8db33d010108dc15de"
+        },
+        {
+          "id": "df8e637b608d0c7d",
+          "contentHash": "2af34bd547ca4df35244790619576319a627f39d981a0dfa191c5a4213f16f5f"
+        },
+        {
+          "id": "ace7931f5ba01fda",
+          "contentHash": "2e88c40b50b3add79b8580d70a5fceff616da610ae293ecd3fd11be0c42c7c14"
+        },
+        {
+          "id": "0926bb9071ee8d11",
+          "contentHash": "ae0f0a8817f761885f743e51abf3f153f35d65a8e6bb64357296e0df7d2a7b22"
+        },
+        {
+          "id": "133b63dca99c98d0",
+          "contentHash": "d245e8a34adc1561f710a64ae5830972510b5176355254a89a735ebf07ebe9e6"
+        },
+        {
+          "id": "3fa2bd8c6d938c10",
+          "contentHash": "ab70688a07b2ad3315ae92445db1287caf0a6144a200bd742b6a5c936a83aacc"
+        }
+      ],
+      "sourceSnapshot": [
+        {
+          "id": "814d987376d3aa69",
+          "contentHash": "f288230cee7736ff245f2168aae2b761030dc7a8a2e07c92e5d307ddf8c6c9aa",
+          "url": "https://www.nbcnews.com/news/us-news/f-16-goes-strait-hormuz-pilot-rescued-us-drone-boat-rcna612916",
+          "publisher": "NBC News（美東12月4日下午6:28，10:44更新）",
+          "publishedAt": "2026-12-04T23:28:00.000Z",
+          "originGroup": "us-f16-20261204",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "70a43f9ee779dc3b",
+          "contentHash": "d87ac36bad3bc06d84e59f6774bed9a5474e68308d17ca7ffe13c28935448eb1",
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape",
+          "publisher": "Al Jazeera（綜合美聯社、路透社；僅知日期12月5日）",
+          "publishedAt": "2026-12-05T00:00:00.000Z",
+          "originGroup": "us-f16-20261204",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "f65f9a7b1152d889",
+          "contentHash": "6824440a12eb90e2281d1f3be1d0ace34453628d46e4cd8db33d010108dc15de",
+          "url": "https://www.iranintl.com/en/202612051432",
+          "publisher": "Iran International",
+          "publishedAt": "2026-12-05T10:09:00.000Z",
+          "originGroup": "iranintl-20261205",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "df8e637b608d0c7d",
+          "contentHash": "2af34bd547ca4df35244790619576319a627f39d981a0dfa191c5a4213f16f5f",
+          "url": "https://www.brecorder.com/news/40452201/irans-revolutionary-guards-navy-says-it-captured-us-unmanned-vessel",
+          "publisher": "Business Recorder轉載路透社（頁面僅標示更新時間12:41，推定巴基斯坦時間）",
+          "publishedAt": "2026-12-05T07:41:00.000Z",
+          "originGroup": "irgc-usv-capture-20261205",
+          "sourceType": "PARTY_CLAIM"
+        },
+        {
+          "id": "ace7931f5ba01fda",
+          "contentHash": "2e88c40b50b3add79b8580d70a5fceff616da610ae293ecd3fd11be0c42c7c14",
+          "url": "https://www.jpost.com/middle-east/article-917176",
+          "publisher": "Jerusalem Post轉載路透社（頁面標示12:47，時區未註明，推定以色列時間）",
+          "publishedAt": "2026-12-05T10:47:00.000Z",
+          "originGroup": "ukmto-20261204-05",
+          "sourceType": "WIRE"
+        },
+        {
+          "id": "0926bb9071ee8d11",
+          "contentHash": "ae0f0a8817f761885f743e51abf3f153f35d65a8e6bb64357296e0df7d2a7b22",
+          "url": "https://www.siasat.com/indian-tanker-targeted-off-uaes-fujairah-all-33-crew-safe-3593841/",
+          "publisher": "Siasat（印度時間12月5日下午3:44）",
+          "publishedAt": "2026-12-05T10:14:00.000Z",
+          "originGroup": "india-desh-viraat-20261205",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "133b63dca99c98d0",
+          "contentHash": "d245e8a34adc1561f710a64ae5830972510b5176355254a89a735ebf07ebe9e6",
+          "url": "https://gcaptain.com/u-s-destroys-second-iranian-mine-laying-drone-as-hormuz-threat-persists/",
+          "publisher": "gCaptain（僅知日期12月4日）",
+          "publishedAt": "2026-12-04T00:00:00.000Z",
+          "originGroup": "centcom-usv-20261203",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "3fa2bd8c6d938c10",
+          "contentHash": "ab70688a07b2ad3315ae92445db1287caf0a6144a200bd742b6a5c936a83aacc",
+          "url": "https://tribune.com.pk/story/2644030/irans-revolutionary-guard-says-oil-tanker-explodes-east-of-strait-of-hormuz",
+          "publisher": "The Express Tribune（綜合安納杜魯、路透社；僅知日期12月5日）",
+          "publishedAt": "2026-12-05T00:00:00.000Z",
+          "originGroup": "tribune-roundup-20261205",
+          "sourceType": "MEDIA"
+        }
+      ],
+      "asOf": "2026-12-05T10:47:00.000Z",
+      "generatedAt": "2026-12-05T11:45:23.614Z",
+      "reviewed": true,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "ukraine-kyiv-dec4-evening-ballistic-suspilne-2-killed-20261204",
+      "title": "俄軍12月4日晚以無人機與彈道飛彈接連打擊基輔、至少2死12傷：左岸民宅倒塌，公共廣播Suspilne總部受損",
+      "theater": "ukraine_front",
+      "sections": [
+        {
+          "kind": "REPORTED",
+          "label": "新進展｜4日晚無人機與彈道飛彈接連打擊基輔，至少2死12傷",
+          "evidence": [
+            "1504cf08fafccfb4",
+            "33c7e4bd9437e827"
+          ],
+          "text": "俄軍12月4日晚間再度攻擊基輔，為連續第4天遭襲。UNN於基輔時間19時29分引市長克里奇科稱「攻擊仍在進行」，市中心舍甫琴科區傷者由1人增至4人，含1名15歲少年，國家緊急事務局撲滅一處約10平方公尺的無人機碎片火勢。其後烏空軍發布來自布良斯克州方向的彈道飛彈警報。基輔郵報23時44分發布、5日0時48分更新的報導稱，全市至少2死12傷，傷者含3名青少年；左岸第聶伯羅夫斯基區受損最重，碎片擊中民宅，救難人員自瓦礫中尋獲1具遺體，另一棟民宅受損、一度傳出可能有兒童受困。克里奇科稱9人在市立醫院治療、2人傷勢嚴重。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "公共廣播Suspilne總部受損，員工無人死傷",
+          "evidence": [
+            "b075368e2190c07f",
+            "1504cf08fafccfb4"
+          ],
+          "text": "烏克蘭國家通訊社引Suspilne聲明稱，其基輔總部門窗遭震碎，「員工無人死傷」，但街上1名路人受傷；基輔市軍事管理局稱碎片落在舍甫琴科區一處空地。基輔郵報另稱同區一棟行政大樓受損、停車場起火，霍洛西夫區一輛汽車起火，空軍並通報奧伯隆、索洛米揚卡區上空有無人機。各報對Suspilne受損是由較早的無人機碎片或稍後的飛彈攻擊造成說法不一，本稿不做判定。"
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "背景｜連日白天與夜間空襲，烏方稱刻意打擊民宅",
+          "evidence": [
+            "1504cf08fafccfb4"
+          ],
+          "text": "基輔郵報引總理科列茨基稱，過去兩天俄軍攻擊在基輔造成14死（含2名兒童），並指控俄方「刻意打擊住宅與民用基礎設施」；能源部長什米哈爾稱12月1日至3日俄軍打擊能源設施逾40次；聯合國人權監察團形容12月1日至3日的白天空襲為2022年全面入侵以來基輔最密集之一。本站官方數據比對：烏空軍12月4日晨公布的3日夜至4日晨數字為無人機71架、飛彈0枚，7日日均112架／枚，低於60日P95的360；4日晚間這波攻擊應計入5日晨的空軍通報，撰稿時尚未取得，因此無法判斷整體規模是否回升。值得注意的是，本波再度動用彈道飛彈，與本站先前報導烏方坦言攔截彈不足的情況相符，但這是推論，烏空軍尚未公布攔截數。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "限制｜傷亡為初步數字，彈道飛彈數量與攔截結果未公布",
+          "evidence": [
+            "1504cf08fafccfb4",
+            "b075368e2190c07f",
+            "33c7e4bd9437e827"
+          ],
+          "text": "本稿傷亡取自基輔郵報5日凌晨更新所引市府與市軍事管理局數字，屬初步統計，可能再變動；其他媒體曾出現不同的受傷總數，本稿未能取得官方原文核對，因此不採用。烏空軍尚未公布4日晚間使用的彈道飛彈與無人機數量及攔截結果，俄方也未說明目標。第聶伯羅夫斯基區民宅是遭飛彈直擊或攔截碎片擊中，來源僅寫「碎片」，本稿不推論。"
+        }
+      ],
+      "location": {
+        "lat": 50.45,
+        "lon": 30.52,
+        "label": "基輔"
+      },
+      "cardPoints": [
+        {
+          "kind": "REPORTED",
+          "label": "至少2死12傷",
+          "text": "基輔郵報引市府數字：4日晚無人機與彈道飛彈攻擊基輔，至少2死12傷，含3名青少年。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "左岸民宅受損最重",
+          "text": "第聶伯羅夫斯基區民宅遭碎片擊中，救難人員自瓦礫中尋獲1具遺體。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "Suspilne總部受損",
+          "text": "公共廣播稱基輔總部門窗震碎、員工無人死傷，1名路人受傷。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "攔截數未公布",
+          "text": "烏空軍尚未公布4日晚彈道飛彈與無人機數量及攔截結果。"
+        }
+      ],
+      "basis": [
+        {
+          "id": "1504cf08fafccfb4",
+          "contentHash": "0e83604aaad550c465c4812fe493d3762e899f4cac3dcc14d98bcbd655a64260"
+        },
+        {
+          "id": "b075368e2190c07f",
+          "contentHash": "85574d5805caa76b0600229ee656f6fedfa9c78b6a1c05de0906767011928d41"
+        },
+        {
+          "id": "33c7e4bd9437e827",
+          "contentHash": "19ea0fbc789041c88a3b113ffa176d76e2c83a0a3027a534c16f5f7d2db76f29"
+        }
+      ],
+      "sourceSnapshot": [
+        {
+          "id": "1504cf08fafccfb4",
+          "contentHash": "0e83604aaad550c465c4812fe493d3762e899f4cac3dcc14d98bcbd655a64260",
+          "url": "https://www.kyivpost.com/post/92114",
+          "publisher": "Kyiv Post",
+          "publishedAt": "2026-12-04T21:44:00.000Z",
+          "originGroup": "kyivpost-kyiv-dec4-evening",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "b075368e2190c07f",
+          "contentHash": "85574d5805caa76b0600229ee656f6fedfa9c78b6a1c05de0906767011928d41",
+          "url": "https://www.ukrinform.net/rubric-ato/4191868-russian-strike-damages-suspilne-central-office-in-kyiv.html",
+          "publisher": "Ukrinform（烏克蘭國家通訊社）",
+          "publishedAt": "2026-12-04T20:59:00.000Z",
+          "originGroup": "suspilne-statement-20261204",
+          "sourceType": "WIRE"
+        },
+        {
+          "id": "33c7e4bd9437e827",
+          "contentHash": "19ea0fbc789041c88a3b113ffa176d76e2c83a0a3027a534c16f5f7d2db76f29",
+          "url": "https://unn.ua/en/news/russian-forces-struck-central-kyiv-damaging-the-office-of-suspilne",
+          "publisher": "UNN（烏克蘭國家新聞社）",
+          "publishedAt": "2026-12-04T17:29:00.000Z",
+          "originGroup": "kcma-klitschko-20261204",
+          "sourceType": "MEDIA"
+        }
+      ],
+      "asOf": "2026-12-04T21:44:00.000Z",
+      "generatedAt": "2026-12-04T23:45:49.762Z",
+      "reviewed": true,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "taiwan-kinmen-ccg-4-ships-post-election-east-patrol-20261204",
+      "title": "九合一選後中國海警4船分兩路闖入金門限制水域約2小時遭海巡驅離：中方稱11月30日在台灣以東「常態化執法巡查」，國台辦稱「正義必要」",
+      "theater": "taiwan_strait",
+      "sections": [
+        {
+          "kind": "REPORTED",
+          "label": "新進展｜選後4艘中國海警船分兩路闖入金門限制水域約2小時",
+          "evidence": [
+            "0e323a662cead630",
+            "d2a799798349a51f"
+          ],
+          "text": "海巡署12月4日發布新聞稿稱，第十二巡防區當日8時許偵獲4艘中國海警船（舷號14608、14531、14604、14530）在金門限制水域外編隊，9時兩兩一組分別自料羅東方及翟山西南方駛入限制水域；海巡派巡防艇前推併航監控，以中、英文廣播要求離開，4艘船於11時3分全數駛出。海巡署稱臺灣與中華人民共和國互不隸屬，指中國海警以編隊侵入是企圖片面改變現狀，將持續以聯合情監偵手段全天候掌握。自由時報同日報導內容與新聞稿一致，屬同一來源轉述。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "中方：海警稱11月30日在「台灣島以東」巡查，國台辦稱「正義必要」",
+          "evidence": [
+            "6dc29900c07dabf4",
+            "309c9eca374aac1d",
+            "d2a799798349a51f"
+          ],
+          "text": "中新網11月30日引中國海警局發言人姜略稱，朱家尖艦編隊當日在「中國台灣島以東海域」開展「常態化執法巡查」，並稱11月以來加強管控，將持續在「中國管辖海域」巡查；聲明未公布座標或艦數。國台辦發言人朱鳳蓮12月2日記者會稱此舉「是捍衛國家領土主權和海洋權益的正義必要之舉」。自由時報報導，九合一選舉後中國海警接連發布兩則宣稱在臺灣東部及金門周邊巡查的公告，海巡已駁斥；本站未能取得金門相關公告原文。"
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "意義｜海警以「執法」名義在東西兩側同步施壓，官方軍事數據未見升溫",
+          "evidence": [
+            "0e323a662cead630",
+            "6dc29900c07dabf4"
+          ],
+          "text": "中方近月持續宣布在台灣東部海域「常態化執法巡查」，選後又配合金門限制水域的編隊進入，值得注意的是，北京可能藉海警而非解放軍，在投票後維持對臺灣東、西兩側的管轄主張與存在。本站官方數據比對：國防部統計至12月4日6時（台北時間）的24小時共機11架次、逾越中線或進入空域10架次、共艦7艘，均低於60日P95（32、26、10）；近7天無2家以上媒體確認的具名演習，中國海事局台海周邊軍事航行警告0則，日本海保NAVAREA XI也無台灣周邊射擊或演習區。海巡署近30天已發布6則中國海警侵擾新聞稿，本次屬持續性模式，不代表軍事活動同步升高。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "限制｜東部巡查位置與規模無獨立證實",
+          "evidence": [
+            "6dc29900c07dabf4",
+            "309c9eca374aac1d",
+            "0e323a662cead630"
+          ],
+          "text": "中國海警與國台辦都未公布台灣東部巡查的座標、艦數或時段，本站未取得臺灣或第三方對11月30日東部巡查的獨立觀測，因此無法判斷海警是否實際進入臺灣管轄海域或僅在外海航行。海巡署新聞稿未附航跡圖，也未說明本次4船是否與此前公告直接相關。本稿不推論中方下一步行動。"
+        }
+      ],
+      "location": {
+        "lat": 24.43,
+        "lon": 118.32,
+        "label": "金門"
+      },
+      "cardPoints": [
+        {
+          "kind": "REPORTED",
+          "label": "4艘海警船闖金門",
+          "text": "海巡署稱4日9時4艘中國海警船分兩路駛入金門限制水域，11時3分全數駛出。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "中方宣布台灣以東巡查",
+          "text": "中國海警稱11月30日朱家尖艦編隊在台灣以東「常態化執法巡查」，國台辦稱「正義必要」。"
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "軍事數據未升溫",
+          "text": "國防部統計共機11架次、共艦7艘，均低於60日P95，近7天無具名演習。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "東部巡查未獲證實",
+          "text": "中方未公布東部巡查座標與艦數，本站未取得獨立觀測。"
+        }
+      ],
+      "basis": [
+        {
+          "id": "0e323a662cead630",
+          "contentHash": "d88aa50a455a08786dd148fd6f3d1548f0492733fdb2157f6d1c201a98b6ed4f"
+        },
+        {
+          "id": "d2a799798349a51f",
+          "contentHash": "74c1b611025c35cc3c0257935e145181fd708d0a13d1424f6cd7d75e1e2d1f40"
+        },
+        {
+          "id": "6dc29900c07dabf4",
+          "contentHash": "86aa82ad983cf35acf7c713ef18fae8fdc91b65e5a1070eee630ac2ef8ecbbdc"
+        },
+        {
+          "id": "309c9eca374aac1d",
+          "contentHash": "8389e26f34663a5a81866a56328b1938e072cfe143fd97bdf447e4c575101aeb"
+        }
+      ],
+      "sourceSnapshot": [
+        {
+          "id": "0e323a662cead630",
+          "contentHash": "d88aa50a455a08786dd148fd6f3d1548f0492733fdb2157f6d1c201a98b6ed4f",
+          "url": "https://www.cga.gov.tw/GipOpen/wSite/ct?xItem=170609&ctNode=650&mp=999",
+          "publisher": "海洋委員會海巡署（新聞稿；僅知發布日期，時間以當日00:00記）",
+          "publishedAt": "2026-12-03T16:00:00.000Z",
+          "originGroup": "cga-kinmen-20261204",
+          "sourceType": "OFFICIAL"
+        },
+        {
+          "id": "d2a799798349a51f",
+          "contentHash": "74c1b611025c35cc3c0257935e145181fd708d0a13d1424f6cd7d75e1e2d1f40",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5663141",
+          "publisher": "自由時報",
+          "publishedAt": "2026-12-04T08:35:00.000Z",
+          "originGroup": "cga-kinmen-20261204",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "6dc29900c07dabf4",
+          "contentHash": "86aa82ad983cf35acf7c713ef18fae8fdc91b65e5a1070eee630ac2ef8ecbbdc",
+          "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740010.shtml",
+          "publisher": "中國新聞網（轉述中國海警局微信公眾號）",
+          "publishedAt": "2026-11-30T05:05:00.000Z",
+          "originGroup": "ccg-east-taiwan-20261130",
+          "sourceType": "PARTY_CLAIM"
+        },
+        {
+          "id": "309c9eca374aac1d",
+          "contentHash": "8389e26f34663a5a81866a56328b1938e072cfe143fd97bdf447e4c575101aeb",
+          "url": "https://www.sohu.com/a/1109256265_162522",
+          "publisher": "搜狐（轉載央視新聞客戶端）",
+          "publishedAt": "2026-12-02T03:35:00.000Z",
+          "originGroup": "tao-presser-20261202",
+          "sourceType": "PARTY_CLAIM"
+        }
+      ],
+      "asOf": "2026-12-04T08:35:00.000Z",
+      "generatedAt": "2026-12-04T23:45:49.730Z",
+      "reviewed": true,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "ukraine-dzerzhinsk-sverdlov-yuganets-sarov-20261204",
+      "title": "澤倫斯基稱12月4日凌晨打擊下諾夫哥羅德俄國最大炸藥廠之一：媒體指捷爾任斯克斯維爾德洛夫工廠與尤加涅茨第53兵工庫，同州薩羅夫核武研究中心3日晚起火5死",
+      "theater": "ukraine_front",
+      "sections": [
+        {
+          "kind": "REPORTED",
+          "label": "新進展｜烏方稱打擊炸藥廠、航彈砲彈廠與克里米亞港口",
+          "text": "國際文傳電訊烏克蘭版4日引澤倫斯基Telegram稱，烏軍4日凌晨打擊下諾夫哥羅德州一處國防工業設施，稱其為「俄國最大炸藥生產商之一」，產品用於飛彈與導引航彈；另打擊克拉斯諾達爾邊疆區一座生產航空炸彈與砲彈的工廠，以及被占領克里米亞一座支援俄軍後勤的海港與一處軍事情報中心，並感謝烏克蘭安全局、軍情局與無人系統部隊。澤倫斯基未點名工廠與港口。烏克蘭國家通訊社引俄獨立頻道Astra稱，目標為捷爾任斯克的斯維爾德洛夫工廠（生產RDX、HMX等軍用炸藥並負責彈藥裝填），居民稱約凌晨2時多架無人機來襲，尤加涅茨傳出火光與爆炸；尤加涅茨設有俄國防部第53兵工庫。德新社稱俄國防部只確認下諾夫哥羅德是遭攻擊的地區之一，並稱一夜擊落332架烏軍無人機；州長尼基京稱兩處工業設施受損。",
+          "evidence": [
+            "ac1b2c8de8618beb",
+            "fc34b348b974347b",
+            "495ae5cce5172445",
+            "4868de2d2ba3d978"
+          ]
+        },
+        {
+          "kind": "REPORTED",
+          "label": "同州｜薩羅夫核武研究中心火災5死，俄方稱推進劑自燃",
+          "text": "自由歐洲電台稱，俄國聯邦核中心—全俄實驗物理研究所（VNIIEF，位於下諾夫哥羅德州封閉城市薩羅夫）3日晚間「排定作業」期間，一處非核生產設施發生事故，俄緊急情況部稱起火後很快撲滅、5名員工死亡；中心稱沒有危及存放可裂變材料的設施，對民眾與環境無威脅。法國24小時直播引該中心稱原因是「推進劑自發爆燃」，克里姆林宮發言人佩斯科夫證實5死並稱情況已受控。VNIIEF隸屬俄國原子能公司，負責研發與維護核武，2022年起遭美歐等制裁。",
+          "evidence": [
+            "375322c1d641e748",
+            "4868de2d2ba3d978"
+          ]
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "研判｜打擊重心轉向彈藥鏈，薩羅夫事件不可與攻擊連結",
+          "text": "各來源一致的是：4日凌晨下諾夫哥羅德州遭大規模無人機攻擊、有工業設施受損，烏方公開認領。差異在於目標名稱：澤倫斯基未點名，斯維爾德洛夫工廠與第53兵工庫出自Astra與居民說法，俄官方未證實具體設施或損害程度。若屬實，這可能顯示烏軍長程打擊在煉油設施之外，持續指向炸藥與航彈產製鏈，與澤倫斯基所稱航彈、飛彈用途相呼應。值得注意的是，薩羅夫事件與無人機攻擊同在下諾夫哥羅德州、時間相近，但俄方明確稱發生在3日晚間排定作業中、原因為推進劑自燃，本輪讀到的來源沒有任何一方把兩者連結，本站不作此推論。",
+          "evidence": [
+            "ac1b2c8de8618beb",
+            "fc34b348b974347b",
+            "495ae5cce5172445",
+            "375322c1d641e748"
+          ]
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "限制與官方數據比對",
+          "text": "332架是俄方單方攔截數，不等於烏方發射數；捷爾任斯克工廠受損程度、尤加涅茨爆炸原因與克拉斯諾達爾、克里米亞目標均無獨立證實，也沒有傷亡數字。法國24小時直播頁面時間未標時區，本站依巴黎時間換算。同夜另一方向，德新社稱俄軍攻擊比拉采爾克瓦與聶伯羅變電站，DTEK證實聶伯羅彼得羅夫斯克州大範圍停電。比對本站官方數據：烏空軍公布4日俄軍無人機71架、飛彈0枚，7日日均112架，低於60日P95的360架；近3天平均78.7架，低於前7天平均132.4架，未見連日爬升。",
+          "evidence": [
+            "495ae5cce5172445",
+            "4868de2d2ba3d978"
+          ]
+        }
+      ],
+      "location": {
+        "lat": 56.24,
+        "lon": 43.46,
+        "label": "捷爾任斯克（下諾夫哥羅德州）"
+      },
+      "cardPoints": [
+        {
+          "kind": "REPORTED",
+          "label": "烏方認領炸藥廠打擊",
+          "text": "澤倫斯基稱4日凌晨打擊下諾夫哥羅德「俄國最大炸藥生產商之一」，及克拉斯諾達爾航彈砲彈廠與克里米亞港口。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "媒體指斯維爾德洛夫工廠",
+          "text": "Astra稱目標為捷爾任斯克斯維爾德洛夫工廠，尤加涅茨第53兵工庫附近傳爆炸；俄官方未證實具體設施。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "薩羅夫核中心5死",
+          "text": "VNIIEF稱3日晚非核生產設施推進劑自燃起火5死，無危及可裂變材料。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "兩事件未見關聯",
+          "text": "薩羅夫事件與無人機攻擊同州，但沒有任何來源把兩者連結，本站不推論。"
+        }
+      ],
+      "basis": [
+        {
+          "id": "ac1b2c8de8618beb",
+          "contentHash": "579d20d17a3b4a671c4a09f195fe09c660b2a811ed1ae233636140ab1e0d8d26"
+        },
+        {
+          "id": "fc34b348b974347b",
+          "contentHash": "5ed874cdb45b06624dee112c83b986b987504a5a233b1c6ea83f2583ba627cf8"
+        },
+        {
+          "id": "495ae5cce5172445",
+          "contentHash": "6315353f62f3dc99cfa0d0d328e6b458eb86b051ef5cfbafc324e13c7c7d2f73"
+        },
+        {
+          "id": "375322c1d641e748",
+          "contentHash": "1bb395eded82f14cb906701e936b9d6c113fa87587894c44d22c953a9f3bd374"
+        },
+        {
+          "id": "4868de2d2ba3d978",
+          "contentHash": "9a5ed36afa4c27723967e75989d6ef59079fbc4b0d794b318af774783fe26b6d"
+        }
+      ],
+      "sourceSnapshot": [
+        {
+          "id": "ac1b2c8de8618beb",
+          "contentHash": "579d20d17a3b4a671c4a09f195fe09c660b2a811ed1ae233636140ab1e0d8d26",
+          "url": "https://en.interfax.com.ua/news/general/1247164.html",
+          "publisher": "國際文傳電訊烏克蘭 Interfax-Ukraine（頁面標示12:31，依基輔時間換算）",
+          "publishedAt": "2026-12-04T10:31:00.000Z",
+          "originGroup": "zelensky-telegram-20261204",
+          "sourceType": "PARTY_CLAIM"
+        },
+        {
+          "id": "fc34b348b974347b",
+          "contentHash": "5ed874cdb45b06624dee112c83b986b987504a5a233b1c6ea83f2583ba627cf8",
+          "url": "https://www.ukrinform.net/rubric-ato/4191568-drones-attack-plant-run-by-one-of-russias-largest-explosives-manufacturers.html",
+          "publisher": "烏克蘭國家通訊社 Ukrinform（頁面標示08:08，依基輔時間換算）",
+          "publishedAt": "2026-12-04T06:08:00.000Z",
+          "originGroup": "astra-dzerzhinsk-20261204",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "495ae5cce5172445",
+          "contentHash": "6315353f62f3dc99cfa0d0d328e6b458eb86b051ef5cfbafc324e13c7c7d2f73",
+          "url": "https://www.yahoo.com/news/world/articles/reports-ukraine-attacks-volga-region-084838006.html",
+          "publisher": "德新社 dpa（經Yahoo新聞）",
+          "publishedAt": "2026-12-04T08:48:00.000Z",
+          "originGroup": "dpa-volga-20261204",
+          "sourceType": "WIRE"
+        },
+        {
+          "id": "375322c1d641e748",
+          "contentHash": "1bb395eded82f14cb906701e936b9d6c113fa87587894c44d22c953a9f3bd374",
+          "url": "https://www.rferl.org/a/deadly-incident-nuclear-research-center-sarov-russia/33913260.html",
+          "publisher": "自由歐洲電台 RFE/RL（頁面標示11:47 CET）",
+          "publishedAt": "2026-12-04T10:47:00.000Z",
+          "originGroup": "vniief-sarov-20261204",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "4868de2d2ba3d978",
+          "contentHash": "9a5ed36afa4c27723967e75989d6ef59079fbc4b0d794b318af774783fe26b6d",
+          "url": "https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes",
+          "publisher": "法國24小時 France 24（直播頁標示修改時間12:30，未標時區，依巴黎時間換算）",
+          "publishedAt": "2026-12-04T11:30:00.000Z",
+          "originGroup": "france24-live-20261204",
+          "sourceType": "MEDIA"
+        }
+      ],
+      "asOf": "2026-12-04T11:30:00.000Z",
+      "generatedAt": "2026-12-04T11:45:19.155Z",
+      "reviewed": true,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "iran-irgc-three-tankers-khasab-musandam-centcom-163-20261204",
+      "title": "革命衛隊稱3日夜起3艘油輪在卡薩布以北與穆桑代姆外海觸雷起火、2艘折返波斯灣：路透無法證實，美軍稱封鎖已迫163艘商船改道",
+      "theater": "iran_gulf",
+      "sections": [
+        {
+          "kind": "REPORTED",
+          "label": "新進展｜革命衛隊單方宣稱3艘油輪觸雷",
+          "text": "路透社4日引伊朗國營電視稱，伊斯蘭革命衛隊海軍表示，自週四（3日）夜間起有3艘油輪在荷莫茲海峽觸及水雷，發生爆炸與火災而無法繼續航行；其中2艘在阿曼卡薩布港以北海域、1艘在海峽東段穆桑代姆外海。革命衛隊稱與3船同行的另2艘油輪被迫折返波斯灣。聲明未公布船名、船旗或傷亡，路透表示無法獨立證實。半島電視台同日直播亦報導同一聲明，並引最高國家安全委員會的雷札伊稱川普「沒有勇氣承認失敗」，重申在伊朗7項條件全數滿足前海峽維持關閉。",
+          "evidence": [
+            "95e9e43f9991378b",
+            "492690c807d7c7ce"
+          ]
+        },
+        {
+          "kind": "REPORTED",
+          "label": "背景｜美軍稱封鎖迫163艘改道，伊朗稱擊落偵察無人機",
+          "text": "哥倫比亞廣播公司直播整理，美軍中央司令部3日稱對伊朗船舶的封鎖已使163艘商船改道（11月11日時稱「近150艘」）；伊朗陸軍3日稱在海峽以西的波斯灣上空擊落一架「敵方偵察無人機」。同一頁面記錄，革命衛隊2日稱24小時內4艘「不守規定」油輪觸雷、3日再稱1艘觸雷起火，均未獲獨立證實；英國海事貿易行動辦公室（UKMTO）2日則證實一艘LNG船遭不明彈體擊中、船員安全，並統計11月1日以來17艘油輪遭擊。",
+          "evidence": [
+            "d6766cc0677e3f73"
+          ]
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "研判｜觸雷宣稱密集化，但獨立證實跟不上",
+          "text": "各來源一致的是：革命衛隊連續數日發布觸雷聲明，地點集中在卡薩布以北這段出海航道；差異在於，獨立機構至今只證實彈體擊中事件（如UKMTO第229號），沒有一件革命衛隊所稱的觸雷獲得船名或第三方證實。值得注意的是，「同行船隻折返」的說法若屬實，可能代表伊朗意在以心理威懾阻止船團通行；但也可能是宣傳性質，配合雷札伊「海峽維持關閉」的政治訊息。美方稱主航道無水雷、以封鎖數字強調主導權，雙方各自塑造航道是否安全的敘事，本站無法判定哪方屬實。",
+          "evidence": [
+            "95e9e43f9991378b",
+            "492690c807d7c7ce",
+            "d6766cc0677e3f73"
+          ]
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "限制與官方數據比對",
+          "text": "路透與半島電視台頁面只標日期，本站記為4日00:00 UTC（日期精度）；哥倫比亞廣播公司直播頁各條未標時區，頁首最後更新為3日晚7時17分（美東）。3艘觸雷油輪的身分、損害與傷亡均未知。比對本站官方數據：UKMTO官網近7天灣區船舶遇襲4件，低於60日P95的12件，最新一筆仍為12月2日第229號，截至本稿UKMTO尚未就4日觸雷說法發布事件；USNI 11月30日週報顯示阿拉伯海有2艘航艦，達本站門檻。",
+          "evidence": [
+            "95e9e43f9991378b",
+            "d6766cc0677e3f73"
+          ]
+        }
+      ],
+      "location": {
+        "lat": 26.3,
+        "lon": 56.25,
+        "label": "卡薩布（阿曼穆桑代姆）以北"
+      },
+      "cardPoints": [
+        {
+          "kind": "REPORTED",
+          "label": "革命衛隊稱3船觸雷",
+          "text": "革命衛隊稱3日夜起3艘油輪在卡薩布以北與穆桑代姆外海觸雷起火，另2艘折返波斯灣；未公布船名。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "美軍：163艘改道",
+          "text": "中央司令部3日稱封鎖已使163艘商船改道；伊朗陸軍稱擊落一架偵察無人機。"
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "觸雷說法無第三方證實",
+          "text": "UKMTO只證實彈體擊中事件，革命衛隊所稱觸雷至今沒有船名或獨立證實。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "UKMTO未發新事件",
+          "text": "截至本稿UKMTO最新仍為12月2日第229號，近7天4件低於P95。"
+        }
+      ],
+      "basis": [
+        {
+          "id": "95e9e43f9991378b",
+          "contentHash": "82852c20df9af32851079b38f596e5f6f55a38f400fc6b8404d93d375d77cb4c"
+        },
+        {
+          "id": "492690c807d7c7ce",
+          "contentHash": "39403a1455e851b6c06485f68d27389540afe55ea6b6bc75c07da337a8edf072"
+        },
+        {
+          "id": "d6766cc0677e3f73",
+          "contentHash": "254806579d9988dea7a654584fe6d58baa558b04eb8c22705ea449ef7a59f2d7"
+        }
+      ],
+      "sourceSnapshot": [
+        {
+          "id": "95e9e43f9991378b",
+          "contentHash": "82852c20df9af32851079b38f596e5f6f55a38f400fc6b8404d93d375d77cb4c",
+          "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/iran-claims-three-oil-tankers-struck-naval-mines-in-strait-of-hormuz",
+          "publisher": "路透社 Reuters（經Baird Maritime轉載；只取日期，記為12月4日00:00 UTC）",
+          "publishedAt": "2026-12-04T00:00:00.000Z",
+          "originGroup": "irgc-navy-mines-20261204",
+          "sourceType": "WIRE"
+        },
+        {
+          "id": "492690c807d7c7ce",
+          "contentHash": "39403a1455e851b6c06485f68d27389540afe55ea6b6bc75c07da337a8edf072",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz",
+          "publisher": "半島電視台 Al Jazeera（直播頁只標日期，記為12月4日00:00 UTC）",
+          "publishedAt": "2026-12-04T00:00:00.000Z",
+          "originGroup": "irgc-navy-mines-20261204",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "d6766cc0677e3f73",
+          "contentHash": "254806579d9988dea7a654584fe6d58baa558b04eb8c22705ea449ef7a59f2d7",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
+          "publisher": "哥倫比亞廣播公司 CBS News（頁首最後更新12月3日7:17 PM EST）",
+          "publishedAt": "2026-12-04T00:17:00.000Z",
+          "originGroup": "cbs-live-20261203",
+          "sourceType": "MEDIA"
+        }
+      ],
+      "asOf": "2026-12-04T00:17:00.000Z",
+      "generatedAt": "2026-12-04T11:45:19.103Z",
+      "reviewed": true,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "ukraine-kyiv-oasis-mall-obolon-4-killed-20261203",
+      "theater": "ukraine_front",
+      "title": "俄軍12月3日連續第三天白天空襲基輔：奧伯隆區「綠洲」購物中心遭無人機直擊4死26傷，另一座購物中心停車場也中彈",
+      "location": {
+        "lat": 50.5226,
+        "lon": 30.4986,
+        "label": "基輔奧伯隆區（英雄聶伯地鐵站）"
+      },
+      "sections": [
+        {
+          "kind": "REPORTED",
+          "label": "新進展｜綠洲購物中心屋頂中彈起火",
+          "evidence": [
+            "bdba85c12556bda4",
+            "27e130640b741074",
+            "fdf23bf3988deaa2"
+          ],
+          "text": "基輔警方12月3日稱，俄軍當天白天打擊奧伯隆區一座三層樓的「綠洲」（Oasis）購物娛樂中心，造成4死、26傷（國際文傳電訊社烏克蘭分社基輔時間12:14報導）；基輔市軍事行政當局早先公布為4死12傷，基輔市長克里契科則稱5死12傷，各方數字尚未統一。基輔郵報報導，打擊命中屋頂並引發火災，購物中心位於英雄聶伯地鐵站上方。美聯社稱，同日基輔另有1名平民死亡、11人受傷，全國當天共5死。澤倫斯基稱購物中心遭俄軍無人機擊中，且事前沒有防空警報（衛報稿，愛爾蘭時報轉載）。克里契科宣布12月4日為哀悼日。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "同日｜第二座購物中心停車場中彈",
+          "evidence": [
+            "27e130640b741074",
+            "fdf23bf3988deaa2"
+          ],
+          "text": "基輔郵報引述警方稱，同一天奧伯隆區另一座「Blockbuster」購物中心的停車場也遭擊中，警方爆裂物處理人員回收到俄軍無人機殘骸，1名男子腿部遭破片擊中、現場治療後不需住院；警方稱這是當天第二起波及購物中心的打擊。衛報稿引述澤倫斯基顧問別斯克列斯諾夫稱，俄軍近期使用的噴射式Geran-4、Geran-5無人機時速逾300公里，約為Geran-2的兩倍，會先在5至8公里高度飛行再俯衝規避雷達，常撞進高樓；但此說是對機型的一般描述，報導未證實擊中購物中心的確切機型。"
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "研判｜白天打擊城市生活設施成為連續模式",
+          "evidence": [
+            "bdba85c12556bda4",
+            "fdf23bf3988deaa2",
+            "6f5002e3d4b63641"
+          ],
+          "text": "這是基輔連續第三天遭白天空襲：12月1日以橋梁為主要目標、2日波及國家歌劇院與德國大使館周邊，3日則是購物中心。美聯社統計三天至少33名平民死亡，並稱2日死亡人數已增至24人。澤倫斯基稱俄方「企圖打亂城市與社區的生活」。值得注意的是，事前無防空警報與噴射式無人機的高速特性如果屬實，可能壓縮民眾避難時間；但本站無法證實當天預警系統的實際運作情形。俄國防部同日則稱一夜擊落918架烏方無人機，屬交戰方說法。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "限制與官方數據比對",
+          "evidence": [
+            "bdba85c12556bda4",
+            "27e130640b741074",
+            "6f5002e3d4b63641"
+          ],
+          "text": "死傷數字有三種版本（警方4死26傷、軍事行政當局4死12傷、市長5死12傷），本站以最新的警方數字為主，但不排除再更新。國際文傳電訊社頁面僅讀到標題與導言。擊中購物中心的武器型號、是否為刻意瞄準，目前只有烏方說法，俄方未回應。比對本站官方數據：烏空軍公布12月3日（夜間）俄軍無人機88架、飛彈0枚，7日日均124架，低於60日P95的360架，近3天平均90架未見爬升；白天的這波打擊不一定包含在該夜間統計內。"
+        }
+      ],
+      "cardPoints": [
+        {
+          "kind": "REPORTED",
+          "label": "綠洲購物中心中彈",
+          "text": "基輔警方稱奧伯隆區綠洲購物中心12月3日遭打擊4死26傷，屋頂中彈起火。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "第二座購物中心",
+          "text": "同區Blockbuster購物中心停車場也中彈，警方回收俄軍無人機殘骸，1人輕傷。"
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "連續三天白天空襲",
+          "text": "美聯社統計基輔周邊三天白天空襲至少33名平民死亡。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "死傷數字未統一",
+          "text": "警方、軍事行政當局與市長公布的死傷數字不同，可能再更新。"
+        }
+      ],
+      "basis": [
+        {
+          "id": "bdba85c12556bda4",
+          "contentHash": "c406185708a3cd5e3153b8175143eae91f5e13cb14417e7c11cea50effd29402"
+        },
+        {
+          "id": "27e130640b741074",
+          "contentHash": "680b52add6fa3882a5cadb8dfd47b5c44e6a3ee04ad1d74493c7f526ef84754e"
+        },
+        {
+          "id": "fdf23bf3988deaa2",
+          "contentHash": "eee73f2d5a9a33e886b6870bc1b6358b7ad219d21b1c7087232169d5f7de55d5"
+        },
+        {
+          "id": "6f5002e3d4b63641",
+          "contentHash": "dfce8f457aa88bcdda36dad57f6f144c29f59398432fc3d366b800d22dcd7fac"
+        }
+      ],
+      "sourceSnapshot": [
+        {
+          "id": "bdba85c12556bda4",
+          "contentHash": "c406185708a3cd5e3153b8175143eae91f5e13cb14417e7c11cea50effd29402",
+          "url": "https://en.interfax.com.ua/news/general/1246554.html",
+          "publisher": "Interfax-Ukraine",
+          "publishedAt": "2026-12-03T10:14:00.000Z",
+          "originGroup": "kyiv-police-oasis-20261203",
+          "sourceType": "WIRE"
+        },
+        {
+          "id": "27e130640b741074",
+          "contentHash": "680b52add6fa3882a5cadb8dfd47b5c44e6a3ee04ad1d74493c7f526ef84754e",
+          "url": "https://kyivpost.com/post/91989",
+          "publisher": "Kyiv Post",
+          "publishedAt": "2026-12-03T15:57:00.000Z",
+          "originGroup": "kyivpost-malls-20261203",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "fdf23bf3988deaa2",
+          "contentHash": "eee73f2d5a9a33e886b6870bc1b6358b7ad219d21b1c7087232169d5f7de55d5",
+          "url": "https://www.irishtimes.com/world/europe/2026/12/03/russia-strikes-shopping-centre-as-it-bombs-kyiv-for-third-consecutive-day/",
+          "publisher": "The Irish Times（轉載衛報稿）",
+          "publishedAt": "2026-12-03T17:34:00.000Z",
+          "originGroup": "guardian-kyiv-20261203",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "6f5002e3d4b63641",
+          "contentHash": "dfce8f457aa88bcdda36dad57f6f144c29f59398432fc3d366b800d22dcd7fac",
+          "url": "https://abcnews.com/Business/wireStory/straight-day-russian-daylight-strikes-kills-4-kyiv-138625910",
+          "publisher": "Associated Press（ABC News轉載；頁面標示上午3:55未註時區，本站以日期精度記錄）",
+          "publishedAt": "2026-12-03T00:00:00.000Z",
+          "originGroup": "ap-kyiv-20261203",
+          "sourceType": "WIRE"
+        }
+      ],
+      "asOf": "2026-12-03T17:34:00.000Z",
+      "generatedAt": "2026-12-03T23:45:17.874Z",
+      "reviewed": true,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "middle-east-syrian-navy-chief-killed-saudi-base-houthi-claim-20261203",
+      "theater": "middle_east",
+      "title": "敘利亞海軍司令等4名軍官12月3日在沙烏地海軍基地身亡：沙敘兩國稱聯合演訓意外，美聯社與路透引敘國官員指為胡塞飛彈攻擊，胡塞稱擊中有敘軍用餐的邊境營地",
+      "sections": [
+        {
+          "kind": "REPORTED",
+          "label": "新進展｜兩國國防部稱聯合海軍演訓「失誤」",
+          "evidence": [
+            "350f1d5d08d5bd2e",
+            "b0146a8ccbf0b5fa"
+          ],
+          "text": "敘利亞國防部長阿布卡斯拉12月3日在X上宣布，海軍司令穆罕默德·紹德少將等4名敘利亞軍官「執行任務時」身亡；敘國防部稱事故發生在敘方人員觀摩沙烏地一處海軍基地的訓練時，另有人受傷，並公布另3人為2名准將與1名上校（半島電視台）。沙烏地國防部發言人馬勒基稱，4人於週四上午在與沙國皇家海軍的聯合海軍演訓中死亡，傷者正接受治療，兩國已組成聯合調查委員會。法新社引敘國防部消息稱，死者中2人屬海軍、2人屬共和國衛隊。兩國都未公布基地名稱。大馬士革已取消原訂週五舉行的國家解放日慶祝活動。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "不同說法｜敘國官員稱胡塞攻擊，胡塞事後認領",
+          "evidence": [
+            "673a65fdea0aa5e9",
+            "020c7bfaaa9dc97d",
+            "d6766cc0677e3f73"
+          ],
+          "text": "美聯社引述2名敘利亞官員與1名區域官員稱，4人死於胡塞對沙國軍事基地的攻擊；海灣新聞稱路透社另引4名敘利亞官員作相同說法。胡塞軍方發言人薩雷亞稱，當天打擊沙國南部阿西爾與吉贊兩處軍營，造成「大量」沙軍死傷，但未說明是否包括敘利亞人。法新社報導，胡塞軍事顧問薩烏爾稱飛彈擊中一處敘利亞人員正在用餐的沙國邊境營地；政治局成員布海提則否認「意外失誤」說法，稱是攻擊沙軍與「外國傭兵」所致，並揚言打擊任何與沙國一同參戰的部隊。胡塞的認領屬交戰方說法。"
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "研判｜首度官方證實敘軍駐沙",
+          "evidence": [
+            "350f1d5d08d5bd2e",
+            "673a65fdea0aa5e9",
+            "020c7bfaaa9dc97d"
+          ],
+          "text": "美聯社指出，這是首次有官方證實敘利亞軍人駐紮沙烏地；兩國11月初在利雅德簽署含國防內容的合作協議，美聯社上月曾報導敘方準備派人前往沙國邊境。半島電視台引葉門官員對法新社稱敘利亞將派數千名士兵到沙國與葉門，但大馬士革否認派兵葉門，稱協議只涵蓋軍事訓練。若胡塞攻擊說法屬實，值得注意的是胡塞打擊範圍可能已能觸及沙國境內的外國軍事人員，且胡塞公開揚言把敘軍列為目標，可能使敘利亞更深捲入葉門戰事；但兩國官方迄今維持意外說法，本站無法判定何者為真。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "限制與官方數據比對",
+          "evidence": [
+            "b0146a8ccbf0b5fa",
+            "020c7bfaaa9dc97d",
+            "d6766cc0677e3f73"
+          ],
+          "text": "死因有兩種互相矛盾的說法，聯合調查尚未公布結果；基地名稱、位置與攻擊武器都不明，本稿不附地點。路透社原稿與坎培拉時報轉載回應403，路透說法僅經海灣新聞轉述；中東之眼分析稿回應404無法讀取。本站沒有讀到胡塞發言人原始聲明，相關內容來自美聯社與法新社轉述。中東戰區官方數據當天無相關指標觸發，美國對敘利亞、葉門旅遊警示維持第4級。"
+        }
+      ],
+      "cardPoints": [
+        {
+          "kind": "REPORTED",
+          "label": "敘海軍司令身亡",
+          "text": "敘利亞海軍司令紹德少將等4名軍官12月3日在沙國海軍基地身亡，另有人受傷。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "官方稱演訓意外",
+          "text": "沙敘國防部稱死於聯合海軍演訓失誤，已組聯合調查委員會。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "胡塞認領攻擊",
+          "text": "美聯社引敘國官員指為胡塞攻擊，胡塞稱飛彈擊中敘軍用餐的邊境營地。"
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "首證敘軍駐沙",
+          "text": "這是首次官方證實敘利亞軍人駐紮沙國，敘國可能更深捲入葉門戰事。"
+        }
+      ],
+      "basis": [
+        {
+          "id": "350f1d5d08d5bd2e",
+          "contentHash": "317aad5ab597ebcc19a77552cbb9f7ba201f6b945f5e2b3b21317759fbfde75b"
+        },
+        {
+          "id": "b0146a8ccbf0b5fa",
+          "contentHash": "26f22e3dfdcdbb98f3e5047240c3c168a73ada3f2d96a10302b32026ed355308"
+        },
+        {
+          "id": "673a65fdea0aa5e9",
+          "contentHash": "5a0485440f40b854c09735ab66127cd817c23b153d0344b101830ea4a0451dca"
+        },
+        {
+          "id": "020c7bfaaa9dc97d",
+          "contentHash": "b2d9b92a1914f35d6cc7f2446e801a17df2664fbb667594e76466d4c985353a1"
+        },
+        {
+          "id": "d6766cc0677e3f73",
+          "contentHash": "442c114c9f97f3ed74a35dd5f89aedecb1dfc10e65f5c18c62e939d81eea1371"
+        }
+      ],
+      "sourceSnapshot": [
+        {
+          "id": "350f1d5d08d5bd2e",
+          "contentHash": "317aad5ab597ebcc19a77552cbb9f7ba201f6b945f5e2b3b21317759fbfde75b",
+          "url": "https://www.aljazeera.com/news/2026/12/3/several-syrian-soldiers-killed-in-military-exercise-in-saudi-arabia",
+          "publisher": "Al Jazeera（頁面僅標示日期，本站以日期精度記錄）",
+          "publishedAt": "2026-12-03T00:00:00.000Z",
+          "originGroup": "aj-syria-saudi-20261203",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "b0146a8ccbf0b5fa",
+          "contentHash": "26f22e3dfdcdbb98f3e5047240c3c168a73ada3f2d96a10302b32026ed355308",
+          "url": "https://www.newarab.com/news/houthis-say-they-were-behind-syrian-troop-deaths-saudi-arabia",
+          "publisher": "The New Arab（法新社稿；頁面僅標示日期，本站以日期精度記錄）",
+          "publishedAt": "2026-12-03T00:00:00.000Z",
+          "originGroup": "afp-houthi-syria-20261203",
+          "sourceType": "WIRE"
+        },
+        {
+          "id": "673a65fdea0aa5e9",
+          "contentHash": "5a0485440f40b854c09735ab66127cd817c23b153d0344b101830ea4a0451dca",
+          "url": "https://www.huffpost.com/entry/syria-saudi-arabia-houthis_n_6b11df73e4b0aec87aceb759",
+          "publisher": "Associated Press（HuffPost轉載，美東時間下午4:33）",
+          "publishedAt": "2026-12-03T21:33:00.000Z",
+          "originGroup": "ap-syria-saudi-20261203",
+          "sourceType": "WIRE"
+        },
+        {
+          "id": "020c7bfaaa9dc97d",
+          "contentHash": "b2d9b92a1914f35d6cc7f2446e801a17df2664fbb667594e76466d4c985353a1",
+          "url": "https://gulfnews.com/world/gulf/saudi/syrias-navy-chief-killed-in-saudi-arabia-naval-exercise-accident-or-houthi-strike-1.500770554",
+          "publisher": "Gulf News（頁面標示最後更新21:12，阿聯時間）",
+          "publishedAt": "2026-12-03T17:12:00.000Z",
+          "originGroup": "gulfnews-syria-20261203",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "d6766cc0677e3f73",
+          "contentHash": "442c114c9f97f3ed74a35dd5f89aedecb1dfc10e65f5c18c62e939d81eea1371",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
+          "publisher": "CBS News（即時更新，條目時間為美東時間）",
+          "publishedAt": "2026-12-03T19:15:00.000Z",
+          "originGroup": "cbs-live-20261203",
+          "sourceType": "MEDIA"
+        }
+      ],
+      "asOf": "2026-12-03T21:33:00.000Z",
+      "generatedAt": "2026-12-03T23:45:17.841Z",
+      "reviewed": true,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "europe-kaliningrad-blockade-claim-macron-burnham-transcript-20261203",
+      "theater": "europe_security",
+      "title": "俄國防部12月3日指控英法與烏克蘭策劃「封鎖並可能吞併」加里寧格勒、揚言動用一切力量回應：同日俄外交部召見英法大使，英法稱所據通話紀錄為偽造",
+      "location": {
+        "lat": 54.71,
+        "lon": 20.51,
+        "label": "加里寧格勒"
+      },
+      "sections": [
+        {
+          "kind": "REPORTED",
+          "label": "新進展｜俄國防部稱2027年初前封鎖計畫已在基輔商定",
+          "evidence": [
+            "8a9e1833428ba451",
+            "6f5002e3d4b63641"
+          ],
+          "text": "俄羅斯國防部12月3日在Telegram發文，指控英國與法國在組建波羅的海反俄聯盟中扮演關鍵角色，並與烏克蘭準備對加里寧格勒州實施「封鎖並可能吞併」（烏克蘭RBC新聞基輔時間15:01報導）。俄方稱，運用烏克蘭空中與海上無人機、在2027年初前對加里寧格勒實施「隔離」的計畫，已於11月在基輔商定，由英國軍情六處與英國國家安全顧問鮑威爾督導，並把11月21日烏方無人機在芬蘭灣中立水域攻擊俄國貨輪視為「直接證據」。俄國防部揚言必要時將以「一切可用力量與手段」確保航行並保衛領土完整。俄方沒有指出引述的是哪家「外國媒體」，也未提出證據。美聯社同日報導此一指控。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "同日｜俄外交部召見英法大使，英法稱通話紀錄是偽造",
+          "evidence": [
+            "f7006817de01820c",
+            "49f3d9950438b055"
+          ],
+          "text": "法國24（法新社）報導，俄羅斯12月3日召見法國與英國駐俄大使，起因是一份聲稱為英國首相伯納姆與法國總統馬克宏通話的紀錄；俄外長拉夫羅夫稱有「一切理由相信紀錄屬實」，但未提證據，克宮稱已「非常仔細」審視該文件。法國總統府對法新社稱該文件是「拙劣的偽造品」，唐寧街發言人稱文件是「假的」，並表示首相與各國領袖的通話摘要都公布在英國政府網站。獨立媒體Mediazona整理：該文件最早由一個只有這篇貼文的匿名Medium帳號以日文發布，英文翻譯錯誤且文件日期誤植為2008年；據稱內容包括切斷俄國通往加里寧格勒、克里米亞的海上通道。"
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "研判｜假文件與軍方指控同步出現",
+          "evidence": [
+            "f7006817de01820c",
+            "49f3d9950438b055",
+            "6f5002e3d4b63641"
+          ],
+          "text": "值得注意的是，俄國防部的封鎖指控與外交部召見大使同日出現，且都以一份來源不明、英法否認的文件為背景。Mediazona引述兩名接近俄總統府人士對Meduza稱，遭制裁的「社會設計署」製作了該文件，目的是削弱歐洲在烏克蘭和談中的角色；此說屬匿名消息，本站未能核實。同一天，克宮發言人佩斯科夫也警告，若北約依波蘭提議在烏克蘭上空擊落俄軍飛彈，俄方將採取「對等行動」（美聯社）。這些說法可能是在為俄方於波羅的海採取反制措施預作輿論鋪陳，但目前沒有公開證據顯示俄軍在加里寧格勒周邊有新的兵力調動。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "限制",
+          "evidence": [
+            "8a9e1833428ba451",
+            "49f3d9950438b055",
+            "6f5002e3d4b63641"
+          ],
+          "text": "「封鎖計畫」與通話紀錄內容都只有俄方說法，英法否認，烏克蘭總統顧問利特溫在X上嘲諷「在基輔商定」之說荒謬（RBC新聞）。英國國家安全顧問名字在各報導中有Jonathan與David兩種寫法，本稿不採用名字。烏克蘭真理報相關報導回應403無法讀取。本站沒有讀到俄國防部Telegram原文，相關內容來自媒體轉述。本站官方數據中，歐洲戰區當天沒有與此事相關的量測或官方數據；歐洲天然氣價格當日下跌6.7%，未見市場異常反應。"
+        }
+      ],
+      "cardPoints": [
+        {
+          "kind": "REPORTED",
+          "label": "俄方封鎖指控",
+          "text": "俄國防部指控英法與烏克蘭計畫在2027年初前以無人機封鎖加里寧格勒，揚言動用一切力量回應。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "召見英法大使",
+          "text": "俄方因一份伯納姆與馬克宏「通話紀錄」召見英法大使，英法均稱文件偽造。"
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "可能的輿論鋪陳",
+          "text": "軍方指控與外交行動同日出現，可能為波羅的海反制預作鋪陳，但未見新兵力調動證據。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "俄方未提證據",
+          "text": "俄國防部未指明引述的外國媒體，也未提出任何證據。"
+        }
+      ],
+      "basis": [
+        {
+          "id": "8a9e1833428ba451",
+          "contentHash": "ff0136c806edfcdb42b238a00ed0578f9adac8fb113ad7cee9e9a2a9bb69e2ee"
+        },
+        {
+          "id": "f7006817de01820c",
+          "contentHash": "0c67ffbfb003df90bab70091ce237787363fda31648185753a207dc5a195320e"
+        },
+        {
+          "id": "49f3d9950438b055",
+          "contentHash": "3cbb7f544212ac6e3662fcd68c37680da49c4e5fd06ebaf0a4d7a01fe7028a94"
+        },
+        {
+          "id": "6f5002e3d4b63641",
+          "contentHash": "5d4568a99d7b4fef3a5973c24233788721fc218522afe35a77a09e283a788f12"
+        }
+      ],
+      "sourceSnapshot": [
+        {
+          "id": "8a9e1833428ba451",
+          "contentHash": "ff0136c806edfcdb42b238a00ed0578f9adac8fb113ad7cee9e9a2a9bb69e2ee",
+          "url": "https://newsukraine.rbc.ua/news/russia-claims-france-uk-and-ukraine-plotting-1796302876.html",
+          "publisher": "RBC-Ukraine",
+          "publishedAt": "2026-12-03T13:01:00.000Z",
+          "originGroup": "ru-mod-kaliningrad-20261203",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "f7006817de01820c",
+          "contentHash": "0c67ffbfb003df90bab70091ce237787363fda31648185753a207dc5a195320e",
+          "url": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine",
+          "publisher": "France 24（法新社；頁面標示18:13發布、20:56更新）",
+          "publishedAt": "2026-12-03T17:13:00.000Z",
+          "originGroup": "afp-transcript-20261203",
+          "sourceType": "WIRE"
+        },
+        {
+          "id": "49f3d9950438b055",
+          "contentHash": "3cbb7f544212ac6e3662fcd68c37680da49c4e5fd06ebaf0a4d7a01fe7028a94",
+          "url": "https://en.zona.media/article/2026/12/03/well-wisher",
+          "publisher": "Mediazona（頁面僅標示日期，本站以日期精度記錄）",
+          "publishedAt": "2026-12-03T00:00:00.000Z",
+          "originGroup": "mediazona-transcript-20261203",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "6f5002e3d4b63641",
+          "contentHash": "5d4568a99d7b4fef3a5973c24233788721fc218522afe35a77a09e283a788f12",
+          "url": "https://abcnews.com/Business/wireStory/straight-day-russian-daylight-strikes-kills-4-kyiv-138625910",
+          "publisher": "Associated Press（ABC News轉載；頁面標示上午3:55未註時區，本站以日期精度記錄）",
+          "publishedAt": "2026-12-03T00:00:00.000Z",
+          "originGroup": "ap-kyiv-20261203",
+          "sourceType": "WIRE"
+        }
+      ],
+      "asOf": "2026-12-03T17:13:00.000Z",
+      "generatedAt": "2026-12-03T23:45:17.800Z",
+      "reviewed": true,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "ukraine-ru-mod-918-moscow-520-nizhnekamsk-20261203",
+      "title": "俄國防部稱12月3日凌晨擊落918架烏軍無人機、莫斯科市長稱520架飛向首都圈：韃靼斯坦下卡姆斯克工業區受損，羅斯托夫鐵路停駛",
+      "theater": "ukraine_front",
+      "sections": [
+        {
+          "kind": "REPORTED",
+          "label": "新進展｜俄方稱一夜918架，逾半飛向莫斯科",
+          "text": "俄新社塔斯社與國際文傳電訊3日引俄國防部稱，防空系統一夜在莫斯科州、別爾哥羅德、布良斯克、伏爾加格勒、沃羅涅日、羅斯托夫、薩拉托夫、烏里揚諾夫斯克等16個州，以及克里米亞、韃靼斯坦與亞速海上空攔截918架烏軍定翼無人機。莫斯科市長索比亞寧稱，自2日莫斯科時間17時至3日7時30分共有520架無人機飛向莫斯科州，多數在遠處被攔截，其中66架在接近莫斯科時被擊落。這是本站紀錄中俄方繼11月28日稱1246架、29日稱1017架之後，又一次單夜宣稱攔截逾900架。",
+          "evidence": [
+            "525939d20de0a6b0",
+            "d2b5163fc0e83ea6",
+            "4784fdfde085e4b9"
+          ]
+        },
+        {
+          "kind": "REPORTED",
+          "label": "受損｜下卡姆斯克工業區、羅斯托夫鐵路與燃氣管",
+          "text": "韃靼斯坦下卡姆斯克市長別利亞耶夫在Telegram證實「大規模」無人機攻擊造成工業區受損、無人傷亡，但沒有點名設施。梅杜莎與Liga轉述獨立頻道Astra稱，工業區內有下卡姆斯克石化、TAIF-NK與韃靼石油旗下TANECO煉油廠，三家大型企業員工被要求撤離，居民反映停電；當地監測頻道稱TANECO「可能」遭擊中，並稱別吉舍沃與布古利馬機場短暫限航。羅斯托夫州長斯柳薩爾稱州內擊落逾70架，殘骸損壞馬特維耶夫庫爾干—涅克利諾夫卡—馬爾采沃路段的架空電車線，6班列車取消，另有燃氣管受損致10棟兩層住宅斷氣，無人受傷。",
+          "evidence": [
+            "525939d20de0a6b0",
+            "d2b5163fc0e83ea6",
+            "5dbbc2537b07210d"
+          ]
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "研判｜攻勢集中首都圈，煉油廠受損仍待證實",
+          "text": "各來源一致的是：攻擊規模龐大、莫斯科方向占比最高、下卡姆斯克工業區確有受損。差異在於受損設施：俄官方只說「工業區」，TANECO遭擊僅出自監測頻道，截至本稿烏克蘭總參謀部未發布針對3日的打擊聲明。塔斯社稱羅斯托夫事件「無火災、無傷亡」，與部分頻道稱下卡姆斯克起火的說法未能互證。值得注意的是，莫斯科方向520架若屬實，可能意在消耗首都圈防空並掩護對伏爾加河流域煉化設施的打擊；但918架是俄方單方攔截數，不等於烏方發射數，也無法反推命中率。",
+          "evidence": [
+            "525939d20de0a6b0",
+            "d2b5163fc0e83ea6",
+            "5dbbc2537b07210d"
+          ]
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "限制與官方數據比對",
+          "text": "梅杜莎、塔斯社與Liga頁面未提供含時區的發布時刻，本站記為3日00:00 UTC（日期精度）。同夜另一方向，烏空軍稱自2日18時起俄軍發射88架無人機（36架噴射式），至3日8時擊落或壓制76架，11處遭擊中。比對本站官方數據：烏方公布3日無人機88架、飛彈0枚，7日日均124架，低於60日P95的360架；近3天平均90架，低於前7天平均131.1架，未見連日爬升。",
+          "evidence": [
+            "eb712dfa37ec5544",
+            "525939d20de0a6b0"
+          ]
+        }
+      ],
+      "location": {
+        "lat": 55.64,
+        "lon": 51.82,
+        "label": "下卡姆斯克（韃靼斯坦）"
+      },
+      "cardPoints": [
+        {
+          "kind": "REPORTED",
+          "label": "俄稱擊落918架",
+          "text": "俄國防部稱3日凌晨在16州、克里米亞、韃靼斯坦與亞速海上空攔截918架烏軍無人機。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "520架飛向莫斯科",
+          "text": "索比亞寧稱2日17時至3日7時30分有520架飛向莫斯科州，66架在接近首都時被擊落。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "下卡姆斯克工業區受損",
+          "text": "市長證實工業區受損、無傷亡但未點名設施；TANECO遭擊只出自監測頻道。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "烏方未發聲明",
+          "text": "烏總參謀部未就3日打擊發布聲明；918架為俄方單方攔截數，不等於發射數。"
+        }
+      ],
+      "basis": [
+        {
+          "id": "525939d20de0a6b0",
+          "contentHash": "238663f125177380f4ad5a9c2ed5dcdf931a2601b3e44332a465488ccdc3d010"
+        },
+        {
+          "id": "d2b5163fc0e83ea6",
+          "contentHash": "35171400af2402c632e2a0853db1e6d7c340f17bda42359a3444dc96fecdb86d"
+        },
+        {
+          "id": "5dbbc2537b07210d",
+          "contentHash": "8a1e712d5a946d9919f0c2f1c5fca51b45b3b1d6fe130c44e8b84b796d8cc814"
+        },
+        {
+          "id": "4784fdfde085e4b9",
+          "contentHash": "c3bfdb352e1099dbb0d05878beec45f88c73c16f518b3b7b0cd1c0e5b4e3cf2a"
+        },
+        {
+          "id": "eb712dfa37ec5544",
+          "contentHash": "3881ff8193c88caaf7305a96aae5d64201d1483e656b3775cfa1862406391da2"
+        }
+      ],
+      "sourceSnapshot": [
+        {
+          "id": "525939d20de0a6b0",
+          "contentHash": "238663f125177380f4ad5a9c2ed5dcdf931a2601b3e44332a465488ccdc3d010",
+          "url": "https://meduza.io/en/news/2026/12/03/russia-says-it-downed-more-than-900-ukrainian-drones-across-the-country-overnight-as-officials-in-the-refinery-city-of-nizhnekamsk-report-industrial-damage",
+          "publisher": "Meduza（頁面標示12月3日上午7:30、無時區，記為日期精度）",
+          "publishedAt": "2026-12-03T00:00:00.000Z",
+          "originGroup": "meduza-nizhnekamsk-20261203",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "d2b5163fc0e83ea6",
+          "contentHash": "35171400af2402c632e2a0853db1e6d7c340f17bda42359a3444dc96fecdb86d",
+          "url": "https://tass.com/politics/2228687",
+          "publisher": "塔斯社 TASS（只知日期，記為12月3日00:00 UTC）",
+          "publishedAt": "2026-12-03T00:00:00.000Z",
+          "originGroup": "ru-mod-918-20261203",
+          "sourceType": "PARTY_CLAIM"
+        },
+        {
+          "id": "5dbbc2537b07210d",
+          "contentHash": "8a1e712d5a946d9919f0c2f1c5fca51b45b3b1d6fe130c44e8b84b796d8cc814",
+          "url": "https://news.liga.net/en/war/news/reports-of-attack-on-oil-refinery-in-tatarstan-gas-pipeline-damaged-in-rostov-region-video",
+          "publisher": "LIGA.net（頁面標示09:21、無日期時區，記為12月3日日期精度）",
+          "publishedAt": "2026-12-03T00:00:00.000Z",
+          "originGroup": "liga-tatarstan-20261203",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "4784fdfde085e4b9",
+          "contentHash": "c3bfdb352e1099dbb0d05878beec45f88c73c16f518b3b7b0cd1c0e5b4e3cf2a",
+          "url": "https://uk.lapresse.it/world-en/2026/12/03/ukraine-russian-ministry-of-defence-918-drones-from-kyiv-shot-down/",
+          "publisher": "LaPresse",
+          "publishedAt": "2026-12-03T06:44:00.000Z",
+          "originGroup": "ru-mod-918-20261203",
+          "sourceType": "WIRE"
+        },
+        {
+          "id": "eb712dfa37ec5544",
+          "contentHash": "3881ff8193c88caaf7305a96aae5d64201d1483e656b3775cfa1862406391da2",
+          "url": "https://en.lb.ua/news/2026/12/03/52584_russia_launches_88_drones.html",
+          "publisher": "LB.ua（頁面標示基輔時間08:13）",
+          "publishedAt": "2026-12-03T06:13:00.000Z",
+          "originGroup": "ua-airforce-20261203",
+          "sourceType": "MEDIA"
+        }
+      ],
+      "asOf": "2026-12-03T06:44:00.000Z",
+      "generatedAt": "2026-12-03T11:45:26.222Z",
+      "reviewed": true,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "middle-east-riyadh-olaya-tower-missile-debris-4-injured-20261203",
+      "title": "胡塞巡弋飛彈遭攔截、殘骸12月3日凌晨擊中利雅德奧拉亞區辦公大樓4傷：沙國民防證實，胡塞稱一天遭沙國124次空襲與飛彈打擊",
+      "theater": "middle_east",
+      "sections": [
+        {
+          "kind": "REPORTED",
+          "label": "新進展｜利雅德市中心辦公大樓遭飛彈殘骸擊中",
+          "text": "中東報（Asharq Al-Awsat）引沙烏地通訊社稱，沙國民防總局發言人表示，救援隊於3日凌晨1時59分（當地時間）趕赴利雅德一棟遭飛彈殘骸擊中的辦公大樓，殘骸來自攔截胡塞射向利雅德的巡弋飛彈；4人受輕至中度傷，包括2名沙國公民與2名埃及籍居民。沙國主導聯軍發言人馬爾基稱防空系統攔截並摧毀該枚巡弋飛彈。法國24台引法新社稱，4名利雅德奧拉亞（Al-Olaya）商業區目擊者聽到爆炸與救護車鳴笛，其中1人稱「爆炸聲極大」；當局未公布大樓名稱。",
+          "evidence": [
+            "e8ba6ba93433c451",
+            "220b83f180cfbbe0"
+          ]
+        },
+        {
+          "kind": "REPORTED",
+          "label": "同期｜胡塞稱24小時遭124次打擊，政府軍稱拉赫季營地4童罹難",
+          "text": "胡塞軍事發言人薩雷亞在X稱，過去24小時有124次空襲與飛彈攻擊打擊沙那及另外8個省分，指為沙國所為，並稱沙軍動用F-15與颱風戰機、從納季蘭與吉贊邊境發射飛彈，傷者含婦孺但未給數字；這些說法未經獨立證實，沙方未回應。胡塞電視台稱3日沙國空襲沙那南方的救援人員。葉門政府軍發言人納齊利則稱，胡塞無人機擊中拉赫季省一處流離失所者營地，一家4名兒童死亡、6人受傷，稱為「戰爭罪」。沙國代理代辦歐泰比2日在安理會葉門會議譴責胡塞一再攻擊沙國領土。",
+          "evidence": [
+            "220b83f180cfbbe0",
+            "018d635bf4bcf36e",
+            "e8ba6ba93433c451"
+          ]
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "研判｜胡塞打擊範圍持續深入沙國首都",
+          "text": "本站先前已報導胡塞11月28日巡弋飛彈射向利雅德遭攔截、26日吉贊煉油廠遇襲，以及12月2日報導的阿西爾省圖韋拉村政府軍遭飛彈重創。這次殘骸落在首都市中心商業區並造成人員受傷，值得注意的是，即使攔截成功，仍可能在人口密集區造成附帶損害，沙國防空壓力可能隨胡塞攻擊頻率上升而增加。雙方說法差異大：胡塞強調沙國空襲平民設施，沙國與葉門政府軍強調胡塞攻擊平民；兩邊的傷亡與打擊次數都缺乏獨立查證。",
+          "evidence": [
+            "e8ba6ba93433c451",
+            "220b83f180cfbbe0",
+            "018d635bf4bcf36e"
+          ]
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "限制與官方數據比對",
+          "text": "大樓名稱、殘骸確切落點與飛彈型號，除聯軍說法外沒有獨立證實；124次打擊與拉赫季營地傷亡分別只出自交戰雙方。中東報與NationPress頁面未提供含時區的發布時刻，本站記為3日00:00 UTC（日期精度）。比對本站官方數據：以巴、黎巴嫩與紅海戰區目前預警第1級，近14天美英日台旅遊警示沒有升級（美國對沙國維持第3級）。",
+          "evidence": [
+            "e8ba6ba93433c451",
+            "018d635bf4bcf36e"
+          ]
+        }
+      ],
+      "location": {
+        "lat": 24.69,
+        "lon": 46.68,
+        "label": "利雅德奧拉亞區"
+      },
+      "cardPoints": [
+        {
+          "kind": "REPORTED",
+          "label": "利雅德辦公大樓4傷",
+          "text": "沙國民防稱3日凌晨1時59分攔截胡塞巡弋飛彈的殘骸擊中利雅德辦公大樓，2沙國人、2埃及人受傷。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "胡塞稱遭124次打擊",
+          "text": "胡塞發言人稱24小時內沙國124次空襲與飛彈打擊9個省分，未經證實、沙方未回應。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "拉赫季營地4童罹難",
+          "text": "葉門政府軍稱胡塞無人機擊中拉赫季流離失所者營地，一家4名兒童死亡、6人受傷。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "雙方說法均未獨立查證",
+          "text": "大樓名稱與落點未公布；打擊次數與營地傷亡分別只出自交戰雙方。"
+        }
+      ],
+      "basis": [
+        {
+          "id": "e8ba6ba93433c451",
+          "contentHash": "b6a1341480be60884b4c39fc1efd1802f0dc3705f326919235c8e8808a0196af"
+        },
+        {
+          "id": "220b83f180cfbbe0",
+          "contentHash": "f19cf9a5822fd2e982b140e8b48a4cdd2c3d7d035c5f1fffd7a2ca59c42e65d6"
+        },
+        {
+          "id": "018d635bf4bcf36e",
+          "contentHash": "d14b7566a187be5c0283ea095142b3ee82f0a7340b1c78c30a64a78e9ee94fd1"
+        }
+      ],
+      "sourceSnapshot": [
+        {
+          "id": "e8ba6ba93433c451",
+          "contentHash": "b6a1341480be60884b4c39fc1efd1802f0dc3705f326919235c8e8808a0196af",
+          "url": "https://english.aawsat.com/gulf/5348466-saudi-civil-defense-four-injured-riyadh-office-tower-debris-intercepted-houthi-missile",
+          "publisher": "Asharq Al-Awsat 中東報英文版（頁面標示05:47、未註時區，記為日期精度）",
+          "publishedAt": "2026-12-03T00:00:00.000Z",
+          "originGroup": "saudi-civil-defense-20261203",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "220b83f180cfbbe0",
+          "contentHash": "f19cf9a5822fd2e982b140e8b48a4cdd2c3d7d035c5f1fffd7a2ca59c42e65d6",
+          "url": "https://france24.com/en/middle-east/20261203-live-saudi-arabia-and-houthi-rebels-accuse-each-other-of-missile-strikes",
+          "publisher": "France 24直播頁（法新社；首則標示04:54，時區依頁面）",
+          "publishedAt": "2026-12-03T04:54:00.000Z",
+          "originGroup": "afp-france24-yemen-live-20261203",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "018d635bf4bcf36e",
+          "contentHash": "d14b7566a187be5c0283ea095142b3ee82f0a7340b1c78c30a64a78e9ee94fd1",
+          "url": "https://www.nationpress.com/international/houthis-allege-124-saudi-strikes-across-yemen",
+          "publisher": "NationPress（只知日期，記為12月3日00:00 UTC）",
+          "publishedAt": "2026-12-03T00:00:00.000Z",
+          "originGroup": "houthi-sarea-20261203",
+          "sourceType": "PARTY_CLAIM"
+        }
+      ],
+      "asOf": "2026-12-03T04:54:00.000Z",
+      "generatedAt": "2026-12-03T11:45:26.168Z",
+      "reviewed": true,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "iran-ukmto-229-lng-glasgow-leader-trump-no-deal-20261202",
+      "title": "UKMTO證實12月2日一艘LNG船駛出荷莫茲時遭不明彈體擊中：印度部長點名賴比瑞亞籍Glasgow號，前一天原油輪Leader號遭無人機攻擊；川普稱「不再需要協議」",
+      "theater": "iran_gulf",
+      "sections": [
+        {
+          "kind": "REPORTED",
+          "label": "新進展｜UKMTO第229號警告：LNG船遭不明彈體擊中",
+          "text": "英國海事貿易行動中心（UKMTO）2日發布第229-26號警告，稱一艘液化天然氣運輸船在駛出荷莫茲海峽時遭「不明彈體」擊中，船員據報平安，損害程度與環境影響不明；UKMTO未公布船名與確切位置、時間。法新社與gCaptain引印度港口航運部長索諾瓦爾稱，受創的是賴比瑞亞籍MT Glasgow號，船上有2名印度船員，全體船員平安。gCaptain稱該船原名GasLog Glasgow，2016年建造、艙容17.4萬立方公尺，Equasis登錄管理公司為阿布達比國家石油公司（ADNOC），是否載貨與能否續航不明。索諾瓦爾另稱，1日賴比瑞亞籍原油輪Leader號駛出海峽時遭無人機攻擊，含10名印度籍在內的船員平安。",
+          "evidence": [
+            "6e0a96f6deb7fb5b",
+            "76e9a848228b9fbf"
+          ]
+        },
+        {
+          "kind": "REPORTED",
+          "label": "同期｜革命衛隊續稱觸雷，川普稱不再需要協議",
+          "text": "哥倫比亞廣播公司直播頁記錄，伊朗革命衛隊海軍2日稱過去24小時有4艘「不遵守規定」的油輪觸雷起火，3日清晨又稱1艘油輪走海峽南側「假航道」並有美軍空中掩護時觸雷爆炸；這些說法都沒有獨立海事機構證實，也未公布船名。川普1日表示「我們其實沒有在尋求協議」「我們認為不再需要協議」；伊朗國會議長卡利巴夫則稱伊朗「不會停留在原地」。海灣新聞彙整稱，美軍中央司令部發言人霍金斯表示美軍已準備好反制伊朗突破封鎖的任何嘗試；美國駐聯合國大使華茲在安理會指控伊朗持續供武給胡塞，伊朗駐聯合國大使去函否認。",
+          "evidence": [
+            "d6766cc0677e3f73",
+            "85b99a0a7068ac54"
+          ]
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "研判｜獨立證實的遇襲與伊方觸雷說法應分開看",
+          "text": "值得注意的是，Glasgow號與Leader號事件有UKMTO或船員所屬國政府證實，但兩者都是「彈體」或「無人機」攻擊，不是革命衛隊宣稱的觸雷；gCaptain也指出，無法判斷伊方觸雷說法是否涉及這兩艘船。海灣新聞引紐約時報稱，美方官員表示11月下半月至少15艘在美軍護航下離港的商船遭伊朗飛彈與無人機擊中，美軍損害也大於五角大廈公開承認的程度；本站未讀到紐約時報原文，此說只能視為轉述。若屬實，可能表示美軍護航並未有效壓低商船遇襲率，而川普放棄協議的表態可能讓封鎖對峙延長。UKMTO與各方都沒有公布攻擊者。",
+          "evidence": [
+            "6e0a96f6deb7fb5b",
+            "85b99a0a7068ac54"
+          ]
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "限制與官方數據比對",
+          "text": "UKMTO未證實船名，船名只出自印度政府；gCaptain頁面只有日期，本站記為2日00:00 UTC（日期精度）。比對本站官方數據：UKMTO近7天灣區船舶遇襲4件，低於60日P95的12件，最新一筆即12月2日第229號；USNI 11月30日週報阿拉伯海有羅斯福號與老布希號2艘航艦，達本站門檻；布蘭特原油最近交易日下跌4.3%，無異常上漲。",
+          "evidence": [
+            "6e0a96f6deb7fb5b",
+            "76e9a848228b9fbf"
+          ]
+        }
+      ],
+      "cardPoints": [
+        {
+          "kind": "REPORTED",
+          "label": "UKMTO證實LNG船遇襲",
+          "text": "UKMTO第229-26號警告：LNG船2日駛出荷莫茲時遭不明彈體擊中，船員平安，損害不明。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "印度點名Glasgow號",
+          "text": "印度部長稱受創船為賴比瑞亞籍Glasgow號；1日原油輪Leader號遭無人機攻擊，船員平安。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "川普：不再需要協議",
+          "text": "川普1日稱不再需要與伊朗達成協議；革命衛隊2、3日續稱多艘油輪觸雷，未獲證實。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "攻擊者未公布",
+          "text": "UKMTO未公布船名與攻擊者；伊方觸雷說法與兩起已證實遇襲是否相關不明。"
+        }
+      ],
+      "basis": [
+        {
+          "id": "6e0a96f6deb7fb5b",
+          "contentHash": "17952e2f7cb21c7a2b1983ea02d7da180c8cc6565d3ab8c1503e3356d986cdc4"
+        },
+        {
+          "id": "76e9a848228b9fbf",
+          "contentHash": "3a2cb625add09291bb14de7234ee36bd615025814fbca380f4f17c61fcad96b3"
+        },
+        {
+          "id": "d6766cc0677e3f73",
+          "contentHash": "36e1cabfff011a2268f740c05ed971eff9e81ecb61c4c958616d9adfa0a14451"
+        },
+        {
+          "id": "85b99a0a7068ac54",
+          "contentHash": "95ded6fe356b63af18e1d6dfe319323a6168094fad5e484fe2651096bfe3ba0a"
+        }
+      ],
+      "sourceSnapshot": [
+        {
+          "id": "6e0a96f6deb7fb5b",
+          "contentHash": "17952e2f7cb21c7a2b1983ea02d7da180c8cc6565d3ab8c1503e3356d986cdc4",
+          "url": "https://gcaptain.com/lng-carrier-struck-by-projectile-in-strait-of-hormuz/",
+          "publisher": "gCaptain（只知日期，記為12月2日00:00 UTC）",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "originGroup": "gcaptain-glasgow-20261202",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "76e9a848228b9fbf",
+          "contentHash": "3a2cb625add09291bb14de7234ee36bd615025814fbca380f4f17c61fcad96b3",
+          "url": "https://www.arabnews.pk/middle-east/lng-tanker-struck-in-hormuz-strait-maritime-agency-3008780",
+          "publisher": "Arab News PK（法新社稿；頁面標示21:09未註時區，記為日期精度）",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "originGroup": "afp-glasgow-20261202",
+          "sourceType": "WIRE"
+        },
+        {
+          "id": "d6766cc0677e3f73",
+          "contentHash": "36e1cabfff011a2268f740c05ed971eff9e81ecb61c4c958616d9adfa0a14451",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
+          "publisher": "CBS News直播頁（最新條目標示12月3日4:08 AM、未註時區，記為日期精度）",
+          "publishedAt": "2026-12-03T00:00:00.000Z",
+          "originGroup": "cbs-iran-live-20261203",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "85b99a0a7068ac54",
+          "contentHash": "95ded6fe356b63af18e1d6dfe319323a6168094fad5e484fe2651096bfe3ba0a",
+          "url": "https://gulfnews.com/world/mena/middle-east-conflict-us-iran-tensions-rise-as-intercepted-houthi-missile-debris-injures-four-in-riyadh-1.500769566",
+          "publisher": "Gulf News直播頁（最後更新12月3日15:18杜拜時間）",
+          "publishedAt": "2026-12-03T11:18:00.000Z",
+          "originGroup": "gulfnews-live-20261203",
+          "sourceType": "MEDIA"
+        }
+      ],
+      "asOf": "2026-12-03T11:18:00.000Z",
+      "generatedAt": "2026-12-03T11:45:26.128Z",
+      "reviewed": true,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "ukraine-kyiv-center-opera-german-embassy-24-killed-20261202",
+      "theater": "ukraine_front",
+      "title": "俄軍12月2日白天空襲基輔市中心、首都10死逾50傷：國家歌劇院旁起火、德國大使館受損，烏內政部稱全國一日24死逾90傷",
+      "location": {
+        "lat": 50.4465,
+        "lon": 30.5126,
+        "label": "基輔國家歌劇院一帶"
+      },
+      "sections": [
+        {
+          "kind": "REPORTED",
+          "label": "新進展｜基輔歷史市中心遭擊，死亡人數一日內三度上修",
+          "evidence": [
+            "b7d8828d59ccacc2",
+            "0b7fa57907755178",
+            "84692be9a1270151"
+          ],
+          "text": "12月2日白天，俄軍無人機與飛彈攻擊基輔市中心。烏克蘭國際文傳電訊社（Interfax-Ukraine）的即時整理顯示，基輔市長克利奇科17時40分先報6死34傷，澤倫斯基17時42分稱8死，基輔市府其後更新為10死、逾50傷（21時05分，基輔時間）。澤倫斯基在Telegram稱，攻擊從上午起波及歷史市中心、烏克蘭國家歌劇院附近、住宅與能源設施，並稱基輔遭擊使用的是「Shahed」無人機。法國24電視台（綜合法新社）報導國家歌劇院附近起火。Interfax-Ukraine稱受損建物包括近40棟住宅、國家歌劇院、一座圖書館與一所教育機構；基輔州一棟公寓遭擊後，最初數分鐘內撤出73人。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "同日｜德國大使館窗戶震碎，全國24死、逾90傷",
+          "evidence": [
+            "b7d8828d59ccacc2",
+            "0b7fa57907755178",
+            "84692be9a1270151"
+          ],
+          "text": "德國外長瓦德富爾在布魯塞爾北約外長會上說，無人機攻擊震碎德國駐基輔使館窗戶，館員在多次警報後已進入掩體、無人受傷，並指普丁「表裡不一」。Interfax-Ukraine引述稱，德國使館是遭俄軍無人機殘骸波及。烏克蘭內政部長維希夫斯基在Telegram稱，當天攻擊共造成24死、逾90傷，俄軍打擊繁忙街道、路口及公園與大賣場附近的行人區。其他地區：哈爾科夫客運站6死（本站已另稿報導）；札波羅熱州軍政府首長費多羅夫稱市中心住宅遭擊至少2死、可能有人受困瓦礫下，Interfax-Ukraine稱為航空炸彈；敖德薩州一私人企業遭擊3死；波爾塔瓦州一加油站遭無人機擊中6傷。半島電視台另報導，美國國務卿魯比歐在同一場北約會議上警告戰爭外溢風險升高。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "俄方說法｜稱一夜擊落852架烏軍無人機",
+          "evidence": [
+            "0b7fa57907755178",
+            "2b5ffce7cd8e0c7e"
+          ],
+          "text": "半島電視台（綜合法新社）報導，俄國防部稱前一夜在俄國多州、克里米亞、黑海與亞速海上空擊落852架烏方無人機，並形容為烏方開戰以來規模最大的攻擊之一；布良斯克州長稱烏方無人機擊中民用車輛造成3死，羅斯托夫州長稱亞速港兩艘商船遭殘骸損壞、無漏油。俄國防部另稱擊中黑海一艘為烏軍運貨的船、波爾塔瓦的天然氣配送中心及敖德薩、切爾尼戈夫的物流中心。烏克蘭空軍12月2日06時40分貼文稱，1日18時起俄軍發射77架攻擊型無人機（含52架噴射式），截至08時30分擊落或壓制57架，12處遭擊中。上述數字都是交戰方單方說法。"
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "研判｜連續白天打擊首都核心區，外交設施連帶受損",
+          "evidence": [
+            "b7d8828d59ccacc2",
+            "0b7fa57907755178",
+            "84692be9a1270151"
+          ],
+          "text": "值得注意的是，這是本站連續兩天記錄俄軍白天打擊基輔（1日以飛彈為主、5死；2日以無人機為主、10死），而本週已有英國大使官邸（1日）與德國使館（2日）受損。白天攻擊落在通勤與營業時段，可能是當日傷亡上升的原因之一；內政部長點名遭擊處是路口、公園與大賣場周邊，但本站未見俄方說明基輔的具體打擊目標，不推論其意圖。外交設施受損發生在北約外長會期間，德方的公開譴責可能使「北約是否在烏西部攔截俄軍無人機與飛彈」的討論更受關注；半島電視台報導外長們已討論此提案，但反對者擔心引發北約與俄國直接衝突，目前沒有決定。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "限制與官方數據比對",
+          "evidence": [
+            "b7d8828d59ccacc2",
+            "0b7fa57907755178",
+            "84692be9a1270151",
+            "2b5ffce7cd8e0c7e"
+          ],
+          "text": "傷亡為初步統計，各來源數字隨時間上修（基輔8至10死）；本站未讀到澤倫斯基、克利奇科與維希夫斯基的Telegram原文，內容來自Interfax-Ukraine、法國24與半島電視台轉述；華盛頓郵報與烏克蘭真理報英文版回傳403，未能閱讀。德國使館損害原因有「無人機直接擊中」與「無人機殘骸」兩種說法，本站採並列。比對本站官方數據：烏空軍公布12月2日無人機77架、飛彈0枚，7日日均127架，低於60日P95的360架，近3天平均107架、前7天133.1架，沒有明顯爬升；基輔白天攻擊不在這組夜間數字內，因此日均數字可能低估當天實際攻擊量。"
+        }
+      ],
+      "cardPoints": [
+        {
+          "kind": "REPORTED",
+          "label": "基輔10死逾50傷",
+          "text": "基輔市府稱12月2日俄軍白天攻擊市中心造成10死、逾50傷，國家歌劇院附近起火。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "德國使館受損",
+          "text": "德國外長稱無人機攻擊震碎駐基輔使館窗戶，館員在掩體中無人受傷。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "全國24死逾90傷",
+          "text": "烏內政部長維希夫斯基稱當天全國24死、逾90傷，遭擊處含路口與大賣場周邊。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "數字仍在上修",
+          "text": "傷亡為初步統計；德國使館是直接遭擊或殘骸波及，說法不一。"
+        }
+      ],
+      "basis": [
+        {
+          "id": "b7d8828d59ccacc2",
+          "contentHash": "d989ab56ae44c02fd08ee85e386910af2fa8f7deb9c86cd2f0ce392cef6a7690"
+        },
+        {
+          "id": "0b7fa57907755178",
+          "contentHash": "9764d7a84ecdbef99d2a04897dae3c1d83d4ecc6a7799999495d46851b8454c6"
+        },
+        {
+          "id": "84692be9a1270151",
+          "contentHash": "a3ab628815efc6edb89120ab06a61188a431632f18f08bb6390e85de70549fc1"
+        },
+        {
+          "id": "2b5ffce7cd8e0c7e",
+          "contentHash": "592d6d9c951a57d1e4e4ddd4e684aeb4a120f8c3c779fa6c8c654e7997c3093b"
+        }
+      ],
+      "sourceSnapshot": [
+        {
+          "id": "b7d8828d59ccacc2",
+          "contentHash": "d989ab56ae44c02fd08ee85e386910af2fa8f7deb9c86cd2f0ce392cef6a7690",
+          "url": "https://en.interfax.com.ua/news/general/1246249.html",
+          "publisher": "Interfax-Ukraine",
+          "publishedAt": "2026-12-02T18:32:00.000Z",
+          "originGroup": "interfax-ua-20261202",
+          "sourceType": "WIRE"
+        },
+        {
+          "id": "0b7fa57907755178",
+          "contentHash": "9764d7a84ecdbef99d2a04897dae3c1d83d4ecc6a7799999495d46851b8454c6",
+          "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack",
+          "publisher": "Al Jazeera（綜合AFP；僅知日期）",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "originGroup": "aljazeera-20261202",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "84692be9a1270151",
+          "contentHash": "a3ab628815efc6edb89120ab06a61188a431632f18f08bb6390e85de70549fc1",
+          "url": "https://france24.com/en/europe/20261202-russia-unleashes-deadly-drone-attack-on-central-kyiv",
+          "publisher": "France 24（綜合AFP）",
+          "publishedAt": "2026-12-02T16:30:00.000Z",
+          "originGroup": "afp-france24-20261202",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "2b5ffce7cd8e0c7e",
+          "contentHash": "592d6d9c951a57d1e4e4ddd4e684aeb4a120f8c3c779fa6c8c654e7997c3093b",
+          "url": "https://t.me/s/kpszsu/101292",
+          "publisher": "Ukrainian Air Force（Telegram）",
+          "publishedAt": "2026-12-02T04:40:00.000Z",
+          "originGroup": "ua-air-force-20261202",
+          "sourceType": "PARTY_CLAIM"
+        }
+      ],
+      "asOf": "2026-12-02T18:32:00.000Z",
+      "generatedAt": "2026-12-02T23:45:18.000Z",
+      "reviewed": true,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "ukraine-kharkiv-bus-station-6-killed-chernihiv-blackout-20261202",
+      "theater": "ukraine_front",
+      "title": "俄軍12月2日白天打擊哈爾科夫客運站、6死12至13傷：同夜8州停電，切爾尼戈夫全市斷電",
+      "location": {
+        "lat": 49.98,
+        "lon": 36.23,
+        "label": "哈爾科夫奧斯諾維亞尼區"
+      },
+      "sections": [
+        {
+          "kind": "REPORTED",
+          "label": "新進展｜哈爾科夫客運站白天遭擊，6人罹難",
+          "evidence": [
+            "56e894e8b4845931",
+            "f47b14bd143f6ff3",
+            "9f8a450db07b3273"
+          ],
+          "text": "哈爾科夫市長捷列霍夫12月2日上午在Telegram稱「敵人打擊了客運站」，地點在奧斯諾維亞尼區（哈爾科夫主要客運站所在地）；他先報3死，隨後更新為6死。烏克蘭國家通訊社Ukrinform引市長說法稱，截至當地時間10時30分有12人受傷；LB.ua引哈爾科夫州軍政府首長西涅古博夫稱，截至10時40分受傷人數為13人。兩家烏克蘭媒體都轉述市長說法，稱俄軍使用的是「Banderol」彈藥，但未說明其型式與發射平台。愛爾蘭廣播電視台（RTÉ）綜合法新社與路透社報導，西涅古博夫證實6人死亡，當地氣溫約攝氏零下6度。事發距12月1日俄軍白天以飛彈空襲基輔僅一天。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "同夜｜8州停電、切爾尼戈夫全市斷電",
+          "evidence": [
+            "56e894e8b4845931",
+            "2b5ffce7cd8e0c7e"
+          ],
+          "text": "RTÉ報導，烏克蘭能源部副部長涅克拉索夫稱，俄軍夜間攻擊導致第聶伯彼得羅夫斯克、札波羅熱、基洛沃格勒、敖德薩、蘇米、哈爾科夫、切爾卡瑟與切爾尼戈夫8州用戶停電，基輔州與第聶伯州仍有電網限制；切爾尼戈夫地方當局在Telegram稱「目前全市完全沒有電」，該市人口逾20萬，未公布復電時程。烏克蘭空軍12月2日06時40分貼文稱，1日18時起俄軍從奧廖爾、米列羅沃、布良斯克與克里米亞格瓦爾傑伊斯克發射77架攻擊型無人機（含52架噴射式），截至08時30分擊落或壓制57架，12處遭擊中、4處有殘骸墜落，仍有最多10架在空中。俄國防部則稱擊中黑海一艘為烏軍運貨的船隻，以及波爾塔瓦、敖德薩、切爾尼戈夫等地設施；布良斯克州長稱烏方無人機造成3死。"
+        },
+        {
+          "kind": "ANALYSIS",
+          "label": "研判｜白天打擊城市交通樞紐的模式延續",
+          "evidence": [
+            "56e894e8b4845931",
+            "f47b14bd143f6ff3",
+            "9f8a450db07b3273"
+          ],
+          "text": "值得注意的是，這是本站連續兩天記錄俄軍在白天打擊烏克蘭大城市人員密集處（1日基輔、2日哈爾科夫客運站）。白天攻擊在通勤時段可能造成較高平民傷亡，且烏方空軍的夜間通報數字不會涵蓋這類單次打擊。本站未見俄方說明客運站的打擊目標；俄國防部當天公布的目標清單沒有哈爾科夫客運站。「Banderol」目前只見烏方官員與媒體的稱呼，部分外電則泛稱飛彈，本站不推論其精確型號或射程。同時，切爾尼戈夫全市斷電與8州停電，顯示俄軍的能源打擊仍在進行，冬季低溫可能放大民生衝擊。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "限制與官方數據比對",
+          "evidence": [
+            "f47b14bd143f6ff3",
+            "9f8a450db07b3273",
+            "2b5ffce7cd8e0c7e"
+          ],
+          "text": "傷亡數字為初步統計：死亡6人在各來源一致，受傷人數有12人（市長，10時30分）與13人（州首長，10時40分）兩種說法。本站沒有讀到市長與切爾尼戈夫當局的Telegram原文，相關內容來自Ukrinform、LB.ua與RTÉ轉述；RTÉ為法新社與路透社的綜合稿。比對本站官方數據：烏空軍公布12月2日無人機77架、飛彈0枚，7日日均127架，低於60日P95的360架；近3天平均107架、前7天平均133.1架，沒有明顯爬升。客運站打擊屬白天單次攻擊，不在這組夜間數字內。"
+        }
+      ],
+      "cardPoints": [
+        {
+          "kind": "REPORTED",
+          "label": "客運站6死",
+          "text": "哈爾科夫市長稱12月2日上午俄軍打擊奧斯諾維亞尼區客運站，6人死亡、12至13人受傷。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "切爾尼戈夫全市斷電",
+          "text": "地方當局稱切爾尼戈夫全市斷電；能源部副部長稱8州用戶停電。"
+        },
+        {
+          "kind": "REPORTED",
+          "label": "夜間77架無人機",
+          "text": "烏空軍稱1日18時起俄軍發射77架無人機，擊落或壓制57架，12處遭擊中。"
+        },
+        {
+          "kind": "UNCERTAIN",
+          "label": "武器型號未明",
+          "text": "烏方稱使用「Banderol」彈藥，部分外電泛稱飛彈，本站不推論其型號。"
+        }
+      ],
+      "basis": [
+        {
+          "id": "56e894e8b4845931",
+          "contentHash": "49e2a8f824b4cb00835ec6d7750cbe30cdc38ce23187fe7708a4f02d01efb7a8"
+        },
+        {
+          "id": "f47b14bd143f6ff3",
+          "contentHash": "f4588e0b2171b0dff793e19c12861e59be9dca3b0136584c1c60808da24d7a0d"
+        },
+        {
+          "id": "9f8a450db07b3273",
+          "contentHash": "2be118623ebae362ddd4701038fddf4b48d2a654941463351fd6df37cfd6dce8"
+        },
+        {
+          "id": "2b5ffce7cd8e0c7e",
+          "contentHash": "03d57b69e45aa108fea09b559adc073a8f69b1b58cf21fe319d536b533a756d8"
+        }
+      ],
+      "sourceSnapshot": [
+        {
+          "id": "56e894e8b4845931",
+          "contentHash": "49e2a8f824b4cb00835ec6d7750cbe30cdc38ce23187fe7708a4f02d01efb7a8",
+          "url": "https://www.rte.ie/news/world/2026/1202/1601394-ukraine-russia/",
+          "publisher": "RTÉ（綜合AFP、Reuters）",
+          "publishedAt": "2026-12-02T09:40:00.000Z",
+          "originGroup": "rte-afp-reuters-ukraine-20261202",
+          "sourceType": "WIRE"
+        },
+        {
+          "id": "f47b14bd143f6ff3",
+          "contentHash": "f4588e0b2171b0dff793e19c12861e59be9dca3b0136584c1c60808da24d7a0d",
+          "url": "https://www.ukrinform.net/rubric-ato/4190774-russian-forces-strike-bus-station-in-kharkiv-leaving-six-killed-12-injured.html",
+          "publisher": "Ukrinform",
+          "publishedAt": "2026-12-02T09:25:00.000Z",
+          "originGroup": "kharkiv-mayor-telegram-20261202",
+          "sourceType": "WIRE"
+        },
+        {
+          "id": "9f8a450db07b3273",
+          "contentHash": "2be118623ebae362ddd4701038fddf4b48d2a654941463351fd6df37cfd6dce8",
+          "url": "https://en.lb.ua/news/2026/12/02/52420_russia_strikes_kharkiv_bus.html",
+          "publisher": "LB.ua",
+          "publishedAt": "2026-12-02T08:41:00.000Z",
+          "originGroup": "kharkiv-mayor-telegram-20261202",
+          "sourceType": "MEDIA"
+        },
+        {
+          "id": "2b5ffce7cd8e0c7e",
+          "contentHash": "03d57b69e45aa108fea09b559adc073a8f69b1b58cf21fe319d536b533a756d8",
+          "url": "https://t.me/s/kpszsu/101292",
+          "publisher": "Ukrainian Air Force（Telegram）",
+          "publishedAt": "2026-12-02T04:40:00.000Z",
+          "originGroup": "ua-air-force-20261202",
+          "sourceType": "PARTY_CLAIM"
+        }
+      ],
+      "asOf": "2026-12-02T09:40:00.000Z",
+      "generatedAt": "2026-12-02T11:45:25.260Z",
+      "reviewed": true,
+      "language": "zh-Hant"
+    }
+  ]
+}

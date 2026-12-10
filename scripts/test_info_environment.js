@@ -42,6 +42,23 @@ test('GDELT: connect timeouts are retried once at the end of the round, not only
   assert.equal(c2.status, 'DEGRADED'); assert.match(c2.error, /^iran_gulf: fetch failed（UND_ERR_CONNECT_TIMEOUT）$/);
 });
 
+test('GDELT: the cloud leaves GDELT to the PC while the PC fetched it recently', async () => {
+  const json = { timeline: [{ series: 'Volume Intensity', data: [{ date: '20261010T000000Z', value: 0.7625 }] }] };
+  const fetchImpl = async () => ({ ok: true, text: async () => JSON.stringify(json) });
+  const file = tmp('g.json');
+  const local = await gd.refreshGdelt({ file, fetchImpl, now, spacingMs: 1, retryWaitMs: 1, theaters: ['iran_gulf'], role: 'local' });
+  assert.equal(local.attemptBy, 'local'); assert.equal(local.theaters.iran_gulf.status, 'ONLINE');
+  const before = fs.readFileSync(file, 'utf8');
+  let cloudCalls = 0;
+  const cloudFetch = async () => { cloudCalls++; return fetchImpl(); };
+  await gd.refreshGdelt({ file, fetchImpl: cloudFetch, now: now + 3 * HOUR, spacingMs: 1, retryWaitMs: 1, theaters: ['iran_gulf'], role: 'cloud' });
+  assert.equal(cloudCalls, 0, 'PC fetched 3 h ago: cloud does not query');
+  assert.equal(fs.readFileSync(file, 'utf8'), before, 'cloud does not touch the file, so sync has no conflict');
+  const c = await gd.refreshGdelt({ file, fetchImpl: cloudFetch, now: now + gd.LOCAL_FRESH + HOUR, spacingMs: 1, retryWaitMs: 1, theaters: ['iran_gulf'], role: 'cloud' });
+  assert.equal(cloudCalls, 1, 'PC silent for longer than LOCAL_FRESH: cloud takes over');
+  assert.equal(c.attemptBy, 'cloud');
+});
+
 test('GDELT: default https client reports the real connection error code', async () => {
   await assert.rejects(gd.httpsFetch('https://127.0.0.1:1/', { signal: AbortSignal.timeout(5000) }), e => e.message === 'fetch failed' && e.cause.code === 'ECONNREFUSED');
 });

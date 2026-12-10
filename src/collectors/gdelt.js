@@ -65,11 +65,17 @@ async function fetchTimeline(url, fetchImpl, retryWaitMs) {
   }
   throw lastErr;
 }
-async function collect({ force = false, file = CACHE, fetchImpl = httpsFetch, now = Date.now(), spacingMs = SPACING_MS, retryWaitMs = RETRY_WAIT_MS, theaters = Object.keys(QUERIES) } = {}) {
+// GDELT 會限速 GitHub 雲端主機的共用 IP（2026-12-09 修好連線逾時後仍一直被限速），所以改由本機（家用網路）抓：
+// 本機雲端主控模式每 10 分鐘同步時順便呼叫 refreshGdelt，寫入的快取由同步上傳。
+// 雲端看到本機 LOCAL_FRESH 內抓過就不再抓也不改檔案，避免同步時兩邊都改而互相蓋掉；本機關機超過 LOCAL_FRESH 才由雲端接手
+const LOCAL_FRESH = 6 * HOUR;
+const runRole = () => process.env.GITHUB_ACTIONS === 'true' ? 'cloud' : 'local';
+async function collect({ force = false, file = CACHE, fetchImpl = httpsFetch, now = Date.now(), spacingMs = SPACING_MS, retryWaitMs = RETRY_WAIT_MS, theaters = Object.keys(QUERIES), role = runRole() } = {}) {
   const cache = readCache(file);
   cache.series = cache.series || {}; cache.theaters = cache.theaters || {};
   if (!force && cache.lastAttempt && now - Date.parse(cache.lastAttempt) < 2 * HOUR) return cache;
-  cache.lastAttempt = new Date(now).toISOString();
+  if (!force && role === 'cloud' && cache.attemptBy === 'local' && now - Date.parse(cache.lastAttempt) < LOCAL_FRESH) return cache;
+  cache.lastAttempt = new Date(now).toISOString(); cache.attemptBy = role;
   for (const id of Object.keys(cache.theaters)) if (!QUERIES[id]) delete cache.theaters[id]; // 已移除的查詢不再列入健康檢查
   const today = new Date(now).toISOString().slice(0, 10); // 還沒結束的 UTC 日分母很小，數值不可比，不存也不用
   for (const s of Object.values(cache.series)) for (const k of Object.keys(s)) if (k >= today) delete s[k];
@@ -141,4 +147,4 @@ function assessGdelt(cache, theaterId, now = Date.now()) {
 }
 const src = (cache, date) => ({ url: 'https://www.gdeltproject.org/', publisher: 'GDELT Project（全球新聞資料庫）', sourceClass: 'INDEPENDENT_MEDIA', publishedAt: date ? `${date}T23:59:59Z` : cache.lastSuccess });
 
-module.exports = { refreshGdelt, httpsFetch, parseTimeline, assessGdelt, readCache, CACHE, QUERIES, API };
+module.exports = { refreshGdelt, httpsFetch, LOCAL_FRESH, parseTimeline, assessGdelt, readCache, CACHE, QUERIES, API };

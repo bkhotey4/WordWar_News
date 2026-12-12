@@ -50,6 +50,9 @@ function hostile(i) {
 // 先讀 6 小時內的公開快照；沒有就請典藏機構抓一次（Save Page Now，每 6 小時最多一次），回應即為原始 JSON 並留下公開快照。
 const ARCHIVE_HOSTS = ['sccd.royalnavy.mod.uk'];
 const ARCHIVE_MIN_INTERVAL = 6 * 3600_000;
+// 快照可接受到 24 小時（原本 6 小時：2026-12-12 有一份 12 小時前的快照被丟掉，資料就停在 4 天前）。
+// 讀快照時 lastSuccess 記成快照時間而不是抓取時間，所以快照舊了來源健康檢查照樣會報
+const SNAPSHOT_MAX_HOURS = 24;
 async function loadRows({ fetchImpl, now, cache }) {
   let directError;
   try {
@@ -59,7 +62,7 @@ async function loadRows({ fetchImpl, now, cache }) {
   } catch (e) { directError = e.message; }
   const af = require('../archive_fetch');
   try {
-    const snap = await af.fetchViaWayback(API, { hosts: ARCHIVE_HOSTS, fetchImpl, maxAgeHours: 6, now });
+    const snap = await af.fetchViaWayback(API, { hosts: ARCHIVE_HOSTS, fetchImpl, maxAgeHours: SNAPSHOT_MAX_HOURS, now });
     return { rows: JSON.parse(snap.text), via: 'ARCHIVE', archivedAt: snap.archivedAt, snapshotUrl: snap.snapshotUrl, directError };
   } catch (snapErr) {
     const last = Date.parse(cache.lastArchiveRequestAt || '');
@@ -97,7 +100,8 @@ async function collect({ force = false, file = CACHE, fetchImpl = fetch, now = D
     cache.coverageStart = [cache.coverageStart, oldestInFeed].filter(Boolean).sort()[0] || null;
     cache.incidents = [...byId.values()].filter(i => now - Date.parse(i.occurredAt) <= 400 * DAY)
       .sort((a, b) => Date.parse(b.occurredAt) - Date.parse(a.occurredAt));
-    Object.assign(cache, { status: via === 'ARCHIVE' ? 'ONLINE_VIA_ARCHIVE' : 'ONLINE', lastSuccess: new Date(now).toISOString(), apiUrl: API, error: null, count: items.length,
+    const dataAt = via === 'ARCHIVE' && archivedAt ? Math.min(now, Date.parse(archivedAt)) : now;
+    Object.assign(cache, { status: via === 'ARCHIVE' ? 'ONLINE_VIA_ARCHIVE' : 'ONLINE', lastSuccess: new Date(Math.max(dataAt, Date.parse(cache.lastSuccess || 0) || 0)).toISOString(), apiUrl: API, error: null, count: items.length,
       via, dataAsOf: archivedAt || new Date(now).toISOString(), snapshotUrl: snapshotUrl || null, directError: directError || null });
   } catch (e) {
     Object.assign(cache, { status: 'DEGRADED', error: e.message });

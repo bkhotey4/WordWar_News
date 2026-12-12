@@ -165,3 +165,30 @@ test('UKMTO: cloud skips while the PC fetched within LOCAL_FRESH, takes over aft
   c = await ukmto.refreshUkmto({ file, now: now + ukmto.LOCAL_FRESH + HOUR, fetchImpl: direct(), role: 'cloud' });
   assert.equal(c.attemptBy, 'cloud', 'PC silent too long: cloud takes over');
 });
+
+test('UKMTO: a 12-hour-old snapshot is used, and lastSuccess is the snapshot time, not the fetch time', async () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'ukmto-age-'));
+  const now = Date.parse('2026-12-12T15:00:00Z');
+  const old = ts(now - 12 * HOUR);
+  const c = await ukmto.refreshUkmto({ force: true, file: path.join(dir, 'd.json'), now, role: 'local', fetchImpl: ukmtoFetch([
+    [/^https:\/\/sccd\.royalnavy/, { status: 403 }], [/cdx\/search/, { text: `${old} 200 9000\n` }], [new RegExp(`web/${old}id_/`), { text: JSON.stringify([ROW]) }]], []) });
+  assert.equal(c.status, 'ONLINE_VIA_ARCHIVE');
+  assert.equal(c.lastSuccess, new Date(now - 12 * HOUR).toISOString());
+});
+
+test('Save Page Now uses the logged-in SPN2 API when Internet Archive keys are set', async () => {
+  const af = require('../src/archive_fetch');
+  const url = 'https://sccd.royalnavy.mod.uk/api/ukmto/all';
+  const seen = [];
+  const fetchImpl = async (u, opt = {}) => {
+    seen.push([u, opt.method || 'GET', opt.headers?.Authorization]);
+    if (u === 'https://web.archive.org/save') return { ok: true, status: 200, json: async () => ({ job_id: 'spn2-abc' }) };
+    if (/save\/status\/spn2-abc/.test(u)) return { ok: true, status: 200, json: async () => ({ status: 'success', timestamp: '20261212150500' }) };
+    if (/web\/20261212150500id_\//.test(u)) return { ok: true, status: 200, text: async () => JSON.stringify([ROW]) };
+    throw new Error(`no route ${u}`);
+  };
+  const r = await af.savePageNow(url, { hosts: ['sccd.royalnavy.mod.uk'], fetchImpl, pollMs: 1, env: { IA_S3_ACCESS_KEY: 'a', IA_S3_SECRET_KEY: 'b' } });
+  assert.equal(r.archivedAt, '2026-12-12T15:05:00.000Z'); assert.equal(JSON.parse(r.text).length, 1);
+  assert.deepEqual(seen[0].slice(1), ['POST', 'LOW a:b']);
+  assert.ok(!seen.some(([u]) => /\/save\/https:/.test(u)), 'anonymous endpoint not used');
+});

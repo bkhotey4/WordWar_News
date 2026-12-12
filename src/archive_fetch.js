@@ -65,8 +65,35 @@ const isBlockPage = text => /<title>\s*(Just a moment|Attention Required|Interne
 
 // 請 Internet Archive 現在抓一次（Save Page Now）：由典藏機構自己的爬蟲取得頁面，回應內容即為所抓到的原文，
 // 同時留下公開快照作為出處。只在直接連線與既有快照都不可用時使用，呼叫端須限制頻率（建議 ≥ 6 小時一次）。
-async function savePageNow(url, { hosts, fetchImpl = fetch, maxBytes = 4_000_000, timeoutMs = 240000 } = {}) {
+// 匿名的 Save Page Now 限速很嚴（2026-12-12 家用網路也回 HTTP 429）。有設定 Internet Archive 帳號的 S3 金鑰
+// （IA_S3_ACCESS_KEY／IA_S3_SECRET_KEY，免費帳號在 https://archive.org/account/s3.php 取得）時改用登入版 SPN2 API，額度高得多
+const iaKeys = (env = process.env) => env.IA_S3_ACCESS_KEY && env.IA_S3_SECRET_KEY ? `LOW ${env.IA_S3_ACCESS_KEY}:${env.IA_S3_SECRET_KEY}` : null;
+async function savePageNowAuth(url, auth, { fetchImpl, maxBytes, timeoutMs, pollMs }) {
+  const headers = { 'User-Agent': UA, Accept: 'application/json', Authorization: auth };
+  const res = await fetchImpl('https://web.archive.org/save', { method: 'POST', signal: AbortSignal.timeout(60000), headers: { ...headers, 'Content-Type': 'application/x-www-form-urlencoded' }, body: `url=${encodeURIComponent(url)}&skip_first_archive=1` });
+  if (!res.ok) throw new Error(`Save Page Now (login) HTTP ${res.status}`);
+  const job = await res.json();
+  if (!job.job_id) throw new Error(`Save Page Now (login): ${String(job.message || 'no job id').slice(0, 80)}`);
+  const deadline = Date.now() + timeoutMs;
+  for (;;) {
+    await new Promise(r => setTimeout(r, pollMs));
+    const st = await (await fetchImpl(`https://web.archive.org/save/status/${encodeURIComponent(job.job_id)}`, { signal: AbortSignal.timeout(30000), headers })).json();
+    if (st.status === 'success' && /^\d{14}$/.test(st.timestamp || '')) {
+      const snap = await fetchImpl(`https://web.archive.org/web/${st.timestamp}id_/${url}`, { signal: AbortSignal.timeout(60000), headers: { 'User-Agent': UA }, redirect: 'follow' });
+      if (!snap.ok) throw new Error(`Wayback snapshot HTTP ${snap.status}`);
+      const text = await bodyText(snap);
+      if (text.length > maxBytes) throw new Error('capture too large');
+      if (isBlockPage(text)) throw new Error('Save Page Now returned a block or offline page');
+      return { text, archivedAt: stamp(st.timestamp), snapshotUrl: `https://web.archive.org/web/${st.timestamp}/${url}` };
+    }
+    if (st.status === 'error') throw new Error(`Save Page Now (login): ${String(st.message || st.status_ext || 'error').slice(0, 80)}`);
+    if (Date.now() > deadline) throw new Error('Save Page Now (login) timed out');
+  }
+}
+async function savePageNow(url, { hosts, fetchImpl = fetch, maxBytes = 4_000_000, timeoutMs = 240000, env = process.env, pollMs = 5000 } = {}) {
   checkUrl(url, hosts);
+  const auth = iaKeys(env);
+  if (auth) return savePageNowAuth(url, auth, { fetchImpl, maxBytes, timeoutMs, pollMs });
   const res = await fetchImpl(`https://web.archive.org/save/${url}`, { signal: AbortSignal.timeout(timeoutMs), headers: { 'User-Agent': UA }, redirect: 'follow' });
   if (!res.ok) throw new Error(`Save Page Now HTTP ${res.status}`);
   const text = await bodyText(res);

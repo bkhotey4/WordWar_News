@@ -17,7 +17,7 @@ function collectSourceHealth() {
     add(name, c?.lastSuccess, c?.status, c?.error || (c?.errors || []).slice(0, 2).join('；') || archived || null, limit);
   };
   try { const h = require('./intel_store').getStore().getHealth('Taiwan_MND'); add('國防部台海動態', h?.lastSuccess, h?.status, h?.error); } catch (e) { add('國防部台海動態', null, 'UNKNOWN', `資料庫無法讀取：${e.message}`); }
-  cache('research/source_cache/ukmto_incidents.json', 'UKMTO 船舶事件');
+  cache('research/source_cache/ukmto_incidents.json', 'UKMTO 船舶事件', 24); // 官方擋程式、只能讀典藏快照（lastSuccess＝快照時間），快照本來就晚幾小時
   cache('research/source_cache/ukraine_air_attacks.json', '烏克蘭空軍每日通報');
   cache('research/source_cache/deepstate/state.json', 'DeepState 控制區', 18);
   cache('research/source_cache/china_msa.json', '中國海事局航行警告');

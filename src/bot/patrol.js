@@ -197,6 +197,9 @@ function startCloudSync(client) {
     // GDELT 由本機抓（雲端共用 IP 被限速）；函式內部每 2 小時才真的查一次，寫入的快取由接下來的同步上傳
     try { const g = await require('../collectors/gdelt').refreshGdelt(); if (g?.attemptBy === 'local' && Date.now() - Date.parse(g.lastAttempt) < 15 * 60_000) console.log(`[GDELT] 本機抓取：${g.status}${g.error ? `（${g.error}）` : ''}`); }
     catch (e) { console.warn('[GDELT] 本機抓取失敗：', e.message); }
+    // UKMTO 也由本機抓（典藏網站限速雲端 IP）；函式內部每 30 分鐘才真的查一次
+    try { const u = await require('../collectors/ukmto').refreshUkmto(); if (u?.attemptBy === 'local' && Date.now() - Date.parse(u.lastAttempt) < 15 * 60_000) console.log(`[UKMTO] 本機抓取：${u.status}${u.error ? `（${u.error}）` : ''}`); }
+    catch (e) { console.warn('[UKMTO] 本機抓取失敗：', e.message); }
     execFile(process.execPath, [path.join(__dirname, '../../scripts/cloud_state.js'), 'sync', '--role', 'local'], { cwd: path.join(__dirname, '../..'), timeout: 5 * 60_000, windowsHide: true, maxBuffer: 2_000_000 }, (err, stdout, stderr) => {
       busy = false;
       const last = t => String(t).trim().split(/\r?\n/).pop();

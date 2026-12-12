@@ -1194,3 +1194,22 @@ test('巡查 12/12：體育新聞不算歐洲備戰；回顧標題與葉門打�
   assert.equal(m('卡拉雷斯赴波蘭進行冬訓 備戰2027室內賽季_綜合體育新聞'), null);
   assert.equal(m('Poland approves record defense spending for 2027'), 'EUPREP');
 });
+
+test('海事局時效看列表上任何類型公告，不只軍事公告（12/12 沒有演習公告卻報過期）', () => {
+  const SA = require('../src/self_audit');
+  const now = Date.parse('2026-12-12T04:00:00Z');
+  const msa = { notices: [{ publishedAt: '2026-12-07T03:20:00Z' }], seen: { '闽航警230/26': '2026-12-11', '粤航警900/26': true } };
+  const c = SA.freshnessChecks(rel => rel.endsWith('china_msa.json') ? msa : null).find(x => /海事局/.test(x.name));
+  assert.ok(now - c.at <= c.hours * 3600_000, '列表 12/11 還有新公告就不算過期');
+  const old = SA.freshnessChecks(rel => rel.endsWith('china_msa.json') ? { ...msa, seen: { 'x/26': '2026-12-06' } } : null).find(x => /海事局/.test(x.name));
+  assert.ok(now - old.at > old.hours * 3600_000, '列表本身也停了才報');
+});
+
+test('轉貼站：Newswav 轉貼別家稿不算獨立媒體；12/10 稽核問題標為已修正', () => {
+  const P = require('../src/collectors/publishers');
+  const t = 'Houthis claim missile attack on vessel in Red Sea';
+  assert.equal(P.independentPublishers([{ title: t, publisher: 'The Independent', publishedAt: '2026-12-08T10:00:00Z' }, { title: t, publisher: 'Newswav', publishedAt: '2026-12-08T10:00:00Z' }]).length, 1);
+  const AR = require('../src/audit_report');
+  assert.ok(AR.isResolved('tw-mobil-aggregator-double-count', '2026-12-10'), '12/10 稽核的轉貼站問題已標為修正');
+  assert.ok(!AR.isResolved('tw-mobil-aggregator-double-count', '2026-12-13'), '下一份稽核又列出就照常通知');
+});

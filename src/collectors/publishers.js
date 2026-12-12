@@ -2,7 +2,8 @@
 // 同一家媒體的名稱變體（EnergyNow／EnergyNow.com、UDN／udn、AOL.com／AOL.ca、RTHK／香港電台新聞網）只算一家；
 // 入口網站（LINE TODAY、Yahoo、MSN、AOL）轉載別家的同一篇稿不算另一家（2026-11 多次讓單一報導被算成 2 家）。
 // 「尋夢園聊天室」整篇轉貼別家稿件（標題加「- 尋夢新聞」），不算獨立來源（2026-12-09 三立一篇稿被算成 2 家，讓台海升到第 2 級）
-const AGGREGATORS = /^(尋夢園.*|LINE TODAY|Yahoo\b.*|MSN\b.*|msn\.com|AOL\b.*)$/i;
+// Newswav（馬來西亞新聞彙整 App）也是轉貼別家原稿（2026-12-08 胡塞稿與 The Independent 同時間同標題，2026-12-10 稽核）
+const AGGREGATORS = /^(尋夢園.*|LINE TODAY|Yahoo\b.*|MSN\b.*|msn\.com|AOL\b.*|Newswav(\.com)?)$/i;
 // 會把舊稿標上新刊出時間重刊的媒體不算獨立來源（2026-12-06 Bol News、Bota Sot 重刊舊的北韓射彈稿讓韓半島升到第 2 級；
 // 同兩家也重刊 2024 年納斯拉勒之死、2025 年對台軍售與安理會開會等舊聞）
 // DD News 把 2026-03 的「Israel strikes Lebanon following Hezbollah attacks」與 2026-08 的「Israel strikes southern Syria」標成 12/09～12/10 新稿（2026-12-11 查證）

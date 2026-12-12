@@ -70,12 +70,19 @@ async function loadRows({ fetchImpl, now, cache }) {
   }
 }
 
+// Internet Archive 會限速 GitHub 雲端主機的共用 IP（2026-12-08 起快照一直回 HTTP 429，UKMTO 停在 84 小時），所以和 GDELT 一樣改由本機（家用網路）抓：
+// 本機雲端主控模式每 10 分鐘同步時順便呼叫 refreshUkmto，寫入的快取由同步上傳。
+// 雲端看到本機 LOCAL_FRESH 內抓過就不再抓也不改檔案，避免同步時兩邊都改而互相蓋掉；本機關機超過 LOCAL_FRESH 才由雲端接手
+const LOCAL_FRESH = 6 * 3600_000;
+const runRole = () => process.env.GITHUB_ACTIONS === 'true' ? 'cloud' : 'local';
+
 let inFlight = null;
 function refreshUkmto(options = {}) { if (!inFlight) inFlight = collect(options).finally(() => { inFlight = null; }); return inFlight; }
-async function collect({ force = false, file = CACHE, fetchImpl = fetch, now = Date.now() } = {}) {
+async function collect({ force = false, file = CACHE, fetchImpl = fetch, now = Date.now(), role = runRole() } = {}) {
   const cache = readCache(file);
   if (!force && cache.lastAttempt && now - Date.parse(cache.lastAttempt) < 30 * 60_000) return cache;
-  cache.lastAttempt = new Date(now).toISOString();
+  if (!force && role === 'cloud' && cache.attemptBy === 'local' && now - Date.parse(cache.lastAttempt) < LOCAL_FRESH) return cache;
+  cache.lastAttempt = new Date(now).toISOString(); cache.attemptBy = role;
   try {
     const { rows, via, archivedAt, snapshotUrl, directError } = await loadRows({ fetchImpl, now, cache });
     if (!Array.isArray(rows)) throw new Error('UKMTO format changed');
@@ -118,4 +125,4 @@ function assessUkmto(cache, now = Date.now()) {
   return { ...base, status: current > p95 ? 'ABOVE_HISTORICAL_P95' : 'WITHIN_HISTORICAL_RANGE', historicalP95: p95, baselineWindowDays: 60 };
 }
 
-module.exports = { refreshUkmto, normalize, inGulf, hostile, assessUkmto, readCache, CACHE, API };
+module.exports = { LOCAL_FRESH, refreshUkmto, normalize, inGulf, hostile, assessUkmto, readCache, CACHE, API };

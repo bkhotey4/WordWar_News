@@ -47,6 +47,7 @@ function checkAudit(a, file = '') {
 // 稽核找到、事後已修正的高嚴重度問題：只對 resolvedOn 當天以前的報告有效（之後的報告又列出同一個 id 就是重現）
 const RESOLVED_FINDINGS = [
   { id: 'kr-missile-republished-old-news', resolvedOn: '2026-12-07', commit: 'd2e6f98', note: 'Bol News、Bota Sot 改為不算獨立媒體，12/06 北韓飛彈紀錄作廢，朝鮮半島降回第 1 級' },
+  { id: 'tw-mobil-aggregator-double-count', resolvedOn: '2026-12-12', commit: 'ae028da', note: '尋夢園改為轉貼站（ae028da）、12/09～12/10 台海民船紀錄作廢（fc87355）；12/12 再補 Newswav 與「同標題同時間只算一家」' },
 ];
 const isResolved = (id, auditDate) => RESOLVED_FINDINGS.some(r => r.id === id && auditDate <= r.resolvedOn);
 

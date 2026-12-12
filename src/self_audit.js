@@ -15,7 +15,9 @@ function freshnessChecks(read) {
   const add = (name, at, hours, error) => checks.push({ name: `資料時效：${name}`, at: at || 0, hours, ...(error ? { error } : {}) });
   const subs = (label, map, hours) => { for (const [id, v] of Object.entries(map || {})) add(`${label} ${id}`, Date.parse(v.lastSuccess), hours, v.error); };
   const c = n => read(`research/source_cache/${n}.json`);
-  if (c('china_msa')) add('中國海事局最新公告', newest((c('china_msa').notices || []).map(n => n.publishedAt || n.date)), 4 * 24);
+  // 海事局快取只存軍事類公告，連幾天沒有演習公告是正常的；改看列表上任何類型公告的最新日期（seen 記著每則編號的列表日期），
+  // 列表照常有新公告就表示解析沒壞（2026-12-12：12/07 後沒有軍事公告、列表每天都有新公告，卻被報成資料過期）
+  if (c('china_msa')) add('中國海事局最新公告', newest([...(c('china_msa').notices || []).map(n => n.publishedAt || n.date), ...Object.values(c('china_msa').seen || {}).filter(d => /^\d{4}-\d{2}-\d{2}$/.test(d)).map(d => `${d}T00:00:00+08:00`)]), 4 * 24);
   if (c('jcg_navwarn')) add('海保廳最新航行警報', newest(Object.values(c('jcg_navwarn').items || {}).map(i => i.issuedAt)), 4 * 24);
   if (c('japan_js')) add('統合幕僚監部最新發布', newest((c('japan_js').items || []).map(i => i.date)), 6 * 24);
   if (c('ukraine_air_attacks')) add('烏克蘭空軍最新通報', newest((c('ukraine_air_attacks').reports || []).map(r => r.time)), 36);

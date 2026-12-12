@@ -150,3 +150,18 @@ test('JCG zone push: near firing/missile zones first seen within 48h are pushed 
   assert.match(alert.summary, /台灣西方|台灣西北方/); assert.match(alert.summary, /不推測行動方/);
   assert.equal(evaluateThreats({}, null, { jcgCache: { ...cache, lastSuccess: '2026-11-02T00:00:00Z' }, now })?.code === 'JCG_NAVWARN_ZONE', false, '資料逾時不推');
 });
+
+test('UKMTO: cloud skips while the PC fetched within LOCAL_FRESH, takes over after that', async () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'ukmto-role-'));
+  const file = path.join(dir, 'c.json');
+  const now = Date.parse('2026-12-12T04:00:00Z');
+  const direct = () => ukmtoFetch([[/^https:\/\/sccd\.royalnavy/, { text: JSON.stringify([ROW]) }]], []);
+  let c = await ukmto.refreshUkmto({ file, now, fetchImpl: direct(), role: 'local' });
+  assert.equal(c.attemptBy, 'local'); assert.equal(c.status, 'ONLINE');
+  const before = fs.readFileSync(file, 'utf8');
+  const calls = [];
+  c = await ukmto.refreshUkmto({ file, now: now + HOUR, fetchImpl: ukmtoFetch([[/./, { status: 429 }]], calls), role: 'cloud' });
+  assert.equal(calls.length, 0, 'cloud does not fetch'); assert.equal(fs.readFileSync(file, 'utf8'), before, 'cloud does not touch the file (no sync conflict)');
+  c = await ukmto.refreshUkmto({ file, now: now + ukmto.LOCAL_FRESH + HOUR, fetchImpl: direct(), role: 'cloud' });
+  assert.equal(c.attemptBy, 'cloud', 'PC silent too long: cloud takes over');
+});
